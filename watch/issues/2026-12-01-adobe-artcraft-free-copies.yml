@@ -5,31 +5,31 @@ week_of: "2026-12-01"            # placeholder date, to be agreed with Bruno
 slug: adobe-artcraft-free-copies
 status: draft
 
-title: "Is Adobe in trouble now that AI can copy its apps for free? A Marketing in 3 comment"
+title: "Is Adobe in trouble now that ArtCraft copies its apps for free? A Marketing in 3 comment"
 dek: >-
   A small team used AI to rebuild seven Adobe apps in a few weeks and gave them away. My first reaction was that Adobe
   is in trouble. Here is what the evidence says so far, and what any company can do when its product becomes easy to copy.
-short_title: "Adobe, ArtCraft and free AI-built copies"
+short_title: "Adobe and ArtCraft: free AI-built copies of Adobe apps"
 
 description: >-
-  ArtCraft gives away AI-built versions of seven Adobe apps, yet Adobe's revenue grew 13% last quarter. Where the risk
-  really sits, and how firms can respond.
+  ArtCraft gives away AI-built copies of Photoshop and six other Adobe apps. Adobe still grew 13%. Where the ArtCraft
+  risk to Adobe sits, and how firms respond.
 
-keywords: [Adobe ArtCraft, ArtCraft free Adobe alternative, is Adobe in trouble, AI-built software copies, open-source
-  Photoshop alternative, Creative Cloud subscription, switching costs software, free versus paid software, freemium
-  pricing, competing with free products, Adobe share price AI]
+keywords: [Adobe ArtCraft, ArtCraft vs Adobe, what is ArtCraft, ArtCraft free Adobe alternative, PhotoCraft Photoshop
+  alternative, is Adobe in trouble, ArtCraft review, AI-built copies of Adobe apps, Creative Cloud alternative,
+  switching costs software, Adobe share price AI]
 topics: [AI, Creative]
 about: [Adobe, ArtCraft]
 
 image:
   file: special-adobe-artcraft.jpg
   og: special-adobe-artcraft-og.jpg
-  alt: "Bruno Schivinski leans over a red pool table in a bar, lining up a shot, with pool balls carrying app logos: a lion and a fox for ArtCraft apps close to the camera, then Photoshop, Illustrator and VectorCraft further along the table"
+  alt: "Bruno Schivinski leans over a red pool table in a bar, lining up a shot at pool balls carrying ArtCraft and Adobe app logos: a lion and a fox for ArtCraft close to the camera, then Adobe Photoshop, Adobe Illustrator and ArtCraft VectorCraft further along the table"
   caption: "Lining up a shot, with Adobe's apps and ArtCraft's on the table. Every ball is still in play. Photo: Bruno Schivinski, edited in PhotoCraft."
 
 short_answer: >-
-  Not yet. The pressure is real, though, and it sits where Adobe is weakest. ArtCraft's free copies of seven Adobe apps were built with AI
-  in weeks, and early testers found them too unstable for paid work. Adobe's revenue grew 13% in its latest quarter.
+  Not yet. ArtCraft puts real pressure on Adobe, though, and it sits where Adobe is weakest. ArtCraft's free copies of
+  seven Adobe apps were built with AI in weeks, and early testers found them too unstable for paid work. Adobe's revenue grew 13% in its latest quarter.
   The real risk builds slowly: free tools take students and occasional users, and a subscription many people resent
   becomes harder to defend on features alone.
 
@@ -40,7 +40,7 @@ takeaways:
   - "In March Adobe agreed to a $150 million settlement with the US government over hidden cancellation fees, half of it as free services for customers."
 
 sections:
-  - h: "What ArtCraft released"
+  - h: "What ArtCraft is and which Adobe apps it copies"
     body: |
       In early October, the developer Brandon Thomas and a small team released ArtCraft: free, open-source desktop apps
       that copy the menus, panels and shortcuts of Adobe's best-known software. PhotoCraft stands in for Photoshop,
@@ -60,7 +60,7 @@ sections:
       - ["Built with", "Anthropic's Claude, an AI model"]
       - ["Status", "Early alpha, with missing features and bugs"]
 
-  - h: "Why I first thought Adobe is in trouble"
+  - h: "Why I first thought ArtCraft puts Adobe in trouble"
     body: |
       My first reaction was simple. If a free tool does the same job, why keep paying? Research on free products backs
       the worry. When one option costs nothing, people rate its benefits higher as well as its cost lower, and far more
@@ -73,7 +73,7 @@ sections:
       Investors share part of this view. Wells Fargo and HSBC both cut their ratings on Adobe in mid-October, and HSBC
       named ArtCraft as the reason.
 
-  - h: "What the numbers show so far"
+  - h: "What Adobe's numbers show so far"
     body: |
       Adobe has not lost its customers. In the quarter to the end of August its annual recurring revenue reached $27.5
       billion, and recurring revenue from its newest AI products passed $650 million, up by more than 150% on a year
@@ -90,7 +90,7 @@ sections:
       Affinity suite free in October 2025. Adobe kept growing beside all of them.
     chart: growth
 
-  - h: "Why professionals do not switch overnight"
+  - h: "Why Adobe's professional users do not switch overnight"
     body: |
       Paying customers stay for reasons that go well beyond the menus. Burnham, Frels and Mahajan (2003) sorted
       the costs of switching into three kinds: procedural (the time and effort to learn, set up and check a new product),
@@ -108,7 +108,7 @@ sections:
       people learn it and build on it, the contest between a free and a paid version depends on which one keeps adding
       users (Casadesus-Masanell & Ghemawat, 2006).
 
-  - h: "Where Adobe is exposed"
+  - h: "Where Adobe is exposed to ArtCraft"
     body: |
       Adobe is most exposed at the edges. Students, hobbyists and small businesses carry few of these switching costs.
       They use a handful of tools, rarely share project files and feel the monthly fee most. For them a free option that
@@ -122,7 +122,7 @@ sections:
       Price is the third. Once a credible copy costs nothing, raising prices or charging by the seat gets harder, even
       with customers who never switch. Investors already value Adobe as a company whose fastest growth is behind it.
 
-  - h: "What any company can learn from this"
+  - h: "What any company can learn from Adobe and ArtCraft"
     body: |
       ArtCraft is aimed at Adobe, but the method works on any software whose value sits mainly in its features. If a small team with an AI assistant can rebuild your product
       in weeks, the question becomes what customers would still pay you for.
@@ -161,14 +161,14 @@ limits:
   - "**Not one market.** Photo, video, print and illustration users face different switching costs, so the effect will differ from app to app."
 
 faq:
+  - q: "What is ArtCraft?"
+    a: "ArtCraft is a free, open-source alternative to Adobe Creative Cloud, released in October 2026. Each of its apps mirrors an Adobe product, from PhotoCraft for Photoshop to FilmCraft for Premiere Pro, and its code is public on GitHub under the storytold account."
   - q: "Is ArtCraft really free?"
     a: "The apps are. They are open source under the MIT or Apache-2.0 licence and need no account or subscription. Hosted AI image and video generation is sold in credits, on plans from about $96 to $576 a year, unless people run open-source models locally."
-  - q: "Can ArtCraft replace Photoshop today?"
+  - q: "Can ArtCraft replace Adobe Photoshop today?"
     a: "Not for professional work yet. The developers report that PhotoCraft opened and saved 134 of 135 test Photoshop files intact, but it does not run Photoshop scripts or plug-ins, and a reviewer who tested the suite in October found its selection and repair tools well behind Photoshop's."
   - q: "Why have Adobe's shares fallen in 2026?"
     a: "Investors worry that cheap AI-built rivals will hold down prices for creative software and slow Adobe's growth. Most of the fall came before ArtCraft existed: the shares were already down about a quarter for the year by mid-February, as investors questioned Adobe's defences against AI competition. HSBC's October downgrade, which named ArtCraft, moved the price by less than 1%."
-  - q: "What can a company do when AI makes its product easy to copy?"
-    a: "Move the value to what a copy cannot carry over. Switching costs come in three kinds: the effort of learning and setting up, money or benefits lost, and lost relationships (Burnham et al., 2003). Shared files, plug-ins, teams, communities and support all sit in these, and features do not."
   - q: "Does free always beat paid?"
     a: "No. Free pulls hard, because people rate a free option's benefits higher than its price alone would justify (Shampanier et al., 2007). But paid products survive beside free ones when customers depend on what surrounds the product, which is why Adobe kept growing next to free tools such as Affinity and DaVinci Resolve."
 
