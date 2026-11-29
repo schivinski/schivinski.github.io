@@ -32,7 +32,7 @@ practical questions about how people discover, engage with and choose brands onl
 ```{=html}
 <section class="partner-strip column-page" aria-labelledby="ps-title">
   <h2 id="ps-title">Trusted by</h2>
-  <p class="ps-lede">A sample of the companies, public bodies, research funders and publishers that have drawn on my research and advice.</p>
+  <p class="ps-lede">Companies, public bodies, research funders and publishers that have drawn on my research and advice.</p>
   <p class="ps-group">Industry and public sector</p>
   <ul class="ps-logos">
     <li><a href="https://www.woolworths.com.au" title="Woolworths" rel="noopener"><img src="assets/partners/mono/woolworths.png" alt="Woolworths" width="114" height="31" loading="lazy"></a></li>

@@ -442,7 +442,9 @@ courses:
       - "Observation and survey procedures"
       - "Research ethics and the research report"
     textbooks:
-      - cite: "Iacobucci, D., & Churchill, G. A. (2015). *Marketing research: Methodological foundations* (11th ed.). Earlie Lite Books."
+      - cite: "Iacobucci, D., & Churchill, G. A. (2025). *Marketing research: Methodological foundations* (14th ed.). Earlie Lite Books."
+        cover: "assets/textbooks/iacobucci-churchill-marketing-research-14e.jpg"
+        url: "https://www.amazon.com/dp/B0DS1Y8G4C"
       - cite: "Babbie, E. R. (2021). *The practice of social research* (15th ed.). Cengage."
         cover: "assets/textbooks/babbie-practice-social-research-15e.jpg"
         url: "https://www.cengage.com/c/the-practice-of-social-research-15e-babbie/9780357360767/"
