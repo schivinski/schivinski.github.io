@@ -29,6 +29,10 @@ practical questions about how people discover, engage with and choose brands onl
 </div>
 ```
 
+Working on a thesis, a manuscript or a grant proposal rather than a business question? See
+[research mentoring and PhD coaching](mentoring.qmd) for one-to-one support with research design, structural
+equation modelling and publishing.
+
 ```{=html}
 <section class="partner-strip column-page" aria-labelledby="ps-title">
   <h2 id="ps-title">Trusted by</h2>

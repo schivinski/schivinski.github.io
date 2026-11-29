@@ -306,20 +306,21 @@ if(history.replaceState)history.replaceState(null,'',location.pathname+'#email')
 })();</script>"""
 
 
-def email_form(variant: str = "inline") -> str:
+def email_form(variant: str = "inline", title: str | None = None, text: str | None = None) -> str:
     """The email signup form (watch/newsletter.yml); empty while no signup endpoint is set.
-    variant "inline": the band in every issue next to the coffee prompt; "card": the Subscribe page."""
+    variant "inline": the band in every issue next to the coffee prompt; "card": the Subscribe page;
+    "paper": under the download buttons on paper pages (title/text override the newsletter.yml wording)."""
     cfg = newsletter_cfg()
     endpoint = (cfg.get("endpoint") or "").strip().rstrip("/")
     if not endpoint:
         return ""
     t = cfg.get("form") or {}
     fid = f"m3-email-{variant}"
-    title = esc(t.get("title", "Get it by email"))
+    title = esc(title or t.get("title", "Get it by email"))
     head = (f'<div class="mw-sub-icon" aria-hidden="true">{svg_icon("mail")}</div><h2 id="email">{title}</h2>'
             if variant == "card" else f'<p class="mw-email-title">{title}</p>')
     return (f'<form class="mw-email mw-email-{variant}" action="{esc(endpoint)}/subscribe" method="post">'
-            f'<div class="mw-email-text">{head}<p>{esc(t.get("text", ""))}</p></div>'
+            f'<div class="mw-email-text">{head}<p>{esc(text or t.get("text", ""))}</p></div>'
             f'<div class="mw-email-row"><label class="visually-hidden" for="{fid}">Email address</label>'
             f'<input id="{fid}" type="email" name="email" required autocomplete="email" inputmode="email" '
             f'placeholder="you@example.com" maxlength="254">'

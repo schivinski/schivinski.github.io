@@ -34,6 +34,9 @@ GA4_REPORTS = {
     "pages": dict(dimensions=["pagePath"], metrics=["screenPageViews", "totalUsers", "engagementRate"]),
     "events": dict(dimensions=["eventName"], metrics=["eventCount"]),
     "daily": dict(dimensions=["date"], metrics=["sessions", "totalUsers", "screenPageViews"]),
+    # Where AI assistants and search send people: first page of the session, by source.
+    "landing_by_source": dict(dimensions=["sessionSource", "sessionMedium", "landingPage"],
+                              metrics=["sessions", "engagementRate"], order="sessions"),
 }
 GSC_DIMS = {"queries": ["query"], "pages": ["page"], "countries": ["country"],
             "daily": ["date"], "devices": ["device"]}
@@ -52,6 +55,8 @@ def ga4_report(s, start, end, spec):
         "metrics": [{"name": m} for m in spec["metrics"]],
         "limit": 1000,
     }
+    if spec.get("order"):  # largest first, so the emailed top 40 rows are the top 40
+        body["orderBys"] = [{"metric": {"metricName": spec["order"]}, "desc": True}]
     r = s.post(f"https://analyticsdata.googleapis.com/v1beta/properties/{GA4_PROPERTY}:runReport", json=body)
     r.raise_for_status()
     out = []

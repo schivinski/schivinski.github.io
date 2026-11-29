@@ -338,6 +338,21 @@ def head_layer(d: dict, slug: str, url: str) -> str:
     return "".join("    " + m + "\n" for m in meta)
 
 
+def paper_cta() -> str:
+    """Marketing in 3 signup right under the download buttons: the manuscript download is the strongest action on
+    paper pages, so the form sits where readers already act. Falls back to a link while no signup endpoint is set."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from build_watch import email_form
+    form = email_form("paper", title="Research like this, translated for practitioners",
+                      text="Marketing in 3 explains a new peer-reviewed marketing study every Monday and Thursday: "
+                           "what it found and how to use it. Free, no ads, unsubscribe anytime.")
+    if form:
+        return f'<div class="paper-cta paper-cta-form" role="note" aria-label="Marketing in 3">{form}</div>'
+    return ('<div class="paper-cta" role="note" aria-label="Marketing in 3"><p><strong>Research like this, translated for practitioners.</strong> '
+            'Marketing in 3 explains a new peer-reviewed marketing study every Monday and Thursday: what it found and how to use it.</p>'
+            '<a class="btn btn-line" href="/watch/subscribe.html?from=paper" onclick="window.mwTrack&amp;&amp;mwTrack(\'cta/paper-subscribe\')">Subscribe to Marketing in 3</a></div>')
+
+
 def body(d: dict, pubs: dict, pages: dict) -> str:
     out = []
     names = []
@@ -392,6 +407,11 @@ def body(d: dict, pubs: dict, pages: dict) -> str:
   {aam_note}
   {kw_html}
 </div>''')
+    out.append(paper_cta())
+    if d.get("scale"):  # researchers using a scale are the mentoring audience
+        out.append('<p class="paper-mentor">Using this scale in your own study? I offer '
+                   '<a href="/mentoring.html">research mentoring and PhD coaching</a> on research design, '
+                   'structural equation modelling and publishing.</p>')
     sn = d.get("student_note")  # a short personal note about a student whose work the paper is
     if sn:
         out.append(f'<div class="student-note" role="note" aria-label="{esc(sn.get("title", "About this paper"))}">'
@@ -401,9 +421,6 @@ def body(d: dict, pubs: dict, pages: dict) -> str:
 
     out.append('<section class="paper-section"><h2>Key findings</h2><ol class="findings">' + "".join(
         f'<li><strong>{f["headline"]}</strong> {f["text"]}</li>' for f in d["findings"]) + "</ol></section>")
-    out.append('<div class="paper-cta" role="note" aria-label="Marketing in 3"><p><strong>Research like this, translated for practitioners.</strong> '
-               'Marketing in 3 explains a new peer-reviewed marketing study every Monday and Thursday: what it found and how to use it.</p>'
-               '<a class="btn btn-line" href="/watch/subscribe.html?from=paper" onclick="window.mwTrack&amp;&amp;mwTrack(\'cta/paper-subscribe\')">Subscribe to Marketing in 3</a></div>')
 
     scale_tables = [t for t in d.get("tables", []) if t.get("section") == "scale"]
     if d.get("scale"):
