@@ -144,6 +144,32 @@ description: "Bruno Schivinski, Associate Professor of Marketing at Gdańsk Univ
         <p>Scale development and structural equation modelling for survey-based research.</p>
       </div>
     </div>
+    <div class="research-press">
+      <p class="ps-group">Research featured in</p>
+      <ul class="ps-logos">
+        <li><img src="assets/press/forbes.png" alt="Forbes" width="104" height="26" loading="lazy"></li>
+        <li><img src="assets/press/bbc.png" alt="BBC News" width="36" height="36" loading="lazy"></li>
+        <li><img src="assets/press/abc.png" alt="ABC (Australian Broadcasting Corporation)" width="48" height="34" loading="lazy"></li>
+        <li><img src="assets/press/sbs.png" alt="SBS" width="71" height="34" loading="lazy"></li>
+        <li><img src="assets/press/gnews.png" alt="Google News" width="121" height="23" loading="lazy"></li>
+        <li><img src="assets/press/yahoo.png" alt="Yahoo News" width="130" height="21" loading="lazy"></li>
+      </ul>
+      <ul class="ps-logos">
+        <li><img src="assets/press/conversation.png" alt="The Conversation" width="190" height="17" loading="lazy"></li>
+        <li><img src="assets/press/sun.png" alt="The Sun" width="94" height="29" loading="lazy"></li>
+        <li><img src="assets/press/examiner.png" alt="The Examiner" width="138" height="20" loading="lazy"></li>
+        <li><img src="assets/press/bandt.png" alt="B&amp;T" width="96" height="29" loading="lazy"></li>
+        <li><img src="assets/press/ifmag.png" alt="IF Magazine" width="55" height="34" loading="lazy"></li>
+        <li><img src="assets/press/pkn.png" alt="Packaging News" width="63" height="34" loading="lazy"></li>
+      </ul>
+      <ul class="ps-logos">
+        <li><img src="assets/press/pcgamer.png" alt="PC Gamer" width="131" height="21" loading="lazy"></li>
+        <li><img src="assets/press/eurogamer.png" alt="Eurogamer" width="129" height="21" loading="lazy"></li>
+        <li><img src="assets/press/vgc.png" alt="Video Games Chronicle" width="66" height="30" loading="lazy"></li>
+        <li><img src="assets/press/thegamer.png" alt="TheGamer" width="114" height="24" loading="lazy"></li>
+        <li><img src="assets/press/pcwelt.png" alt="PC-WELT" width="111" height="25" loading="lazy"></li>
+      </ul>
+    </div>
   </div>
 </section>
 
