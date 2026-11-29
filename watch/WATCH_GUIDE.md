@@ -525,3 +525,20 @@ hold; if any does not, use nothing, record why in the author log and tell Bruno 
   log; fix every hit before building. Tone and structure rules in the log are checked by hand.
 - When Bruno flags something, fix it, add an entry to the log, put fixed expressions in its banned list and sync the
   Project copy. Fixes to live issues are republished with no emails (see the log).
+
+## Special issues: Bruno's comment on a market event (Bruno, 30 November 2026)
+- First one: ArtCraft and Adobe (watch/issues/2026-12-01-adobe-artcraft-free-copies.yml, `status: draft` until Bruno
+  agrees the title, photo and date). Bruno: "a special issue, a comment ... that would follow the structure of mkt3, but
+  being a comment on the issue and how companies can handle w/ that".
+- Fields: `kind: comment`, no `issue:` number and no `paper:` block. The page keeps the issue layout (short answer,
+  takeaways, sections, Ready. Set. Market., what to expect, FAQ) with no evidence column. The kicker reads
+  "Marketing in 3 · 2026 · Special issue · <day>". Extra fields: `about:` (entities for the JSON-LD), `also_heading:`
+  (e.g. "Research behind this comment"; the `also:` cards hold the research it draws on, abstracts verified),
+  `limits_heading:` (e.g. "Where I could be wrong"), `sources:` (each `text`, `url`, optional `link`) and `source_note:`,
+  which replace the Source block.
+- Written in Bruno's first person; opinions are clearly his, every fact is linked in `sources:`, research is cited
+  author-year. Every other writing rule and check applies (style log, dashes, repetition check, how_to rules).
+- Not emailed to subscribers: `newsletter/send_issue.py` skips `kind: comment` unless Bruno decides otherwise. Issue
+  numbers, author emails and the email claim `sent#<issue>` belong to the numbered series only.
+- Titles and photos are agreed with Bruno before publishing, as for monthly issues. Images: `watch/images/special-<topic>.jpg`
+  and `-og.jpg`.

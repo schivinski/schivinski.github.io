@@ -48,7 +48,8 @@ def live_issues() -> list[dict]:
     out = []
     for f in sorted(ISSUES.glob("*.yml")):
         d = yaml.safe_load(f.read_text(encoding="utf-8"))
-        if d.get("status") == "live":
+        # Special issues (kind: comment, no issue number) are not emailed unless Bruno decides otherwise (30 Nov 2026)
+        if d.get("status") == "live" and d.get("kind") != "comment":
             out.append(d)
     return sorted(out, key=lambda d: d["week_of"])
 

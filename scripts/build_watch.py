@@ -98,6 +98,12 @@ def is_lookback(d: dict) -> bool:
     return str(d.get("series", "")) in LOOKBACK_YEARS
 
 
+def is_special(d: dict) -> bool:
+    """A special issue (Bruno, 30 Nov 2026): Bruno's comment on a market event, with no lead paper and no issue number.
+    It keeps the issue layout (short answer, takeaways, sections, Ready. Set. Market., FAQ) and lists its sources."""
+    return d.get("kind") == "comment"
+
+
 def series_of(d: dict) -> str:
     """The look-back year as a string ('2025'), or '' for the live series."""
     return str(d.get("series", "")) if is_lookback(d) else ""
@@ -105,6 +111,8 @@ def series_of(d: dict) -> str:
 
 def label(d: dict) -> str:
     """'2026 · No. 44' for the live series, '2025 · No. 3' for a look-back (same pattern; Bruno, 7 Nov 2026)."""
+    if is_special(d):
+        return f"{str(d['week_of'])[:4]} · Special issue"
     return f"{series_of(d)} · No. {d['number']}" if is_lookback(d) else f"{str(d['week_of'])[:4]} · No. {d['issue']}"
 
 
@@ -375,7 +383,7 @@ def dateline(d: dict) -> str:
     ('Monday 2 November 2026', 'Thursday 5 November 2026'). Look-back issues show the paper's own date."""
     if is_lookback(d):   # 'dateline:' overrides, e.g. for a paper first online earlier but in a 2025 journal issue
         return d.get("dateline") or f"Paper published {long_date(d['week_of'])}"
-    if int(d["issue"]) >= TWICE_WEEKLY_FROM:
+    if is_special(d) or int(d["issue"]) >= TWICE_WEEKLY_FROM:
         x = dt.date.fromisoformat(d["week_of"])
         return f"{x.strftime('%A')} {long_date(d['week_of'])}"
     return f"Week of {long_date(d['week_of'])}"
@@ -606,13 +614,21 @@ def comments_html(d: dict) -> str:
     return f'<section class="mw-voice" aria-label="{head}"><h2>{head}</h2>{"".join(items)}</section>'
 
 
+def sources_html(d: dict) -> str:
+    """'Sources' for a special issue: the reports and papers the comment draws on, plus an optional disclosure note."""
+    items = "".join(f'<li>{md(s["text"])}' + (f' <a href="{esc(s["url"])}">{esc(s.get("link") or "Read it")}</a>' if s.get("url") else "")
+                    + "</li>" for s in d.get("sources", []))
+    note = f'<p class="mw-note">{md(d["source_note"])}</p>' if d.get("source_note") else ""
+    return (f'<section id="source" class="mw-source"><h2>Sources</h2><ul class="mw-list">{items}</ul>{note}</section>')
+
+
 def body(d: dict, prev_next: tuple, data: list) -> str:
-    p = d["paper"]
+    p = d.get("paper") or {}
     img = d["image"]
     used = set()
     cites = d.get("issue") == 41   # Bruno, 19 Oct 2026: citations are plain (DOI link only); issue 41 was left as published
     kick = (f'<a href="../../{series_of(d)}/index.html">{series_of(d)} in research</a> · No. {d["number"]}' if is_lookback(d)
-            else f'{str(d["week_of"])[:4]} · No. {d["issue"]}')
+            else label(d))
     out = [f'<p class="mw-kicker">Marketing in 3 · {kick} · {dateline(d)}</p>',
            f'<figure class="mw-hero">{hero_html(img)}<figcaption>{esc(img["caption"])}</figcaption></figure>',
            answer_html(link_names(md(d["short_answer"]), p, used, cites=cites), p.get("evidence")),
@@ -638,23 +654,26 @@ def body(d: dict, prev_next: tuple, data: list) -> str:
         out.append(form)
     out.append('<section id="what-to-expect"><h2>What to expect</h2><ul class="mw-list">'
                + "".join(f"<li>{md(x)}</li>" for x in d["expect"]) + "</ul></section>")
-    out.append('<section id="where-it-does-not-work"><h2>Where it does not work</h2><ul class="mw-list">'
+    out.append(f'<section id="where-it-does-not-work"><h2>{esc(d.get("limits_heading") or "Where it does not work")}</h2><ul class="mw-list">'
                + "".join(f"<li>{md(x)}</li>" for x in d["limits"]) + "</ul></section>")
     out.append('<section id="questions"><h2>Questions marketers ask</h2>'
                + "".join(f'<div class="mw-faq"><h3>{esc(f["q"])}</h3><p>{link_names(md(f["a"]), p, used, cites=cites)}</p></div>' for f in d["faq"])
                + "</section>")
     if d.get("also"):
-        also_h = "Also new at the time" if is_lookback(d) else "Also new this week"
+        also_h = d.get("also_heading") or ("Also new at the time" if is_lookback(d) else "Also new this week")
         out.append(f'<section id="also-new"><h2>{also_h}</h2><div class="mw-also">'
                    + "".join(f'<article><p class="mw-also-src"><em>{esc(a["journal"])}</em> · {a["year"]}</p>'
                              f'<h3><a href="https://doi.org/{esc(a["doi"])}">{esc(a["title"])}</a></h3>'
                              f'<p class="mw-also-au">{esc(a["authors"])}</p><p>{md(a["text"])}</p></article>'
                              for a in d["also"]) + "</div></section>")
     oa = (f' Open access ({esc(p["licence"])}): free to read at the publisher.' if p.get("open_access") else "")
-    out.append(f'<section id="source" class="mw-source"><h2>Source</h2><p class="mw-cite">{apa_linked(p, cites)}</p>'
-               f'<p class="mw-note">This brief is written for practitioners from '
-               f'{esc(d.get("source_basis", "the published article"))}.{oa} '
-               f'Numbers are as reported by the authors; read the article for full methods.</p></section>')
+    if is_special(d):
+        out.append(sources_html(d))
+    else:
+        out.append(f'<section id="source" class="mw-source"><h2>Source</h2><p class="mw-cite">{apa_linked(p, cites)}</p>'
+                   f'<p class="mw-note">This brief is written for practitioners from '
+                   f'{esc(d.get("source_basis", "the published article"))}.{oa} '
+                   f'Numbers are as reported by the authors; read the article for full methods.</p></section>')
     out.append(related_pages_html(d.get("related_pages") or [], p.get("doi", "")))
     out.append(keep_reading(d, data))
     out.append('<div class="mw-author"><img src="../../../assets/bruno.jpg" alt="Bruno Schivinski" width="64" height="64">'
@@ -677,7 +696,7 @@ def body(d: dict, prev_next: tuple, data: list) -> str:
 
 
 def jsonld(d: dict, url: str) -> str:
-    p = d["paper"]
+    p = d.get("paper") or {}
     img_url = f"{SITE}/watch/images/{d['image']['og']}"
     hero = f"{SITE}/watch/images/{d['image']['file']}"
 
@@ -687,7 +706,8 @@ def jsonld(d: dict, url: str) -> str:
                 "author": [person_ld(a) for a in authors],
                 "datePublished": str(year), "isPartOf": {"@type": "Periodical", "name": journal}}
 
-    lead = scholarly(p["doi"], p["title"], researchers(p) or p.get("authors_full", p["authors"]), p["journal"], p["year"])
+    lead = ([scholarly(p["doi"], p["title"], researchers(p) or p.get("authors_full", p["authors"]), p["journal"], p["year"])]
+            if p.get("doi") else [])
     words = len(re.findall(r"\w+", json.dumps(d, ensure_ascii=False)))
     graph = [
         {"@type": "BlogPosting", "@id": f"{url}#article", "mainEntityOfPage": url, "url": url,
@@ -699,10 +719,11 @@ def jsonld(d: dict, url: str) -> str:
          "author": AUTHOR, "publisher": {"@id": AUTHOR["@id"]},
          "isPartOf": {"@type": "Blog", "name": "Marketing in 3", "url": f"{SITE}/watch/"},
          "articleSection": f"Marketing in 3: {series_of(d)} in research" if is_lookback(d) else "Marketing in 3",
-         **({} if is_lookback(d) else {"position": d["issue"]}),
+         **({} if is_lookback(d) or is_special(d) else {"position": d["issue"]}),
+         **({"genre": "Commentary"} if is_special(d) else {}),
          "keywords": ", ".join(d["keywords"]), "inLanguage": "en", "wordCount": words,
-         "about": [lead] + [{"@type": "Thing", "name": t} for t in d.get("topics", [])],
-         "citation": [lead] + [scholarly(a["doi"], a["title"], [a["authors"]], a["journal"], a["year"]) for a in d.get("also", [])],
+         "about": lead + [{"@type": "Thing", "name": t} for t in d.get("about", []) + d.get("topics", [])],
+         "citation": lead + [scholarly(a["doi"], a["title"], [a["authors"]], a["journal"], a["year"]) for a in d.get("also", [])],
          "isAccessibleForFree": True},
         {"@type": "FAQPage", "@id": f"{url}#faq",
          "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": plain(f["a"])}}
@@ -734,8 +755,8 @@ def build(d: dict, prev_next: tuple, data: list) -> dict:
         "description": plain(d["description"]),
         "date": page_date(d),
         "date-format": "D MMMM YYYY",
-        "language": {"title-block-published": "Week of" if not is_lookback(d) and int(d["issue"]) < TWICE_WEEKLY_FROM
-                     else "Date"},
+        "language": {"title-block-published": "Week of" if not is_lookback(d) and not is_special(d)
+                     and int(d["issue"]) < TWICE_WEEKLY_FROM else "Date"},
         "dateline": dateline(d),
         "categories": d.get("topics", []),
         "image": f"../../images/{d['image']['og']}",
@@ -746,7 +767,8 @@ def build(d: dict, prev_next: tuple, data: list) -> dict:
                          "image": f"../../images/{d['image']['og']}"},
         "page-layout": "article",
         "body-classes": "mw-page",
-        **({"series": series_of(d), "number": d["number"]} if is_lookback(d) else {"issue": d["issue"]}),
+        **({"series": series_of(d), "number": d["number"]} if is_lookback(d)
+           else {"special": True} if is_special(d) else {"issue": d["issue"]}),
         # light card image for the list templates (absolute, because listings do not rewrite custom fields)
         "thumb": "/watch/" + thumb_src(d, ""),
     }
@@ -936,6 +958,9 @@ def llms(built: list[dict]) -> None:
         txt += ("\n## Marketing in 3 issues\nBriefs published every Monday and Thursday that translate new research from leading marketing journals "
                 "for practitioners: what the study found, how to apply it, what to expect. Cite the original article.\n")
         for d in sorted(built, key=lambda x: x["week_of"], reverse=True):
+            if is_special(d):
+                txt += f"- [{d['title']}]({d['url']}): {plain(d['short_answer'])} Special issue: comment by Bruno Schivinski.\n"
+                continue
             p = d["paper"]
             txt += (f"- [{d['title']}]({d['url']}): {plain(d['short_answer'])} Source: {p['authors'][0].split(',')[0]} et al., "
                     f"{p['year']}, {p['journal']}, https://doi.org/{p['doi']}.\n")

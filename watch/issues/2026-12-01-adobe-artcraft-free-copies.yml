@@ -1,0 +1,274 @@
+# Marketing in 3 SPECIAL ISSUE (kind: comment): Bruno's comment on a market event, no lead paper, no issue number.
+# Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md. Built by scripts/build_watch.py.
+kind: comment
+week_of: "2026-12-01"            # placeholder date, to be agreed with Bruno
+slug: adobe-artcraft-free-copies
+status: draft
+
+title: "Is Adobe in trouble now that AI can copy its apps for free? A Marketing in 3 comment"
+dek: >-
+  A small team used AI to rebuild seven Adobe apps in a few weeks and gave them away. My first reaction was that Adobe
+  is in trouble. Here is what the evidence says so far, and what any company can do when its product becomes easy to copy.
+short_title: "Adobe, ArtCraft and free AI-built copies"
+
+description: >-
+  ArtCraft gives away AI-built versions of seven Adobe apps, yet Adobe's revenue grew 13% last quarter. Where the risk
+  really sits, and how firms can respond.
+
+keywords: [Adobe ArtCraft, ArtCraft free Adobe alternative, is Adobe in trouble, AI-built software copies, open-source
+  Photoshop alternative, Creative Cloud subscription, switching costs software, free versus paid software, freemium
+  pricing, competing with free products, Adobe share price AI]
+topics: [AI, Creative]
+about: [Adobe, ArtCraft]
+
+image:
+  file: special-adobe-artcraft.jpg
+  og: special-adobe-artcraft-og.jpg
+  alt: "A man in headphones, seen from behind against a bright window, edits a photo on a large monitor, with a laptop of thumbnails on the desk"
+  caption: "Editing a photo against a bright window. What keeps people paying for the software on that screen is the question here. Photo: Glenn Carstens-Peters on Unsplash."
+
+short_answer: >-
+  Not yet. The pressure is real, though, and it sits where Adobe is weakest. ArtCraft's free copies of seven Adobe apps were built with AI
+  in weeks, and early testers found them too unstable for paid work. Adobe's revenue grew 13% in its latest quarter.
+  The real risk builds slowly: free tools take students and occasional users, and a subscription many people resent
+  becomes harder to defend on features alone.
+
+takeaways:
+  - "ArtCraft's first release offered 7 free, open-source copies of Adobe apps, written by a team of four with an AI coding assistant."
+  - "Adobe's own free creative apps passed 100 million monthly users, up more than 70% in a year, which is the group a free rival reaches first."
+  - "Adobe's shares are down about 30% this year and trade at about 9 times expected earnings, against a five-year average of 23."
+  - "In March Adobe agreed to a $150 million settlement with the US government over hidden cancellation fees, half of it as free services for customers."
+
+sections:
+  - h: "What ArtCraft released"
+    body: |
+      In early October, the developer Brandon Thomas and a small team released ArtCraft: free, open-source desktop apps
+      that copy the menus, panels and shortcuts of Adobe's best-known software. PhotoCraft stands in for Photoshop,
+      VectorCraft for Illustrator, FilmCraft for Premiere Pro, LightCraft for Lightroom, EffectCraft for After Effects and
+      DesignCraft for InDesign, with a seventh app for PDF files. They run on Mac, Windows and Linux with no account and no
+      subscription, and most also run in a browser.
+
+      The team says most of the code was written by Anthropic's Claude, an AI model, in a matter of weeks, working from
+      public file specifications and from how the apps behave, not from Adobe's code. The editing tools cost nothing.
+      Generating images or video with hosted AI models is paid for in credits, or users can run open models on their own
+      computer. Within weeks the list had grown to copies of Word, Excel, PowerPoint, Figma, AutoCAD and Pro Tools.
+    facts:
+      - ["Released", "October 2026"]
+      - ["Apps at launch", "7, each modelled on an Adobe app"]
+      - ["Licence", "Open source (MIT or Apache-2.0)"]
+      - ["Price", "Free; hosted AI generation sold in credits"]
+      - ["Built with", "Anthropic's Claude, an AI model"]
+      - ["Status", "Early alpha, with missing features and bugs"]
+
+  - h: "Why I first thought Adobe is in trouble"
+    body: |
+      My first reaction was simple. If a free tool does the same job, why keep paying? Research on free products backs
+      the worry. When one option costs nothing, people rate its benefits higher as well as its cost lower, and far more
+      of them choose it than a small price cut would explain (Shampanier, Mazar & Ariely, 2007).
+
+      The copies will also improve. The AI tools that wrote the first versions get better every few months, and each
+      new release can copy more. If features were all Adobe sold, a free copy of those features would leave customers
+      little reason to pay.
+
+      Investors share part of this view. Wells Fargo and HSBC both cut their ratings on Adobe in mid-October, and HSBC
+      named ArtCraft as the reason.
+
+  - h: "What the numbers show so far"
+    body: |
+      Adobe has not lost its customers. In the quarter to the end of August its annual recurring revenue reached $27.5
+      billion, and recurring revenue from its newest AI products passed $650 million, up by more than 150% on a year
+      earlier.
+      Those figures predate ArtCraft. The first results to cover it are due in mid-December, after Anil Chakravarthy
+      takes over as chief executive from Shantanu Narayen on 1 December.
+
+      There are signs of strain. One analyst pointed out that new recurring revenue added in the quarter fell by about a
+      third on a year earlier, which Adobe put down to its push into free plans. Growth in revenue already under contract
+      slowed to 8%, its first single-digit rate since early in fiscal 2023. Analysts expect revenue growth to ease over the next
+      two years.
+
+      Free rivals are not new, either. GIMP, Krita and DaVinci Resolve have been free for years, and Canva made the whole
+      Affinity suite free in October 2025. Adobe kept growing beside all of them.
+    chart: growth
+
+  - h: "Why professionals do not switch overnight"
+    body: |
+      Paying customers stay for reasons that go well beyond the menus. Burnham, Frels and Mahajan (2003) sorted
+      the costs of switching into three kinds: procedural (the time and effort to learn, set up and check a new product),
+      financial (money or benefits lost by leaving) and relational (ties to people and brands that leaving would break).
+
+      All three apply to creative software. A designer's files, plug-ins, presets and keyboard habits are procedural
+      costs. A studio that swaps Premiere projects with clients and freelancers cannot move to an editor that will not
+      open them. And much of what people know about these tools comes from other users. In my own work on how people
+      engage with brands online, consuming, contributing to and creating brand-related content are distinct levels of
+      engagement (Schivinski, Christodoulides & Dąbrowski, 2016). Adobe's users do all three: they learn from tutorials,
+      answer each other's questions and post work made in its apps. A copy of the software does not bring that
+      community with it.
+
+      Strategy researchers who modelled Linux against Windows made a related point. When a product becomes more useful as more
+      people learn it and build on it, the contest between a free and a paid version depends on which one keeps adding
+      users (Casadesus-Masanell & Ghemawat, 2006).
+
+  - h: "Where Adobe is exposed"
+    body: |
+      Adobe is most exposed at the edges. Students, hobbyists and small businesses carry few of these switching costs.
+      They use a handful of tools, rarely share project files and feel the monthly fee most. For them a free option that
+      is good enough is a sensible choice, and Adobe's fast-growing free plans are its answer to exactly this group.
+
+      Goodwill is the second weak point. The US Justice Department's case over Adobe's cancellation fees, settled in
+      March, put a common complaint about the brand on the record. Research on brand hate finds corporate wrongdoing and
+      bad past experiences among its most common causes (Zarantonello, Romani, Grappi & Fetscherin, 2018). I suspect
+      customers who resent a brand will leave for an alternative that is merely adequate.
+
+      Price is the third. Once a credible copy costs nothing, raising prices or charging by the seat gets harder, even
+      with customers who never switch. Investors already value Adobe as a company whose fastest growth is behind it.
+
+  - h: "What any company can learn from this"
+    body: |
+      ArtCraft is aimed at Adobe, but the method works on any software whose value sits mainly in its features. If a small team with an AI assistant can rebuild your product
+      in weeks, the question becomes what customers would still pay you for.
+
+      I see three answers, and they apply well beyond Adobe. First, keep the value where copying is hard: file formats
+      that others work in, plug-ins, team set-ups, legal cover for commercial use of AI images, and help when something
+      breaks. Second, make the free tier the start of the customer's journey and design the paid plans around it. In one
+      field experiment, adding a further paid option raised sales of the existing one, partly because the original then
+      looked like the sensible middle choice (Gu, Kannan & Ma, 2018). Third, treat customers as people who can leave at
+      any time. Making it easy to cancel will cost some revenue. Once a free alternative exists, resentment is likely to
+      cost more.
+
+      So is Adobe in trouble? Not in the way I first thought. Its paying professionals have strong reasons to stay for
+      now. What is changing is why they pay: less for what the software does, more for everything around it, and that is
+      the part Adobe now has to win again.
+
+how_to:                           # 6 steps: 1–2 Ready (decide, prepare), 3–4 Set (build), 5–6 Market (launch, measure)
+  - ["Write down what a copy cannot take", "List everything customers would lose by leaving you: their files, saved settings, plug-ins, training, team set-up and the people they work with. Cross out anything a competitor could rebuild in a month."]
+  - ["Ask recent customers why they stayed", "Call or survey 20 customers who renewed this quarter. Ask what they would miss first if your product disappeared tomorrow, and what nearly made them leave."]
+  - ["Make cancelling as simple as signing up", "Put the cancel option where customers manage their plan and state any fee before the first payment. Remove extra screens, delays and repeated offers from the way out."]
+  - ["Give the basics away and charge for the hard parts", "Offer a free version that works for students and occasional users. Keep the paid plans for what costs you real money to provide: storage, team features, commercial rights and support when something breaks."]
+  - ["Let files move both ways", "Make sure customers can export their work in common formats and import files from rival tools. Test both directions with a real project before every major release."]
+  - ["Watch where new users start", "Each month, count how many first-time users pick you over the free option and ask a sample of those who did not why. Treat a fall among new users as the early warning, before paying customers leave."]
+
+expect:
+  - "**Slow movement among professionals.** Customers tied to shared files, plug-ins and teams move over years, and many will not move at all."
+  - "**Pressure on price first.** Expect requests for discounts, cheaper plans and pauses well before cancellations rise."
+  - "**Losses at the entry level.** Students and occasional users are the first to try a free tool, and some of them will never pay."
+  - "**Better free copies every few months.** AI coding tools keep improving, so today's copy is the weakest version you will face."
+
+limits_heading: "Where I could be wrong"
+limits:
+  - "**Early days.** ArtCraft is weeks old, and none of Adobe's published results cover the period since it launched."
+  - "**Open legal questions.** The apps closely copy Adobe's look and file handling. If a court finds against the way they were built, the picture changes."
+  - "**AI could favour the incumbent.** Adobe owns its Firefly image models and sells them as safe for commercial use. If AI generation becomes the centre of creative work, owning the models may matter more than owning the menus."
+  - "**Not one market.** Photo, video, print and illustration users face different switching costs, so the effect will differ from app to app."
+
+faq:
+  - q: "Is ArtCraft really free?"
+    a: "The apps are. They are open source under the MIT or Apache-2.0 licence and need no account or subscription. Hosted AI image and video generation is sold in credits, on plans from about $96 to $576 a year, unless people run open-source models locally."
+  - q: "Can ArtCraft replace Photoshop today?"
+    a: "Not for professional work yet. The developers report that PhotoCraft opened and saved 134 of 135 test Photoshop files intact, but it does not run Photoshop scripts or plug-ins, and a reviewer who tested the suite in October found its selection and repair tools well behind Photoshop's."
+  - q: "Why have Adobe's shares fallen in 2026?"
+    a: "Investors worry that cheap AI-built rivals will hold down prices for creative software and slow Adobe's growth. Most of the fall came before ArtCraft existed: the shares were already down about a quarter for the year by mid-February, as investors questioned Adobe's defences against AI competition. HSBC's October downgrade, which named ArtCraft, moved the price by less than 1%."
+  - q: "What can a company do when AI makes its product easy to copy?"
+    a: "Move the value to what a copy cannot carry over. Switching costs come in three kinds: the effort of learning and setting up, money or benefits lost, and lost relationships (Burnham et al., 2003). Shared files, plug-ins, teams, communities and support all sit in these, and features do not."
+  - q: "Does free always beat paid?"
+    a: "No. Free pulls hard, because people rate a free option's benefits higher than its price alone would justify (Shampanier et al., 2007). But paid products survive beside free ones when customers depend on what surrounds the product, which is why Adobe kept growing next to free tools such as Affinity and DaVinci Resolve."
+
+also_heading: "Research behind this comment"
+also:
+  - doi: "10.1287/mksc.1060.0254"
+    title: "Zero as a Special Price: The True Value of Free Products"
+    authors: "Shampanier, Mazar, & Ariely"
+    journal: "Marketing Science"
+    year: 2007
+    text: >-
+      In a series of choice experiments, the authors kept the price difference between two products the same and moved
+      the cheaper one from a low price to zero. At zero, far more people chose the cheaper product and far fewer chose
+      the dearer one, more than a cost and benefit calculation predicts. Free seems to add to a product's appeal, not
+      just remove its cost, and the authors point to emotion as the most likely reason. It explains why a free copy can
+      attract users even when it is clearly less capable.
+  - doi: "10.1177/0022242918807170"
+    title: "Selling the Premium in Freemium"
+    authors: "Gu, Kannan, & Ma"
+    journal: "Journal of Marketing"
+    year: 2018
+    text: >-
+      A randomised field experiment with an online publisher that gave away PDF books and sold paperbacks tested
+      the effect of adding a second paid version, an e-book or a hardcover. Paperback sales rose, more so for popular
+      or cheaper titles, and the e-book helped most when its price sat close to the paperback's. Customer-level choices
+      showed classic compromise and attraction effects. For any firm with a free tier, the layout of the paid options
+      matters as much as their price.
+  - doi: "10.1287/mnsc.1060.0548"
+    title: "Dynamic Mixed Duopoly: A Model Motivated by Linux vs. Windows"
+    authors: "Casadesus-Masanell & Ghemawat"
+    journal: "Management Science"
+    year: 2006
+    text: >-
+      This model sets a profit-seeking firm against a rival that charges nothing, as Windows faced Linux. Because users
+      learn on a product and make it more valuable for the next user, each side's position rests on how widely it is
+      already used. The paper works through how the contest unfolds over time and what it means for prices and
+      welfare. It is a useful lens on any market where a free entrant arrives after the paid leader has a large base of
+      skilled users.
+
+charts:
+  growth:
+    title: "Adobe's revenue growth by fiscal year, as analysts expect it (%)"
+    scale: [0, 14]
+    step: 2
+    unit: "%"
+    decimals: 0
+    bars:
+      - ["Fiscal 2026 (year now closing)", 12, true]
+      - ["Fiscal 2027 (forecast)", 9, false]
+      - ["Fiscal 2028 (forecast)", 8, false]
+    source: "Analyst consensus as reported by TIKR on 4 November 2026. Adobe's fiscal year ends in late November or early December. Forecasts, not results."
+
+sources:
+  - text: "ArtCraft launches seven free, open-source creative apps (Techaeris, 7 October 2026)."
+    url: "https://techaeris.com/2026/10/07/artcraft-launches-7-open-source-creative/"
+  - text: "Interview with ArtCraft co-founder Michael Caffrey on how the apps were built (Futurism, 8 October 2026)."
+    url: "https://futurism.com/future-society/adobe-creative-suite-software-open-source-artcraft"
+  - text: "What ArtCraft is, who built it and the open questions about it (Tatler Asia)."
+    url: "https://www.tatlerasia.com/lifestyle/arts/what-is-artcraft-ai-design-software-adobe-microsoft-alternative-pt"
+  - text: "ArtCraft's pricing for hosted AI generation (PBX Science)."
+    url: "https://pbxscience.com/?p=24118"
+  - text: "Hands-on test of the ArtCraft apps by Joe Foley (Creative Bloq, 13 October 2026)."
+    url: "https://www.creativebloq.com/news/i-tried-those-free-ai-coded-adobe-creative-cloud-clones-and-they-have-some-big-problems"
+  - text: "ArtCraft source code and licence (GitHub, storytold/artcraft)."
+    url: "https://github.com/storytold/artcraft"
+  - text: "Adobe's third-quarter fiscal 2026 results (Constellation Research, 10 September 2026)."
+    url: "https://www.constellationr.com/insights/news/adobe-reports-solid-q3-tops-1-billion-monthly-active-users"
+  - text: "HSBC's downgrade of Adobe and the figures behind it (TIKR, October 2026)."
+    url: "https://www.tikr.com/blog/hsbc-downgrades-adobe-adbe-stock-ai-disruption-risks"
+  - text: "Adobe's shares fall 26% as Wall Street questions its defence against AI competition (24/7 Wall St., 18 February 2026)."
+    url: "https://247wallst.com/investing/2026/02/18/adobe-stock-drops-26-as-wall-street-questions-its-defense-against-ai-competition/"
+  - text: "Adobe's share price, analyst ratings and growth forecasts (TIKR, 4 November 2026)."
+    url: "https://www.tikr.com/blog/adobe-is-down-30-this-year-did-its-last-quarter-show-any-sign-of-the-ai-threat"
+  - text: "Adobe agrees $150 million settlement over subscription practices (US Department of Justice, 13 March 2026)."
+    url: "https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online"
+  - text: "Adobe announces Anil Chakravarthy as president and chief executive from 1 December 2026 (Adobe, September 2026)."
+    url: "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+  - text: "Canva relaunches Affinity as a free app (MacRumors, 31 October 2025)."
+    url: "https://www.macrumors.com/2025/10/31/canva-relaunches-affinity-free-app/"
+  - text: "Burnham, T. A., Frels, J. K., & Mahajan, V. (2003). Consumer switching costs: A typology, antecedents, and consequences. *Journal of the Academy of Marketing Science*, 31(2), 109-126."
+    url: "https://doi.org/10.1177/0092070302250897"
+    link: "doi:10.1177/0092070302250897"
+  - text: "Casadesus-Masanell, R., & Ghemawat, P. (2006). Dynamic mixed duopoly: A model motivated by Linux vs. Windows. *Management Science*, 52(7), 1072-1084."
+    url: "https://doi.org/10.1287/mnsc.1060.0548"
+    link: "doi:10.1287/mnsc.1060.0548"
+  - text: "Gu, X., Kannan, P. K., & Ma, L. (2018). Selling the premium in freemium. *Journal of Marketing*, 82(6), 10-27."
+    url: "https://doi.org/10.1177/0022242918807170"
+    link: "doi:10.1177/0022242918807170"
+  - text: "Schivinski, B., Christodoulides, G., & Dąbrowski, D. (2016). Measuring consumers' engagement with brand-related social-media content. *Journal of Advertising Research*, 56(1), 64-80."
+    url: "https://doi.org/10.2501/JAR-2016-004"
+    link: "doi:10.2501/JAR-2016-004"
+  - text: "Shampanier, K., Mazar, N., & Ariely, D. (2007). Zero as a special price: The true value of free products. *Marketing Science*, 26(6), 742-757."
+    url: "https://doi.org/10.1287/mksc.1060.0254"
+    link: "doi:10.1287/mksc.1060.0254"
+  - text: "Zarantonello, L., Romani, S., Grappi, S., & Fetscherin, M. (2018). Trajectories of brand hate. *Journal of Brand Management*, 25(6), 549-560."
+    url: "https://doi.org/10.1057/s41262-018-0105-5"
+    link: "doi:10.1057/s41262-018-0105-5"
+source_note: >-
+  This special issue is my comment on a market event, written from the public reports and research listed above. Figures
+  are as reported there. A note on tools: ArtCraft was built with Anthropic's Claude, and I used Claude to research and
+  draft this comment. The views are my own.
+
+related_pages: [measuring-consumer-engagement-social-media-content]
