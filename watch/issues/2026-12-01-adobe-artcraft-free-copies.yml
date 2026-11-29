@@ -48,10 +48,10 @@ sections:
       DesignCraft for InDesign, with a seventh app for PDF files. They run on Mac, Windows and Linux with no account and no
       subscription, and most also run in a browser.
 
-      The team says most of the code was written by Anthropic's Claude, an AI model, in a matter of weeks, working from
-      public file specifications and from how the apps behave, not from Adobe's code. The editing tools cost nothing.
+      The team says it built the apps with Anthropic's Claude, an AI model, in a matter of weeks, working from public
+      file specifications and from how the apps behave, not from Adobe's code. The editing tools cost nothing.
       Generating images or video with hosted AI models is paid for in credits, or users can run open models on their own
-      computer. Within weeks the list had grown to copies of Word, Excel, PowerPoint, Figma, AutoCAD and Pro Tools.
+      computer. Within weeks the team had announced copies of Word, Excel, PowerPoint, Figma, AutoCAD and Pro Tools.
     facts:
       - ["Released", "October 2026"]
       - ["Apps at launch", "7, each modelled on an Adobe app"]
