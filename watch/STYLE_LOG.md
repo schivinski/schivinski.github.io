@@ -32,6 +32,12 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
 - re: \bexodus\b
 - re: \b(push|pushes|pushed|pushing) the other way\b
 - re: \b(protection|regulation|rules|law|laws|safeguards|oversight) (is|are|was|were) (thinner|thicker)\b
+- re: \bsits (where|mainly|largely|squarely|in|with|at|on)\b
+- re: \bwhere\b[^.]{0,40}\bsits\b
+- signs of strain
+- exposed at the edges
+- re: \bthe real risk\b
+- builds slowly
 - allow * :: spiral of silence
 - allow asmr-whisper-ads :: \bwhisper(s|ed|ing)?\b
 - allow sensory-words-grocery-reviews :: Sound: noise, loud, quiet
@@ -117,3 +123,27 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
 - **Not yet swept (forward-only until Bruno asks):** about 300 other uses of "gap" for a difference, about 30
   "ran/went/worked the other way" and 7 "dent".
 
+### 5. "sits", and lines that sound like AI (30 Nov 2026, special issue on Adobe and ArtCraft)
+- **Flagged (Bruno's comments in the doc):**
+  - "the pressure is real, though, and it sits where Adobe is weakest": "not a good word - change and update your library
+    for the mkt in 3".
+  - "software whose value sits mainly in its features": "sits is not academic".
+  - "The real risk builds slowly: free tools take students and occasional users, and a subscription many people resent
+    becomes harder to defend on features alone.": "last sentence reads like AI. rephrase it."
+  - "There are signs of strain": "sounds like AI".
+  - "Adobe is most exposed at the edges": "sounds like AI - name this segment, use marketing words."
+- **Rules:**
+  - Abstract things (risk, pressure, value, a problem) do not "sit" anywhere. Say what they come from, which customers they
+    affect, or where they are concentrated: "mainly among its most price-sensitive customers", "whose value comes mainly
+    from its features".
+  - Name customer groups with marketing terms (segment, price-sensitive, light or heavy users, entry level), not spatial
+    images such as "the edges".
+  - No stock analyst lines ("signs of strain") and no summary sentences built as "The real X builds slowly: A, and B".
+    State the fact plainly: "Some of the figures are weaker."
+- **Fixed:** "ArtCraft does put pressure on Adobe, mainly among its most price-sensitive customers."; "The first to switch
+  are likely to be students and occasional users, many of whom already resent paying a monthly fee."; "Some of the
+  figures are weaker."; "The segment most exposed to ArtCraft is Adobe's price-sensitive, light users: students,
+  hobbyists and small businesses."; "whose value comes mainly from its features".
+- **Not yet swept (forward-only until Bruno asks):** 37 earlier uses of "sits" across the live series and the look-back
+  tabs (`python3 scripts/style_check.py` lists them). Some are literal (a person or an object sitting somewhere) and would
+  stay; the abstract ones would be reworded.

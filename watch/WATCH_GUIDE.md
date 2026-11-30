@@ -542,3 +542,17 @@ hold; if any does not, use nothing, record why in the author log and tell Bruno 
   numbers, author emails and the email claim `sent#<issue>` belong to the numbered series only.
 - Titles and photos are agreed with Bruno before publishing, as for monthly issues. Images: `watch/images/special-<topic>.jpg`
   and `-og.jpg`.
+- **Bruno's edits to the first one (30 Nov 2026), now rules for every special issue:**
+  - **Recent research only.** Cite research from the last two or three years, preferably the current or previous year
+    (Bruno on 2003, 2006, 2007 and 2018 papers: "find something new. past 2-3 years at the most. better if 2026/25";
+    "that is way too old!!!"). An older paper only when it is Bruno's own and he asks for it (he chose Schivinski, 2021).
+  - **Bibliography, not cards.** The research goes in a "Bibliography" section as plain APA references with their DOI
+    links (`bibliography:` items with `text`, `url`, `doi`, `title`, `authors`, `journal`, `year`); no "Research behind"
+    summary cards. News and company sources stay in "Sources".
+  - **Bruno's own recommendations carry no citation** (he removed one: "those are my options"). Cite research for
+    findings, not for his advice; drop a sentence that would need a source it no longer has.
+  - **No facts box unless it adds something the prose does not** ("TABLE CAN GO - no added value").
+  - Bruno removed the note that Claude helped draft the piece; the source note says only what the comment is based on.
+- Bruno edits drafts in a Claude Docs doc made from the issue text. When he finishes, read the changes since the last
+  revision, carry every edit into the YAML, and mark each change made in reply to his notes with a yellow highlight in
+  the doc so he can check them without rereading.

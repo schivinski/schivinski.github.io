@@ -614,6 +614,15 @@ def comments_html(d: dict) -> str:
     return f'<section class="mw-voice" aria-label="{head}"><h2>{head}</h2>{"".join(items)}</section>'
 
 
+def bibliography_html(d: dict) -> str:
+    """'Bibliography' for a special issue (Bruno, 30 Nov 2026): the research it cites, as plain references with links."""
+    if not d.get("bibliography"):
+        return ""
+    items = "".join(f'<li>{md(b["text"])} <a href="{esc(b["url"])}">{esc(b.get("link") or b["url"])}</a></li>'
+                    for b in d["bibliography"])
+    return f'<section id="bibliography" class="mw-source"><h2>Bibliography</h2><ul class="mw-list">{items}</ul></section>'
+
+
 def sources_html(d: dict) -> str:
     """'Sources' for a special issue: the reports and papers the comment draws on, plus an optional disclosure note."""
     items = "".join(f'<li>{md(s["text"])}' + (f' <a href="{esc(s["url"])}">{esc(s.get("link") or "Read it")}</a>' if s.get("url") else "")
@@ -668,6 +677,7 @@ def body(d: dict, prev_next: tuple, data: list) -> str:
                              for a in d["also"]) + "</div></section>")
     oa = (f' Open access ({esc(p["licence"])}): free to read at the publisher.' if p.get("open_access") else "")
     if is_special(d):
+        out.append(bibliography_html(d))
         out.append(sources_html(d))
     else:
         out.append(f'<section id="source" class="mw-source"><h2>Source</h2><p class="mw-cite">{apa_linked(p, cites)}</p>'
@@ -723,7 +733,9 @@ def jsonld(d: dict, url: str) -> str:
          **({"genre": "Commentary"} if is_special(d) else {}),
          "keywords": ", ".join(d["keywords"]), "inLanguage": "en", "wordCount": words,
          "about": lead + [{"@type": "Thing", "name": t} for t in d.get("about", []) + d.get("topics", [])],
-         "citation": lead + [scholarly(a["doi"], a["title"], [a["authors"]], a["journal"], a["year"]) for a in d.get("also", [])],
+         "citation": lead + [scholarly(a["doi"], a["title"], [a["authors"]], a["journal"], a["year"]) for a in d.get("also", [])]
+                     + [scholarly(b["doi"], b["title"], [b["authors"]], b["journal"], b["year"]) for b in d.get("bibliography", [])
+                        if b.get("doi")],
          "isAccessibleForFree": True},
         {"@type": "FAQPage", "@id": f"{url}#faq",
          "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": plain(f["a"])}}
