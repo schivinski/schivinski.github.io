@@ -219,9 +219,23 @@ def test_export_only_sends_when_switched_on(tmp_path, monkeypatch):
     monkeypatch.setattr(send_issue, "ROOT", tmp_path)
     wk = dt.date.fromisoformat(ISSUES[-1]["week_of"])
     assert send_issue.export({**CFG, "send": True, "endpoint": ""}, wk)["send"] is False
-    out = send_issue.export({**CFG, "send": True, "endpoint": "https://x"}, wk)
+    no_specials = {**CFG, "email_special_issues": []}
+    out = send_issue.export({**no_specials, "send": True, "endpoint": "https://x"}, wk)
     assert out["send"] is True and out["issue"] == ISSUES[-1]["issue"] and "html" in out
     assert send_issue.export(CFG, wk + dt.timedelta(days=40))["issue"] is None
+
+
+def test_special_issue_is_emailed_only_when_listed(tmp_path, monkeypatch):
+    monkeypatch.setattr(send_issue, "ROOT", tmp_path)
+    slug = "adobe-artcraft-free-copies"
+    assert all(d["slug"] != slug for d in send_issue.live_issues({"email_special_issues": []}))
+    d = next(x for x in send_issue.live_issues({"email_special_issues": [slug]}) if x["slug"] == slug)
+    assert send_issue.send_key(d) == 20261201          # never clashes with a real issue number
+    subject, body, text = send_issue.build_email(d)
+    assert "Special issue · " in body and "utm_campaign=special-" + slug in text
+    out = send_issue.export({**CFG, "email_special_issues": [slug], "send": True, "endpoint": "https://x"},
+                            dt.date(2026, 12, 1))
+    assert out["issue"] == 20261201 and out["slug"] == slug and out["kind"] == "comment"
 
 
 def email():

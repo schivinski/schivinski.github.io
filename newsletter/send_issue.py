@@ -44,12 +44,14 @@ def support_url() -> str:
     return ((yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("url") or "") if f.exists() else ""
 
 
-def live_issues() -> list[dict]:
+def live_issues(cfg: dict | None = None) -> list[dict]:
+    specials = set((cfg or {}).get("email_special_issues") or [])
     out = []
     for f in sorted(ISSUES.glob("*.yml")):
         d = yaml.safe_load(f.read_text(encoding="utf-8"))
-        # Special issues (kind: comment, no issue number) are not emailed unless Bruno decides otherwise (30 Nov 2026)
-        if d.get("status") == "live" and d.get("kind") != "comment":
+        # Special issues (kind: comment, no issue number) are not emailed unless Bruno decides otherwise (30 Nov 2026):
+        # list the slug under email_special_issues in watch/newsletter.yml (Bruno, 1 Dec 2026: Adobe and ArtCraft).
+        if d.get("status") == "live" and (d.get("kind") != "comment" or d.get("slug") in specials):
             out.append(d)
     return sorted(out, key=lambda d: d["week_of"])
 
@@ -61,16 +63,27 @@ def current_issue(issues: list[dict], cfg: dict, today: dt.date) -> dict | None:
     return hits[-1] if hits else None
 
 
+def is_special(d: dict) -> bool:
+    return d.get("kind") == "comment"
+
+
+def send_key(d: dict) -> int:
+    """The number the AWS sender records a send under (sent#<n>). A special issue has no issue number, so it uses its
+    date as YYYYMMDD (e.g. 20261201), which can never clash with a real issue number."""
+    return int(d["week_of"].replace("-", "")) if is_special(d) else int(d["issue"])
+
+
 def issue_url(d: dict, campaign: bool = True) -> str:
     u = f"{SITE}/watch/posts/{d['slug']}/"
-    return u + (f"?utm_source=marketing-in-3&utm_medium=email&utm_campaign=issue-{d['issue']}" if campaign else "")
+    camp = f"special-{d['slug']}" if is_special(d) else f"issue-{d['issue']}"
+    return u + (f"?utm_source=marketing-in-3&utm_medium=email&utm_campaign={camp}" if campaign else "")
 
 
 # ------------------------------------------------------------------ the email
 def build_email(d: dict, unsubscribe: str = "{{amazonSESUnsubscribeUrl}}") -> tuple[str, str, str]:
     """(subject, html, text) for one issue. `unsubscribe` is SES's placeholder, filled in per reader."""
     url = issue_url(d)
-    kicker = f"Issue {d['issue']} · {dateline(d)}"
+    kicker = f"Special issue · {dateline(d)}" if is_special(d) else f"Issue {d['issue']} · {dateline(d)}"
     subject = d["short_title"]
     pre = plain(d["description"])
     img = d["image"]
@@ -179,12 +192,12 @@ def build_email(d: dict, unsubscribe: str = "{{amazonSESUnsubscribeUrl}}") -> tu
 
 
 def export(cfg: dict, today: dt.date) -> dict:
-    d = current_issue(live_issues(), cfg, today)
+    d = current_issue(live_issues(cfg), cfg, today)
     out = {"generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "issue": None,
            "send": bool(cfg.get("send")) and bool(cfg.get("endpoint"))}
     if d:
         subject, body, text = build_email(d)
-        out.update({"issue": d["issue"], "slug": d["slug"], "week_of": d["week_of"], "url": issue_url(d, False),
+        out.update({"issue": send_key(d), "kind": d.get("kind", "issue"), "slug": d["slug"], "week_of": d["week_of"], "url": issue_url(d, False),
                     "subject": subject, "html": body, "text": text})
     f = ROOT / "watch" / "email" / "latest.json"
     f.parent.mkdir(parents=True, exist_ok=True)
@@ -205,16 +218,17 @@ def main() -> int:
         out = export(cfg, today)
         print(f"Email export: issue {out['issue'] or 'none'} for the week of {today.isoformat()}, send={out['send']}")
         return 0
-    issues = live_issues()
+    issues = live_issues(cfg)
     d = next((x for x in issues if x.get("issue") == a.issue), None) if a.issue else current_issue(issues, cfg, today)
     if not d:
         print("No issue to preview.")
         return 1
     OUT.mkdir(exist_ok=True)
     subject, body, text = build_email(d, unsubscribe="#unsubscribe")
-    (OUT / f"issue-{d['issue']}.html").write_text(body, encoding="utf-8")
-    (OUT / f"issue-{d['issue']}.txt").write_text(f"Subject: {subject}\n\n{text}", encoding="utf-8")
-    print(f"Preview of issue {d['issue']} ({subject}) in {OUT}")
+    name = f"issue-{send_key(d)}"
+    (OUT / f"{name}.html").write_text(body, encoding="utf-8")
+    (OUT / f"{name}.txt").write_text(f"Subject: {subject}\n\n{text}", encoding="utf-8")
+    print(f"Preview of {name} ({subject}) in {OUT}")
     return 0
 
 

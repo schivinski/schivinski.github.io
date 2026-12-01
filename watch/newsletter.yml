@@ -9,6 +9,11 @@
 endpoint: "https://qewbdm3gpjxh42mawu5n6ac37m0hlcgm.lambda-url.ap-southeast-2.on.aws/"   # signup function URL (deploy.sh prints it), e.g. https://xxxx.lambda-url.ap-southeast-2.on.aws/
 send: true                   # false = nothing goes to the list (test emails still work)
 
+# Special issues (kind: comment, no issue number) are not emailed unless their slug is listed here. Each is sent once,
+# recorded in AWS under its date as YYYYMMDD (so it never clashes with an issue number).
+email_special_issues:
+  - adobe-artcraft-free-copies     # Bruno, 1 Dec 2026: "please send the email to the subscribers for the special issue"
+
 # An issue is emailed only if its "week of" date is the current week (Melbourne time), so issues filled in for
 # earlier weeks never go out by email. Each issue is sent once (recorded in AWS).
 window_days_before: 2
