@@ -2,7 +2,7 @@
 """Post-render: add social share buttons to every Marketing in 3 issue and every paper page.
 
 Pages that get the buttons: watch/posts/<issue>/index.html and papers/<slug>.html (papers are only built once locked).
-One block per page, at the end of the article: a "Know someone who should read this?" card with small round logo
+Issues: a bare row of logo buttons right below the short answer (Bruno, 2 Dec 2026). Papers: one block at the end of the article: a "Know someone who should read this?" card with small round logo
 buttons. Networks: LinkedIn, Bluesky, X, Threads, Facebook, WhatsApp, Reddit, Telegram, email, copy link (also the way
 to reach Discord, Slack and Mastodon, which have no share URL), plus the phone's own share sheet where offered.
 
@@ -70,6 +70,14 @@ CSS = """<style id="mw-share-css">
 .mw-share-btn:focus-visible{outline:3px solid #e0a12a;outline-offset:2px}
 .mw-share-btn.is-done{background:#1b7a45}
 .mw-share-native{display:none}
+.mw-share-top{margin:1.1rem 0 1.8rem;padding:0;border:0;background:none;border-radius:0}
+.mw-share-top .mw-share-row{gap:.1rem;margin-left:-.5rem}
+.mw-share-top .mw-share-btn{width:2.75rem;height:2.75rem;background:none;color:#2e374b!important;opacity:.62;box-shadow:none;border-radius:8px;transition:opacity .2s ease,transform .15s ease}
+.mw-share-top .mw-share-btn svg{width:1.4rem;height:1.4rem}
+.mw-share-top .mw-share-btn:hover,.mw-share-top .mw-share-btn:focus-visible{opacity:1;transform:none;box-shadow:none;filter:none}
+.mw-share-top .mw-share-btn.is-done{background:none;color:#1b7a45!important;opacity:1}
+.mw-share-top .mw-share-status{margin:.1rem 0 0;min-height:0}
+.mw-share-top .mw-share-status:empty{display:none}
 .mw-share-status{margin:.5rem 0 0;min-height:1.1rem;font-size:.85rem;color:#1b7a45}
 @media (max-width:560px){.mw-share{padding:1.1rem}}
 @media print{.mw-share{display:none}}
@@ -94,7 +102,7 @@ document.querySelectorAll('.mw-share').forEach(function(box){
 })();</script>"""
 
 
-def block(url: str, title: str) -> str:
+def block(url: str, title: str, top: bool = False) -> str:
     u, t = quote(url, safe=""), quote(title, safe="")
     items = []
     for key, label, colour, tpl in NETWORKS:
@@ -105,6 +113,10 @@ def block(url: str, title: str) -> str:
     items.append(f'<li><button type="button" class="mw-share-btn" style="--c:#15203b" data-share-copy title="Copy link" aria-label="Copy link">{glyph("copy")}<span>Copy link</span></button></li>')
     items.append(f'<li><button type="button" class="mw-share-btn mw-share-native" style="--c:#8a5a00" data-share-native title="More sharing options" aria-label="More sharing options">{glyph("native")}<span>More</span></button></li>')
     attrs = f'data-url="{html.escape(url, quote=True)}" data-title="{html.escape(title, quote=True)}"'
+    if top:  # icons only, straight under the short answer (Bruno, 2 Dec 2026)
+        return (f'<div class="mw-share mw-share-top" {attrs} role="group" aria-label="Share this issue">'
+                f'<ul class="mw-share-row">{"".join(items)}</ul>'
+                f'<p class="mw-share-status" role="status" aria-live="polite"></p></div>')
     return (f'<aside class="mw-share" {attrs} aria-labelledby="mw-share-h"><h2 id="mw-share-h">Know someone who should read this?</h2>'
             f'<p class="mw-share-lead">Send it to a colleague or post it to your network. One click opens the page ready to share.</p>'
             f'<ul class="mw-share-row" aria-label="Share this page">{"".join(items)}</ul>'
@@ -132,8 +144,12 @@ def main() -> None:
         title = html.unescape(m.group(1)).replace(" – Bruno Schivinski", "").strip() if m else "Marketing in 3"
         if len(title) > 200:
             title = title[:197].rstrip() + "…"
-        head, _, tail = s.rpartition("</main>")
-        s = head + block(url, title) + "\n</main>" + tail
+        ans = re.search(r'<section class="mw-answer".*?</section>', s, re.S) if kind == "post" else None
+        if ans:  # issues: icons right below the short answer
+            s = s[:ans.end()] + "\n" + block(url, title, top=True) + s[ans.end():]
+        else:    # papers (and issues without a short answer): the card at the end of the article
+            head, _, tail = s.rpartition("</main>")
+            s = head + block(url, title) + "\n</main>" + tail
         s = s.replace("</head>", CSS + "\n</head>", 1)
         s = s.replace("</body>", JS + "\n</body>", 1)
         f.write_text(s, encoding="utf-8")
