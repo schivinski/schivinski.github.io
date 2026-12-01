@@ -387,9 +387,15 @@ hold; if any does not, use nothing, record why in the author log and tell Bruno 
   project doc `claude/mkt3-author-thankyou-template.md` did not work: Chrome or the Claude extension not reachable, the
   paste check failed, From could not be switched to hello@marketingin3.com, or Gmail gave an error.
 - Never send the connector draft as it is (its HTML is degraded), and never switch to another sending route or address.
-- Schedule a retry about 3 hours later with `send_later` (delay_minutes 180) into the same session. The retry message is
-  self-contained: issue number, slug, draft id, To, Cc, the `--salutation` and `--cc` values, and "follow the template
-  procedure and this rule".
+- Schedule the retry about 3 hours later as a NEW one-off cloud scheduled task: `create_trigger` with `run_once_at` set
+  3 hours ahead and `initiation` own_followup. Never use `send_later`, which reopens the same session (fix of 1 December
+  2026: the issue 54 to 56 invitations failed 12 times over 30 hours because every retry reopened the session whose Chrome
+  link had stuck, while Chrome itself was back online; a fresh session reached Chrome at once). The retry prompt is
+  self-contained, because it starts a fresh session: issue number, slug, draft id, To, Cc, the `--salutation` and `--cc`
+  values, the repo to clone, and "follow the template procedure and this rule". It starts by calling the Claude in Chrome
+  tab tool; if Chrome is not reachable it schedules the next retry the same way and stops.
+- The same rule covers every author email sent through Chrome: comment invitations, thank-yous and "your comment is now
+  live" notes.
 - Each retry first checks Gmail Sent (`in:sent to:<To address> subject:"featured in Marketing in 3" newer_than:14d`). If it
   is already sent (by an earlier retry or by Bruno), stop: no second email. Otherwise run the send procedure again
   (rebuild `newsletter/out/` with `author_email.py` if it is missing; reuse the draft if it still exists, else create a
