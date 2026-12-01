@@ -349,6 +349,14 @@ hold; if any does not, use nothing, record why in the author log and tell Bruno 
    issues. No photo sent: the comment shows without one.
 7. **No duplicates.** The comment is not already on the issue (or staged), and the issue carries at most two comments.
 
+### Accepted replies run end to end without Bruno (Bruno, 2 Dec 2026)
+"if someone replies and send a headshot - automatically it will have their comment, the email confirming and all
+that". When a reply passes all seven checks, nothing waits for Bruno: the comment and headshot go into the issue
+(staged, then added by the issue run; or added straight to a live issue), and the author gets the confirming email
+without asking him first. That email is the publication-day thank-you, which opens with "Your comment is in the issue,
+next to your name", or the "Your comment is now live" note when the issue was already live. Bruno is told afterwards,
+in the run's report. Only a failed check, a question, a decline or anything unclear goes to him first.
+
 ### Where an accepted reply goes
 - **Issue not live yet:** stage it in the private repo schivinski/m3-papers under `authors/`: the processed photo as
   `authors/YYYY-MM-DD-<surname>.jpg` and the details in `authors/issue-NN.yml` (issue, date, DOI, name as printed,
