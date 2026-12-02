@@ -188,6 +188,19 @@ a:hover { color: $amber-text; }
   box-shadow: 0 0 0 3px $ink, 0 0 0 5px rgba($amber, .85); }
 @media (max-width: 560px) { .id-row { flex-direction: column; align-items: flex-start; } .portrait { width: 112px; height: 112px; } }
 
+/* home: vertical portrait beside name and affiliation, top and bottom aligned */
+.id-tall { align-items: stretch; gap: 1.8rem; margin-bottom: 1.6rem; }
+.id-tall .id-text { display: flex; flex-direction: column; justify-content: space-between; }
+.id-tall h1 { line-height: .86; margin: 0; transform: translateY(.04em); }
+.id-tall .role { margin: 0; font-size: 1rem; line-height: 1.5; max-width: 22rem; transform: translateY(.5em); }
+.portrait-tall { width: 190px; height: auto; min-height: 238px; border-radius: 10px; object-fit: cover; object-position: 50% 20%; flex: none; }
+@media (max-width: 560px) {
+  .id-tall { flex-direction: row; gap: 1rem; }
+  .id-tall .portrait-tall { width: 118px; min-height: 148px; }
+  .id-tall h1 { font-size: 1.9rem; }
+  .id-tall .role { font-size: .85rem; }
+}
+
 /* ---------- publication list: link to paper pages ---------- */
 .pub-more { font-size: .8rem; font-weight: 600; color: $ink; background: rgba($amber, .22); border-radius: 999px; padding: .05rem .55rem; }
 

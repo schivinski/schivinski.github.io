@@ -27,12 +27,14 @@ description: "Bruno Schivinski, Associate Professor of Marketing at Gdańsk Univ
 <section class="home-hero">
   <div class="wrap">
     <div>
-      <div class="id-row">
-        <img class="portrait" src="assets/bruno-m3.jpg" alt="Bruno Schivinski" width="140" height="140">
-        <h1>Bruno Schivinski</h1>
+      <div class="id-row id-tall">
+        <img class="portrait-tall" src="assets/bruno-tall.jpg" alt="Bruno Schivinski" width="190" height="238">
+        <div class="id-text">
+          <h1>Bruno Schivinski</h1>
+          <p class="role">Associate Professor of Marketing, Department of Marketing,
+            Faculty of Management and Economics, Gdańsk University of Technology</p>
+        </div>
       </div>
-      <p class="role">Associate Professor of Marketing, Department of Marketing,
-        Faculty of Management and Economics, Gdańsk University of Technology</p>
       <p class="thesis">I study how people engage with brands, and with each other, in digital media.</p>
       <nav class="links" aria-label="Profiles">
         <a href="https://scholar.google.pl/citations?user=f-iKGD8AAAAJ">Google Scholar</a>
