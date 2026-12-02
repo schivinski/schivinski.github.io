@@ -686,7 +686,7 @@ def body(d: dict, prev_next: tuple, data: list) -> str:
                    f'Numbers are as reported by the authors; read the article for full methods.</p></section>')
     out.append(related_pages_html(d.get("related_pages") or [], p.get("doi", "")))
     out.append(keep_reading(d, data))
-    out.append('<div class="mw-author"><img src="../../../assets/bruno.jpg" alt="Bruno Schivinski" width="64" height="64">'
+    out.append('<div class="mw-author"><img src="../../../assets/bruno-m3.jpg" alt="Bruno Schivinski" width="64" height="64">'
                '<div><p><strong>Bruno Schivinski</strong> is Associate Professor of Marketing at Gdańsk University of '
                'Technology. He studies how consumers engage with brands in digital and social media.</p>'
                '<p><a href="../../../index.html">About Bruno</a> · <a href="../../index.html">All Marketing in 3 issues</a> · '
