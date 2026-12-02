@@ -119,8 +119,8 @@ partners:
     logo: "assets/partners/smartpls.png"
     kind: "sponsor"
     badge: "Sponsored course"
-    label: "Course sponsor · Birkbeck, 2017–2019"
-    text: "Students learned partial least squares structural equation modelling (PLS-SEM) hands-on in SmartPLS."
+    label: "Sponsored by SmartPLS · Birkbeck, 2017–2019"
+    text: "This course was sponsored by SmartPLS. Students learned partial least squares structural equation modelling (PLS-SEM) hands-on."
   jamovi:
     name: "jamovi"
     url: "https://www.jamovi.org"
