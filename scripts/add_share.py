@@ -71,10 +71,10 @@ CSS = """<style id="mw-share-css">
 .mw-share-btn.is-done{background:#1b7a45}
 .mw-share-native{display:none}
 .mw-share.mw-share-top{margin:-1.1rem 0 1.6rem;padding:0;border:0;background:none;border-radius:0}
-.mw-share-top .mw-share-row{gap:.1rem;justify-content:flex-end;margin-right:-.75rem}
+.mw-share-top .mw-share-row{gap:.1rem;justify-content:flex-end;margin-right:-.8rem}
 .mw-share-top .mw-share-status{text-align:right}
-.mw-share-top .mw-share-btn{width:2.75rem;height:2.75rem;background:none;color:#2e374b!important;opacity:.62;box-shadow:none;border-radius:8px;transition:opacity .2s ease,transform .15s ease}
-.mw-share-top .mw-share-btn svg{width:1.4rem;height:1.4rem}
+.mw-share-top .mw-share-btn{width:2.5rem;height:2.5rem;background:none;color:#2e374b!important;opacity:.62;box-shadow:none;border-radius:8px;transition:opacity .2s ease,transform .15s ease}
+.mw-share-top .mw-share-btn svg{width:1.15rem;height:1.15rem}
 .mw-share-top .mw-share-btn:hover,.mw-share-top .mw-share-btn:focus-visible{opacity:1;transform:none;box-shadow:none;filter:none}
 .mw-share-top .mw-share-btn.is-done{background:none;color:#1b7a45!important;opacity:1}
 .mw-share-top .mw-share-status{margin:.1rem 0 0;min-height:0}
