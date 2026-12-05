@@ -2,7 +2,8 @@
 # Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md. Built by scripts/build_watch.py.
 # Bruno edited the text in the doc "Special issue: Adobe and ArtCraft" on 30 Nov 2026; this file carries his edits.
 kind: comment
-week_of: "2026-12-01"            # Tuesday 1 December 2026, agreed with Bruno on 30 Nov 2026
+week_of: "2026-12-03"            # Thursday 3 December 2026 (Bruno, 5 Dec 2026: first published Tue 1 Dec; date moved to the Thursday slot, which had no issue)
+email_key: 20261201              # the subscriber email went out on 1 Dec under this number; keeping it means the date change sends nothing
 slug: adobe-artcraft-free-copies
 status: live
 

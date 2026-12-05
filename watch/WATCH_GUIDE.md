@@ -541,7 +541,7 @@ in the run's report. Only a failed check, a question, a decline or anything uncl
   Project copy. Fixes to live issues are republished with no emails (see the log).
 
 ## Special issues: Bruno's comment on a market event (Bruno, 30 November 2026)
-- First one: ArtCraft and Adobe (watch/issues/2026-12-01-adobe-artcraft-free-copies.yml, `status: draft` until Bruno
+- First one: ArtCraft and Adobe (watch/issues/2026-12-03-adobe-artcraft-free-copies.yml, `status: draft` until Bruno
   agrees the title, photo and date). Bruno: "a special issue, a comment ... that would follow the structure of mkt3, but
   being a comment on the issue and how companies can handle w/ that".
 - Fields: `kind: comment`, no `issue:` number and no `paper:` block. The page keeps the issue layout (short answer,
