@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "scholar_snapshot": "2026-11-23",
  "baseline": "2026-11-23",
  "h_index": 34,
@@ -122,7 +122,7 @@
    "need": 10,
    "per_month": 0.56,
    "velocity_source": "openalex",
-   "months_to_cross": 17.8,
+   "months_to_cross": 17.9,
    "year": 2024,
    "title": "What if utilitarian products are regarded as high-status? The moderate role of iconic and popular as two dimensions of brand Coolness"
   },
@@ -132,7 +132,7 @@
    "need": 5,
    "per_month": 0.27,
    "velocity_source": "openalex",
-   "months_to_cross": 18.2,
+   "months_to_cross": 18.3,
    "year": 2021,
    "title": "Empirical evidence for robust personality-gaming disorder associations from a large-scale international investigation applying the APA and WHO frameworks"
   },
@@ -142,7 +142,7 @@
    "need": 10,
    "per_month": 0.48,
    "velocity_source": "openalex",
-   "months_to_cross": 20.9,
+   "months_to_cross": 21.0,
    "year": 2022,
    "title": "Online Gambling Disorder Questionnaire (OGD-Q): An item response theory examination"
   },
@@ -152,7 +152,7 @@
    "need": 10,
    "per_month": 0.46,
    "velocity_source": "openalex",
-   "months_to_cross": 21.7,
+   "months_to_cross": 21.8,
    "year": 2024,
    "title": "Translating the user-avatar bond into depression risk: A preliminary machine learning study"
   },
@@ -162,7 +162,7 @@
    "need": 10,
    "per_month": 0.36,
    "velocity_source": "openalex",
-   "months_to_cross": 27.9,
+   "months_to_cross": 28.0,
    "year": 2021,
    "title": "Where Do Online Games Fit into the Health Behaviour Ecology of Emerging Adults: A Scoping Review"
   },
@@ -172,7 +172,7 @@
    "need": 10,
    "per_month": 0.1,
    "velocity_source": "openalex",
-   "months_to_cross": 104.5,
+   "months_to_cross": 105.0,
    "year": 2019,
    "title": "The Effect of Online Reviews on Consumer-Based Brand Equity: Case-Study of the Polish Restaurant Sector"
   },
