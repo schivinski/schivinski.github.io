@@ -119,7 +119,7 @@ def block(url: str, title: str, top: bool = False) -> str:
                 f'<ul class="mw-share-row">{"".join(items)}</ul>'
                 f'<p class="mw-share-status" role="status" aria-live="polite"></p></div>')
     return (f'<aside class="mw-share" {attrs} aria-labelledby="mw-share-h"><h2 id="mw-share-h">Know someone who should read this?</h2>'
-            f'<p class="mw-share-lead">Send it to a colleague or post it to your network. One click opens the page ready to share.</p>'
+            f'<p class="mw-share-lead">Send it to a colleague or post it to your network.</p>'
             f'<ul class="mw-share-row" aria-label="Share this page">{"".join(items)}</ul>'
             f'<p class="mw-share-status" role="status" aria-live="polite"></p></aside>')
 
