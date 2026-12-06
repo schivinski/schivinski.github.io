@@ -44,6 +44,9 @@ def variants(p: dict) -> list[dict]:
     return p["tabs"] if p.get("tabs") else [dict(p, id="", service=p["id"])]
 
 
+PAGES = {"sem": "/mentoring/sem-mentoring.html", "review": "/mentoring/expert-review.html"}
+
+
 def plan(p: dict) -> str:
     sig = " mt-plan-signature" if p.get("badge") else ""
     badge = f'<span class="mt-badge">{esc(p["badge"])}</span>' if p.get("badge") else ""
@@ -70,7 +73,8 @@ def plan(p: dict) -> str:
         prices.append(part(v, k, f'<p class="mt-price"><span class="mt-amount">{rng(v["min"], v["max"])}</span>'
                                   f'<span class="mt-unit">{esc(v["unit"])}</span></p>'))
         bodies.append(part(v, k, f'{scale}<ul class="mt-incl">{incl}</ul>'))
-        ctas.append(part(v, k, f'<a class="mt-btn mt-plan-cta" href="#request" data-service="{esc(v["service"])}">{esc(v["cta"])}</a>'))
+        ctas.append(part(v, k, f'<a class="mt-btn mt-plan-cta" href="#request" data-service="{esc(v["service"])}">{esc(v["cta"])}</a>'
+                               + (f'<a class="mt-more-link" href="{esc(PAGES[p["id"]])}">Details and FAQ &rarr;</a>' if p["id"] in PAGES else "")))
     toggle = ""
     if tabbed:
         toggle = ('<div class="mt-toggle" role="group" aria-label="Who is it for">'
