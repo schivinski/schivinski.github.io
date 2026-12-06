@@ -1089,3 +1089,4 @@ $sponsor: #047af0; $sponsor-text: #0559b8; $collab: #3e6da9; $collab-text: #2f5a
 .sv-wrap > section.mt-faq { padding: 2.4rem 0 3rem; }
 .sv-wrap .mt-faq summary { list-style-position: inside; }
 @media (max-width: 760px) { .sv-wrap > section.mt-request { padding: 1.4rem; } }
+.mt-wrap .anchorjs-link { display: none !important; }
