@@ -996,3 +996,86 @@ $sponsor: #047af0; $sponsor-text: #0559b8; $collab: #3e6da9; $collab-text: #2f5a
 .paper-cta-form .mw-email-text p { margin: 0; font-size: .95rem; }
 .paper-cta-form .mw-email-note:empty { display: none; }
 .paper-mentor { margin: -.6rem 0 1.6rem; font-size: .95rem; color: $muted; }
+
+/* Mentoring: dedicated service pages (/mentoring/<service>.html), built by scripts/build_mentoring_services.py */
+.sv-wrap section { padding: 0 0 3rem; }
+.sv-wrap > section + section { padding-top: 2.4rem; border-top: 1px solid $rule; }
+.sv-wrap > .sv-hero + section { border-top: 0; padding-top: 0; }
+.sv-crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; font-size: .88rem; color: $muted; margin: 0 0 1.6rem; }
+.sv-crumbs a { color: $muted; text-decoration: none; }
+.sv-crumbs a:hover { color: $ink; text-decoration: underline; }
+.sv-crumbs [aria-current] { color: $ink; font-weight: 600; }
+.sv-eyebrow { font-size: .85rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: $amber-text; margin: 0 0 .6rem; }
+
+/* hero */
+.sv-hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2.4rem; align-items: start; padding-bottom: 2.6rem; }
+.sv-hero .mt-ctas { margin-bottom: 0; }
+.sv-glance { background: $ink; color: #d9deea; border-radius: 18px; padding: 1.6rem 1.7rem; }
+.sv-glance h2 { color: #fff; font-size: 1.25rem; margin: 0 0 1rem; }
+.sv-glance ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.sv-glance li { display: flex; gap: .9rem; align-items: center; }
+.sv-glance .mt-plan-icon { width: 2.5rem; height: 2.5rem; }
+.sv-k { display: block; font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; color: #aeb7cc; }
+.sv-v { display: block; font-size: .98rem; line-height: 1.4; color: #fff; }
+
+/* who it is for */
+.sv-fit-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.sv-yes h3, .sv-no h3 { margin: 0 0 .8rem; }
+.sv-no { background: $surface; border: 1px solid $rule; border-radius: 16px; padding: 1.4rem 1.4rem 1.5rem; }
+.sv-no .mt-plan-icon { margin-bottom: .8rem; }
+.sv-no p { margin: 0; font-size: .95rem; line-height: 1.6; color: $muted; }
+.sv-wrap .mt-incl { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
+.sv-wrap .mt-incl li { display: flex; gap: .65rem; align-items: flex-start; line-height: 1.5; }
+.sv-wrap .mt-tick { flex: none; color: $amber-text; margin-top: .15rem; }
+
+/* card grids */
+.sv-cards { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 1.1rem; }
+.sv-cards > li { background: $surface; border: 1px solid $rule; border-radius: 16px; padding: 1.3rem 1.3rem 1.4rem; display: flex; flex-direction: column; gap: .55rem; }
+.sv-cards h3 { font-size: 1.1rem; margin: .3rem 0 0; }
+.sv-cards p { margin: 0; font-size: .93rem; line-height: 1.55; color: $muted; }
+.sv-cards .mt-price { color: $ink; }
+.sv-cards .mt-btn { margin-top: auto; align-self: flex-start; }
+.sv-docs-grid > li, .sv-price-grid > li { gap: .6rem; }
+.sv-docs-grid .mt-btn, .sv-price-grid .mt-btn { margin-top: auto; font-size: .9rem; padding: .6rem 1rem; }
+.sv-notes { list-style: disc; padding-left: 1.2rem; margin: 1.4rem 0 0; display: grid; gap: .5rem; font-size: .93rem; color: $muted; max-width: 52rem; }
+.sv-inst { display: flex; flex-wrap: wrap; gap: 1rem 1.6rem; align-items: center; justify-content: space-between; margin-top: 1.8rem; padding: 1.3rem 1.5rem; border-radius: 16px; background: $ink; color: #d9deea; }
+.sv-inst p { margin: 0; max-width: 40rem; }
+
+/* how it runs */
+.sv-steps { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; gap: 0; max-width: 46rem; position: relative; }
+.sv-steps li { display: grid; grid-template-columns: 4.2rem 1fr; gap: 0 1.1rem; padding-bottom: 1.5rem; position: relative; }
+.sv-steps li::before { content: ""; position: absolute; left: 2.1rem; top: 2.5rem; bottom: .2rem; width: 2px; background: $amber; opacity: .45; }
+.sv-steps li:last-child { padding-bottom: 0; }
+.sv-steps li:last-child::before { display: none; }
+.sv-step-n { display: grid; place-items: center; min-width: 2.6rem; height: 2.6rem; padding: 0 .5rem; border-radius: 999px; background: $ink; color: #fff; font-weight: 600; font-size: .9rem; justify-self: center; position: relative; z-index: 1; box-shadow: 0 0 0 5px $paper; white-space: nowrap; }
+.sv-steps h3 { margin: .35rem 0 .25rem; font-size: 1.08rem; }
+.sv-steps p { margin: 0; font-size: .95rem; color: $muted; line-height: 1.55; }
+
+/* what you take away */
+.sv-wrap .sv-keep { display: grid; grid-template-columns: auto 1fr; gap: 1.4rem; align-items: start; background: $surface; border: 1px solid $rule; border-radius: 18px; padding: 1.8rem 2rem; margin-bottom: 3rem; }
+.sv-wrap > .sv-keep { border-top: 1px solid $rule; padding-top: 1.8rem; }
+.sv-keep h2 { margin: 0 0 1rem; font-size: 1.5rem; }
+
+/* evidence, credentials, related */
+.sv-proof .mt-lede { margin-bottom: 0; }
+.sv-proof .sv-cards a, .sv-related .sv-cards a { color: inherit; text-decoration: none; display: flex; flex-direction: column; gap: .55rem; height: 100%; }
+.sv-proof .sv-cards > li, .sv-related .sv-cards > li { padding: 0; }
+.sv-proof .sv-cards a { padding: 1.3rem 1.3rem 1.4rem; }
+.sv-related .sv-cards a { padding: 1.2rem 1.3rem; flex-direction: row; align-items: flex-start; gap: .9rem; }
+.sv-proof .sv-cards > li:hover, .sv-related .sv-cards > li:hover { border-color: $amber; background: rgba($amber, .07); }
+.sv-more { display: inline-flex; align-items: center; gap: .4rem; margin-top: auto; font-weight: 600; font-size: .9rem; color: $ink; }
+.sv-more .mt-ico { width: 1rem; height: 1rem; }
+.sv-related > p { margin: 1.4rem 0 0; }
+.sv-creds .mt-creds { margin: 0; }
+
+@media (max-width: 900px) {
+  .sv-hero, .sv-fit-grid { grid-template-columns: 1fr; }
+  .sv-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sv-wrap .sv-keep { grid-template-columns: 1fr; padding: 1.4rem; }
+}
+@media (max-width: 640px) {
+  .sv-cards { grid-template-columns: 1fr; }
+  .sv-steps li { grid-template-columns: 3.4rem 1fr; gap: 0 .8rem; }
+  .sv-steps li::before { left: 1.7rem; }
+  .sv-hero .mt-ctas .mt-btn { width: 100%; }
+}
