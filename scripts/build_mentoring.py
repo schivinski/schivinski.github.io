@@ -74,7 +74,8 @@ def plan(p: dict) -> str:
                                   f'<span class="mt-unit">{esc(v["unit"])}</span></p>'))
         bodies.append(part(v, k, f'{scale}<ul class="mt-incl">{incl}</ul>'))
         ctas.append(part(v, k, f'<a class="mt-btn mt-plan-cta" href="#request" data-service="{esc(v["service"])}">{esc(v["cta"])}</a>'
-                               + (f'<a class="mt-more-link" href="{esc(PAGES[p["id"]])}">Details and FAQ &rarr;</a>' if p["id"] in PAGES else "")))
+                               + (f'<a class="mt-more-link" href="{esc(PAGES[p["id"]])}">Learn more &rarr;</a>' if p["id"] in PAGES
+                                  else '<span class="mt-more-link mt-more-none" aria-hidden="true">&nbsp;</span>')))
     toggle = ""
     if tabbed:
         toggle = ('<div class="mt-toggle" role="group" aria-label="Who is it for">'

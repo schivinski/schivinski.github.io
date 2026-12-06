@@ -8,7 +8,7 @@ pages:
     crumb: "Methods & SEM Mentoring"
     title: "SEM mentoring for researchers"
     subtitle: "One-to-one help with CFA, structural equation models and scale validation, worked on your own data"
-    description: "One-to-one SEM mentoring with Bruno Schivinski: CFA, structural models, measurement invariance, mediation and moderation in AMOS, Mplus, lavaan or R. Online, from €900."
+    description: "One-to-one SEM mentoring with Bruno Schivinski: CFA, structural models, measurement invariance, mediation and moderation in AMOS, Mplus, SmartPLS, SPSS or R. Online, from €900."
     eyebrow: "Methods & SEM Mentoring"
     lede: >-
       You have survey data and a model that has to survive peer review. We work through it together, on your own
@@ -18,7 +18,7 @@ pages:
     glance:
       - { icon: receipt-euro, label: "Price", value: "€900–1,800 per package" }
       - { icon: calendar-check, label: "Sessions", value: "Four to six one-to-one, over 6–8 weeks" }
-      - { icon: network, label: "Software", value: "AMOS, Mplus, lavaan, SPSS or R" }
+      - { icon: network, label: "Software", value: "AMOS, Mplus, SmartPLS (PLS-SEM), SPSS or R" }
       - { icon: video, label: "Format", value: "Online by video call, in English" }
       - { icon: handshake, label: "Quote", value: "Fixed and in writing, after a free 15-minute call" }
     fit_title: "Is this for you?"
@@ -71,14 +71,14 @@ pages:
       Every scale kit on this site comes with the questionnaire, a Qualtrics file, a codebook, an R script and an Mplus
       input. This is the level of detail you can expect in your own analysis files.
     proof:
-      - { title: "Consumer engagement with brand-related social media content (CEBSC)", text: "Scoring and CFA with lavaan, and a hierarchical model in Mplus.", href: "/papers/measuring-consumer-engagement-social-media-content.html#use-the-scale" }
+      - { title: "Consumer engagement with brand-related social media content (CEBSC)", text: "Scoring and CFA in R (lavaan package), and a hierarchical model in Mplus.", href: "/papers/measuring-consumer-engagement-social-media-content.html#use-the-scale" }
       - { title: "Social media brand communication and brand equity", text: "Scoring, CFA, structural and multi-group models in R, and the model in Mplus.", href: "/papers/brand-communication-brand-equity-facebook.html#use-the-scale" }
       - { title: "Polish Internet Gaming Disorder Scale, short form (IGDS9-SF)", text: "A translated scale: CFA, MIMIC and a graded response model.", href: "/papers/igds9sf-polish-item-response-theory.html#use-the-scale" }
     faq:
       - q: "Do I need my own data?"
         a: "Sessions are built around your own study. If you are still at the design stage, we plan the model and the analysis before you collect data."
       - q: "Which software do you work with?"
-        a: "AMOS, Mplus and R (including lavaan), as well as IBM SPSS Statistics. We use the one your field and your reviewers expect, or the one you already have."
+        a: "AMOS, Mplus, SmartPLS (for PLS-SEM), IBM SPSS Statistics and R, including packages such as lavaan. We use the one your field and your reviewers expect, or the one you already have."
       - q: "I have never run SEM. Is that a problem?"
         a: "No. The learning plan is set at your level and built around your own study. Master's and doctoral candidates are quoted at the lower end of the range."
       - q: "Will you run the analysis for me?"

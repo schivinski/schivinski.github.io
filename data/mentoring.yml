@@ -94,7 +94,7 @@ plans:
           - "Four to six one-to-one sessions over 6–8 weeks"
           - "Worked on your own data and model, not textbook examples"
           - "Review of your measurement model and analysis plan"
-          - "CFA, SEM, invariance, mediation and moderation in AMOS, Mplus, lavaan, SPSS or R"
+          - "CFA, SEM, invariance, mediation and moderation in AMOS, Mplus, SmartPLS, SPSS or R"
           - "Annotated syntax and output to keep, and guidance on reporting to journal standards"
         cta: "Start SEM mentoring"
         service: sem
@@ -110,7 +110,7 @@ plans:
           - "12 hours over two days: lectures and hands-on labs"
           - "From measurement models and CFA to full structural models"
           - "Measurement invariance, mediation and moderation"
-          - "Taught in AMOS, Mplus or R (lavaan), matched to your group"
+          - "Taught in AMOS, Mplus, SmartPLS or R, matched to your group"
           - "Course materials, datasets and syntax for every participant"
           - "Can be set up as a credit-bearing doctoral course"
           - "Travel, accommodation and per diem covered by the host"
@@ -191,7 +191,7 @@ faq:
   - q: "When do I pay, and can I reschedule?"
     a: "Payment is due before the first session. Sessions can be rescheduled free of charge up to 48 hours in advance."
   - q: "Which software do you work with?"
-    a: "IBM SPSS Statistics and AMOS, Mplus, and R (including lavaan), as well as current AI tools for literature search, coding and writing support."
+    a: "IBM SPSS Statistics, AMOS, Mplus, SmartPLS (for PLS-SEM) and R (including packages such as lavaan), as well as current AI tools for literature search, coding and writing support."
   - q: "Do you help with qualitative research?"
     a: "Yes. The Research Clinic and Expert Review cover in-depth interview studies and netnography as well as quantitative designs."
 

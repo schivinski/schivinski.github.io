@@ -1079,4 +1079,13 @@ $sponsor: #047af0; $sponsor-text: #0559b8; $collab: #3e6da9; $collab-text: #2f5a
   .sv-steps li::before { left: 1.7rem; }
   .sv-hero .mt-ctas .mt-btn { width: 100%; }
 }
-.mt-more-link { display: block; margin-top: .7rem; font-size: .9rem; font-weight: 600; color: $ink; }
+.mt-more-link { display: block; margin-top: .75rem; height: 1.4rem; line-height: 1.4rem; font-size: .9rem; font-weight: 600; color: $ink; text-align: right; }
+.mt-more-none { visibility: hidden; }
+.mt-plan-signature .mt-more-link { color: #fff; }
+.mt-plan-signature .mt-more-link:hover { color: $amber; }
+
+/* mentoring detail pages: the .sv-wrap section reset must not strip the form's and FAQ's own spacing */
+.sv-wrap > section.mt-request { padding: 2.2rem; margin: 2.4rem 0 3rem; border: 1px solid $rule; }
+.sv-wrap > section.mt-faq { padding: 2.4rem 0 3rem; }
+.sv-wrap .mt-faq summary { list-style-position: inside; }
+@media (max-width: 760px) { .sv-wrap > section.mt-request { padding: 1.4rem; } }
