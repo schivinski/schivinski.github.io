@@ -204,8 +204,9 @@ def scale_html(d: dict, tables: list) -> str:
     labels, codes = sc["response_labels"], sc["response_codes"]
     prefix = (sc.get("block_prefix", "") + " ") if sc.get("block_prefix") else ""
     facts = "".join(f'<div><dt>{esc(f["label"])}</dt><dd>{f["value"]}</dd></div>' for f in sc.get("facts", []))
-    dl = "".join(f'<li><a class="kit-file" href="{esc(x["file"])}" download><span class="kit-ext">'
-                 f'{esc(Path(x["file"]).suffix.lstrip(".").upper())}</span><span>{esc(x["label"])}</span></a></li>'
+    # The file-type badge is drawn by CSS (data-ext), so it is not read out as "R R script" or copied as text.
+    dl = "".join(f'<li><a class="kit-file" href="{esc(x["file"])}" download><span class="kit-ext" aria-hidden="true" '
+                 f'data-ext="{esc(Path(x["file"]).suffix.lstrip(".").upper())}"></span><span>{esc(x["label"])}</span></a></li>'
                  for x in sc.get("downloads", []))
     head_cells = "".join(f'<th scope="col"><span class="q-code">{c}</span>'
                          + (f'<span class="q-anchor">{esc(l)}</span>' if l else "") + "</th>"
@@ -251,6 +252,14 @@ def scale_html(d: dict, tables: list) -> str:
         '<button type="button" class="btn btn-primary-ink" data-copy="q-text">Copy the full questionnaire</button>'
         '<button type="button" class="btn btn-line" data-copy="q-items">Copy the item list</button>'
         '<span class="copy-status" role="status" aria-live="polite"></span></div>'
+        '<div class="scale-help" role="note" aria-label="Help with this scale">'
+        '<div><h3>Adapting, translating or modelling this scale?</h3>'
+        '<p>I check scale adaptations, translations, measurement models and analysis plans before you collect data '
+        'or submit, in one-to-one sessions on your own study.</p></div>'
+        '<div class="scale-help-actions">'
+        '<a class="btn btn-primary-ink" href="/mentoring.html?service=sem#request">Methods &amp; SEM mentoring</a>'
+        '<a class="btn btn-line" href="/mentoring.html?service=review#request">Expert review of your manuscript</a>'
+        '</div></div>'
         f'<pre class="copy-source" id="q-text" aria-hidden="true">{esc(scale_plain(sc))}</pre>'
         f'<pre class="copy-source" id="q-items" aria-hidden="true">{esc(scale_items_plain(sc))}</pre>'
         '<h3>The questionnaire</h3>'
