@@ -34,11 +34,14 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
 - re: \b(protection|regulation|rules|law|laws|safeguards|oversight) (is|are|was|were) (thinner|thicker)\b
 - re: \bsits (where|mainly|largely|squarely|in|with|at|on)\b
 - re: \bwhere\b[^.]{0,40}\bsits\b
+- re: \b(buys?|bought) (the most |less |more |some |little |no )?(attention|affection|trust|loyalty|goodwill|honesty|credibility|sympathy|forgiveness|engagement|cover|time)\b
+- re: \bbuys (less|more) than\b
 - signs of strain
 - exposed at the edges
 - re: \bthe real risk\b
 - builds slowly
 - allow * :: spiral of silence
+- allow attention-heart-rate :: buy attention instead of impressions
 - allow asmr-whisper-ads :: \bwhisper(s|ed|ing)?\b
 - allow sensory-words-grocery-reviews :: Sound: noise, loud, quiet
 - allow ruminating-complaint-posts :: noisy neighbours|loud music|words like noisy, loud
@@ -51,6 +54,8 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
 - Keep the register academic. Do not describe people, brands, posts, data or effects with sound words: loud, quiet,
   silent, silence, whisper, shout, hushed, noisy and the like. Name the actual property: prominent or subtle, active or
   inactive, visible or unnoticed, did not reply, withdrew, imprecise, off-peak.
+- Only people and organisations buy, and they buy with money. A quality, a tactic, a label or a result does not "buy"
+  attention, trust, loyalty or time. Use draws, attracts, earns, brings, gains or leads to.
 - Prefer precise, literal wording to metaphors and catchy contrasts. Say "difference", not a coined "gap"; "weaker", not
   "thinner"; "had the opposite effect" or "was linked to more change", not "pushed the other way"; plain labels such as
   "Small effects", not "A dip, not an exodus".
@@ -147,3 +152,22 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
 - **Not yet swept (forward-only until Bruno asks):** 37 earlier uses of "sits" across the live series and the look-back
   tabs (`python3 scripts/style_check.py` lists them). Some are literal (a person or an object sitting somewhere) and would
   stay; the abstract ones would be reworded.
+
+### 6. "buys" for things that cannot buy (7 Dec 2026, issue 53, city coolness)
+- **Flagged (Bruno, in the chat):** the section heading "Cool buys attention and action, not affection": "objects dont buy
+  anything, people buy with money. fix that to draws -- add to your vocabulary notes for the template for further
+  reference and not to do it again."
+- **Rules:**
+  - "Buy" is literal only: a person or an organisation pays money for a product, a service or media space. An abstract
+    subject (coolness, a label, an apology, a discount, a faster reply, a budget) never "buys" attention, affection,
+    action, trust, loyalty, honesty, goodwill, cover or time.
+  - Say what actually happens: draws, attracts, earns, brings, gains, raises, leads to. "Cool draws attention",
+    "a quick reply earns trust", "each saved minute adds the most loyalty".
+  - The same holds for the other money verbs used as images ("spends it on", "pays for itself in trust", "costs it
+    credibility" is fine only when a real cost is meant).
+- **Fixed:** "Cool draws attention and action, not affection" (issue 53, live page republished 7 Dec 2026). The subscriber
+  email for issue 53 had already gone out with the old heading and is not sent again.
+- **Not yet swept (forward-only until Bruno asks):** six earlier uses, among them "A friendly interview buys less
+  than you think" (issue 26), "The label that buys honesty, then spends it on artificiality" (issue 36), "a token budget
+  buys less cover", "each saved minute buys the most loyalty" and "can buy trust that nobody has yet earned" (look-back
+  tabs). `python3 scripts/style_check.py` lists them.
