@@ -167,7 +167,8 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
     credibility" is fine only when a real cost is meant).
 - **Fixed:** "Cool draws attention and action, not affection" (issue 53, live page republished 7 Dec 2026). The subscriber
   email for issue 53 had already gone out with the old heading and is not sent again.
-- **Not yet swept (forward-only until Bruno asks):** six earlier uses, among them "A friendly interview buys less
-  than you think" (issue 26), "The label that buys honesty, then spends it on artificiality" (issue 36), "a token budget
-  buys less cover", "each saved minute buys the most loyalty" and "can buy trust that nobody has yet earned" (look-back
-  tabs). `python3 scripts/style_check.py` lists them.
+- **Swept on Bruno's request (7 Dec 2026: "reword them please. just on the website, no email. silently rewording"):** the
+  six earlier uses, on the website only: "A friendly interview helps less than you think" (issue 26); short title "The
+  label that seems honest but makes the image seem artificial" (issue 36); "each minute saved there does the most for
+  loyalty", "can create trust that nobody has yet earned" and "can earn credibility that bragging rarely does" (2024 tab);
+  "a token budget gives less protection than a steady one" (2025 tab). No email was sent.

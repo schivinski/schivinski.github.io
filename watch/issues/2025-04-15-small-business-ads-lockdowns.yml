@@ -170,7 +170,7 @@ how_to:                           # 6 steps: 1–2 Ready (decide, prepare), 3–
 expect:
   - "**Protection, not immunity.** Advertisers still closed more often once an order began. Their added risk was smaller, not absent."
   - "**The cushion builds over months.** The difference between advertisers and the rest grew through the first three months of an order."
-  - "**Spend level matters.** Risk rose less at each step up the spending ladder, which suggests, as our own inference, that a token budget buys less cover than a steady one."
+  - "**Spend level matters.** Risk rose less at each step up the spending ladder, which suggests, as our own inference, that a token budget gives less protection than a steady one."
   - "**Small firms first.** Businesses with fewer than ten people showed the clearest gap; for the largest firms advertising made little visible difference."
 
 limits:

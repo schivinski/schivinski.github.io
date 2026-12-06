@@ -133,7 +133,7 @@ sections:
     body: |
       The practical advice follows from the shape of the curve. Dispatch systems should concentrate on preventing delays rather
       than shaving more minutes off orders that are already ahead. Among late orders, those only slightly behind deserve attention
-      first, since that is where each saved minute buys the most loyalty.
+      first, since each minute saved there does the most for loyalty.
 
       The same logic reaches back into the kitchen and the warehouse. Rather than cooking and picking strictly in the order tickets
       arrive, the authors suggest starting with the orders most at risk of a short delay.
