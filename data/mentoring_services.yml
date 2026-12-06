@@ -1,0 +1,171 @@
+# Dedicated service pages under /mentoring/. Built by scripts/build_mentoring_services.py (edit this file, not the pages).
+# Prices, inclusions and principles repeat data/mentoring.yml; the page copy is new.
+
+pages:
+  - slug: sem-mentoring
+    service: sem            # id of the form option to preselect (data/mentoring.yml form.services)
+    plan_anchor: plan-sem   # card on the hub page
+    crumb: "Methods & SEM Mentoring"
+    title: "SEM mentoring for researchers"
+    subtitle: "One-to-one help with CFA, structural equation models and scale validation, worked on your own data"
+    description: "One-to-one SEM mentoring with Bruno Schivinski: CFA, structural models, measurement invariance, mediation and moderation in AMOS, Mplus, lavaan or R. Online, from €900."
+    eyebrow: "Methods & SEM Mentoring"
+    lede: >-
+      You have survey data and a model that has to survive peer review. We work through it together, on your own
+      data, until you can run, report and defend the analysis yourself.
+    cta: "Start SEM mentoring"
+    glance_title: "At a glance"
+    glance:
+      - { icon: receipt-euro, label: "Price", value: "€900–1,800 per package" }
+      - { icon: calendar-check, label: "Sessions", value: "Four to six one-to-one, over 6–8 weeks" }
+      - { icon: network, label: "Software", value: "AMOS, Mplus, lavaan, SPSS or R" }
+      - { icon: video, label: "Format", value: "Online by video call, in English" }
+      - { icon: handshake, label: "Quote", value: "Fixed and in writing, after a free 15-minute call" }
+    fit_title: "Is this for you?"
+    fit_yes_title: "This is for you if"
+    fit_yes:
+      - "You are validating, adapting or translating a scale and need a measurement model that holds up."
+      - "Your CFA fits poorly and you do not know which problem to fix first."
+      - "A reviewer has asked for invariance, mediation or moderation tests."
+      - "You want to compare groups or countries and need to know whether the scale works the same way in each."
+      - "You want to learn SEM on your own study, not from textbook examples."
+    fit_no_title: "What this is not"
+    fit_no: >-
+      I do not analyse your data for you or write your results. You remain the author of your work, and mentoring does
+      not lead to co-authorship. Your ideas, drafts and data stay private.
+    work_title: "What we work on"
+    work:
+      - { icon: network, title: "Measurement models and CFA", text: "Specify, test and revise the measurement model: loadings, reliability, convergent and discriminant validity." }
+      - { icon: globe, title: "Scale adaptation and translation", text: "Check an existing scale in a new language, sample or context before you build a study on it." }
+      - { icon: users, title: "Measurement invariance", text: "Compare groups, countries or time points with multi-group models, and know what the results let you claim." }
+      - { icon: compass, title: "Structural models", text: "Build the structural model from your theory, then read the paths, the fit and the alternatives." }
+      - { icon: sliders-horizontal, title: "Mediation and moderation", text: "Indirect effects, moderated mediation and interactions, estimated and reported correctly." }
+      - { icon: book-open-check, title: "Reporting to journal standards", text: "Which fit indices, tables and wording a reviewer expects, with annotated syntax and output to keep." }
+    run_title: "How a package runs"
+    run_note: "A typical outline. We adapt it to your study, your data and your level."
+    run:
+      - { n: "Before", title: "Free 15-minute call", text: "We agree what you need and whether I am the right person to help. You receive a fixed written quote." }
+      - { n: "1", title: "Your study and a learning plan", text: "We go through your research questions, data and model, and set a plan that fits your level." }
+      - { n: "2–3", title: "The measurement model", text: "CFA on your data: fit, validity, and what to change and what to leave alone." }
+      - { n: "4", title: "Invariance or the structural model", text: "Test invariance across groups, or build and read the structural model." }
+      - { n: "5–6", title: "Complex extensions and reporting", text: "Moderated mediation or other extensions on larger packages, then a check of how you will report it." }
+    keep_title: "What you take away"
+    keep:
+      - "A learning plan built around your study and level"
+      - "Sessions worked on your own data and model"
+      - "Review of your measurement model and analysis plan"
+      - "Annotated syntax and output to keep"
+      - "Guidance on reporting to journal standards"
+    price_title: "Price"
+    prices:
+      - { label: "Standard package", amount: "€900", unit: "four sessions", text: "A standard survey model: measurement model, structural model and reporting." }
+      - { label: "Complex package", amount: "€1,800", unit: "six sessions", text: "Complex models, such as measurement invariance or moderated mediation." }
+    price_notes:
+      - "Master's and doctoral candidates are quoted at the lower end of each range. Researchers in lower- and middle-income countries receive a reduced rate."
+      - "Payment is due before the first session. Sessions can be rescheduled free of charge up to 48 hours in advance."
+      - "Invoices can be issued to individuals, universities or research grants. VAT is added where applicable."
+    inst_text: "Running a doctoral school or research group? The same material is available as a two-day, 12-hour SEM course, on site or online (€2,000–4,000)."
+    inst_link: { text: "See the SEM course for universities", href: "/mentoring.html#plan-sem" }
+    proof_title: "See how I document a model"
+    proof_text: >-
+      Every scale kit on this site comes with the questionnaire, a Qualtrics file, a codebook, an R script and an Mplus
+      input. This is the level of detail you can expect in your own analysis files.
+    proof:
+      - { title: "Consumer engagement with brand-related social media content (CEBSC)", text: "Scoring and CFA with lavaan, and a hierarchical model in Mplus.", href: "/papers/measuring-consumer-engagement-social-media-content.html#use-the-scale" }
+      - { title: "Social media brand communication and brand equity", text: "Scoring, CFA, structural and multi-group models in R, and the model in Mplus.", href: "/papers/brand-communication-brand-equity-facebook.html#use-the-scale" }
+      - { title: "Polish Internet Gaming Disorder Scale, short form (IGDS9-SF)", text: "A translated scale: CFA, MIMIC and a graded response model.", href: "/papers/igds9sf-polish-item-response-theory.html#use-the-scale" }
+    faq:
+      - q: "Do I need my own data?"
+        a: "Sessions are built around your own study. If you are still at the design stage, we plan the model and the analysis before you collect data."
+      - q: "Which software do you work with?"
+        a: "AMOS, Mplus and R (including lavaan), as well as IBM SPSS Statistics. We use the one your field and your reviewers expect, or the one you already have."
+      - q: "I have never run SEM. Is that a problem?"
+        a: "No. The learning plan is set at your level and built around your own study. Master's and doctoral candidates are quoted at the lower end of the range."
+      - q: "Will you run the analysis for me?"
+        a: "No. You run the analysis and write the results; I teach, check and challenge. That is why mentoring does not lead to co-authorship."
+      - q: "How much does it cost, and how does payment work?"
+        a: "A standard package of four sessions is €900 and a complex package of six sessions is €1,800. After a free 15-minute call you receive a fixed written quote, and payment is due before the first session."
+      - q: "Can my university or grant pay?"
+        a: "Yes. Invoices can be issued to universities, research projects and grant holders as well as to individuals."
+
+  - slug: expert-review
+    service: review
+    plan_anchor: plan-review
+    crumb: "Expert Review"
+    title: "Expert review of your manuscript, proposal or grant"
+    subtitle: "Reviewer-level feedback before your document goes out"
+    description: "Expert review by Bruno Schivinski of PhD proposals, thesis chapters, journal manuscripts and grants: a written report, comments throughout and a debrief call. From €400."
+    eyebrow: "Expert Review"
+    lede: >-
+      A written review from a researcher who reviews for publishers and advises funders, plus a call to talk it
+      through, before your document reaches the people who decide its fate.
+    cta: "Request a review"
+    glance_title: "At a glance"
+    glance:
+      - { icon: receipt-euro, label: "Price", value: "€400–2,500, by document type" }
+      - { icon: file-search, label: "You receive", value: "A written report, comments throughout and a 60-minute debrief call" }
+      - { icon: calendar-check, label: "Turnaround", value: "Agreed in advance" }
+      - { icon: video, label: "Format", value: "Online, in English" }
+      - { icon: handshake, label: "Quote", value: "Fixed and in writing, after a free 15-minute call" }
+    fit_title: "Is this for you?"
+    fit_yes_title: "This is for you if"
+    fit_yes:
+      - "A proposal, chapter, manuscript or grant is nearly ready and you want a reviewer's eye on it first."
+      - "You are about to submit and want to know where a reviewer will push back."
+      - "You have had a rejection or a revise-and-resubmit and want to know what to fix first."
+      - "Your supervisor or co-authors are too close to the work to see its weak points."
+    fit_no_title: "What this is not"
+    fit_no: >-
+      I do not rewrite your text or write sections for you. You remain the author, and the review does not lead to
+      co-authorship. Your document stays confidential and is never shared or reused. I do not review work of students
+      I teach, supervise or examine, or applications to funding calls I am reviewing.
+    work_title: "What the review covers"
+    work:
+      - { icon: sparkles, title: "Contribution", text: "What the document adds, to whom, and whether it says so clearly enough." }
+      - { icon: book-open-check, title: "Theory", text: "Whether the theoretical argument carries the weight you put on it." }
+      - { icon: network, title: "Method", text: "Whether the design, measures and analysis support the claims." }
+      - { icon: shield-check, title: "Risks", text: "Where a reviewer or panel is most likely to push back, ranked by how much it matters." }
+    docs_title: "Choose your document"
+    docs:
+      - { label: "PhD proposal or thesis chapter", amount: "€400–700", text: "Is the question worth asking, and does the design answer it?" }
+      - { label: "Journal manuscript", amount: "€600–1,200", unit: "up to 10,000 words", text: "Contribution, theory and method as a reviewer would judge them, before submission." }
+      - { label: "National grant", amount: "€800–1,500", unit: "for example NCN, ARC or ESRC", text: "Fit with the call and its criteria, significance and feasibility." }
+      - { label: "ERC or Horizon Europe proposal", amount: "€1,500–2,500", text: "The same review at the scale and stakes of a European grant." }
+    run_title: "How it works"
+    run_note: "Turnaround is agreed before you commit, so it fits your deadline."
+    run:
+      - { n: "1", title: "Send a request", text: "Tell me about the document, where you plan to submit it and your deadline." }
+      - { n: "2", title: "Free 15-minute call", text: "We agree what you need and whether I am the right reviewer." }
+      - { n: "3", title: "Fixed quote and date", text: "You receive a written quote and the date you will have the review." }
+      - { n: "4", title: "Report and debrief", text: "You receive the written report with comments throughout, then we talk it through in a 60-minute call." }
+    keep_title: "What you receive"
+    keep:
+      - "A written report on contribution, theory, method and risks"
+      - "Comments throughout the document"
+      - "A 60-minute debrief call"
+      - "A turnaround agreed in advance"
+    price_title: "Price"
+    prices: []
+    price_notes:
+      - "Your price within each range reflects the document's length, methodological difficulty and your deadline. You receive a fixed written quote before anything starts."
+      - "Master's and doctoral candidates are quoted at the lower end of each range. Researchers in lower- and middle-income countries receive a reduced rate."
+      - "Payment is due before the review starts. Invoices can be issued to individuals, universities or research grants. VAT is added where applicable."
+    inst_text: ""
+    inst_link: null
+    proof_title: ""
+    proof_text: ""
+    proof: []
+    credentials: [award, landmark, book-open-check]
+    faq:
+      - q: "How finished should the document be?"
+        a: "Finished enough that the argument and the structure are in place. The review is most useful on a complete draft, not on notes."
+      - q: "Do you review qualitative work?"
+        a: "Yes. Expert Review covers in-depth interview studies and netnography as well as quantitative designs."
+      - q: "Will you edit or rewrite my text?"
+        a: "No. You receive a written report and comments on the document, and you decide what to change. I do not write sections for you."
+      - q: "How long does it take?"
+        a: "The turnaround is agreed with you in advance. It depends on the length of the document and your deadline."
+      - q: "Can my university or grant pay?"
+        a: "Yes. Invoices can be issued to universities, research projects and grant holders as well as to individuals."
+      - q: "Is my document kept confidential?"
+        a: "Yes. Your ideas, drafts and data stay private and are never shared or reused."
