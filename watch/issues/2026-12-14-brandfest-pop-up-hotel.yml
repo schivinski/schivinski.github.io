@@ -1,0 +1,227 @@
+# Marketing in 3 issue. Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md
+# Built into watch/posts/<slug>/index.qmd by scripts/build_watch.py. Edit this file, not the page.
+# Written ahead on 8 Dec 2026 for Bruno to read before it goes live (his request). The Monday 14 December run only sets
+# status: live, builds, publishes and sends the author thank-you.
+issue: 55
+week_of: "2026-12-14"            # the issue's own date (Monday; moved from Thu 10 Dec by Bruno on 5 Dec 2026)
+slug: brandfest-pop-up-hotel
+status: draft
+
+title: "Why would a fast-food brand open a pop-up hotel? What an International Journal of Research in Marketing case study found"
+dek: >-
+  Taco Bell's four-night hotel had room for a few hundred guests. Its real audience was the far larger crowd who
+  posted about it, joked about it and copied it at home.
+short_title: "Brand events designed for attention, not community"
+
+description: >-
+  Preiksaitis and Mitchell show how Taco Bell's pop-up hotel gained attention through guests' and onlookers' own
+  posts, without forming a brand community.
+
+keywords: [brandfest, brand publics, brand events, experiential marketing, pop-up hotel, Taco Bell hotel, digital
+  brand engagement, publicity value, microcelebrity, user-generated content, brand community, content creators,
+  International Journal of Research in Marketing]
+topics: [Social media, UGC, Creative]
+
+image:
+  file: issue-55-brandfest-pop-up-hotel.jpg
+  og: issue-55-brandfest-pop-up-hotel-og.jpg
+  alt: "A crowd of people leaping into a hotel swimming pool at dusk, with palm trees and string lights behind them"
+  caption: "A pool party at dusk. A brand event of this kind is designed to be photographed and shared. Photo: Jed Villejo on Unsplash."
+
+short_answer: >-
+  For the attention, not for the room revenue. In a case study of Taco Bell's four-night pop-up hotel in 2019,
+  Kimberley Preiksaitis and Alexander I. Mitchell found that the event worked as material for people to post about.
+  About 60 rooms a night sold out in under two minutes, and nearly 16,000 tweets carried the hotel to people who were
+  never there. Few of them came back to post again, and no community formed around the brand.
+
+author_comments:                  # the author's own words, by email reply to the invitation; staged in m3-papers authors/issue-55.yml
+  # edited by Bruno, 8 Dec 2026: lead-in "In response to your question about marketing managers," cut and "they"
+  # replaced by "marketing managers", so the comment reads on its own (WATCH_GUIDE.md, check 5)
+  - name: "Kimberley Preiksaitis"
+    affiliation: "Siena University"
+    text: >-
+      One thing marketing managers could change would be their understanding of the power of weak-tie consumer brand
+      relationships when implementing brandfests. Our study shows that everyday brands can gain powerful benefits from
+      the diffuse network of ties that are present in digitally mediated environments that surround brandfest
+      execution.
+    photo: authors/2026-12-14-preiksaitis.jpg
+
+takeaways:
+  - "The researchers collected 15,862 tweets and 742 Instagram posts about an event that lasted four nights."
+  - "Of the 5,071 accounts that tweeted during the event, 202 (4%) had also tweeted when the hotel was announced."
+  - "Guests acted as broadcasters to their own followers, with room tours, food reviews and poolside updates."
+  - "People who could not attend made their own versions, among them a 29-minute video in which a well-known creator rebuilt the hotel at home."
+
+paper:
+  doi: "10.1016/j.ijresmar.2026.09.005"
+  title: "Digital brand engagement: harnessing brandfests designed for brand publics"
+  authors: ["Preiksaitis, K.", "Mitchell, A. I."]
+  authors_full: ["Kimberley Preiksaitis", "Alexander I. Mitchell"]
+  year: 2026
+  journal: "International Journal of Research in Marketing"
+  online: "2026-09-15"
+  open_access: false
+  licence: ""
+  researchers:   # names and affiliations as printed in the paper. ORCID iDs: Mitchell's record lists this paper's DOI; Preiksaitis's record matches her name and Siena (checked on orcid.org, 8 Dec 2026)
+    - name: "Kimberley Preiksaitis"
+      affiliation: "Siena School of Business, Siena University"
+      orcid: "0000-0002-6686-0084"
+    - name: "Alexander I. Mitchell"
+      affiliation: "Andre B. Lacy School of Business, Butler University"
+      orcid: "0000-0002-4541-9927"
+  evidence:   # Bruno, 31 Oct 2026: 1 one study, 2 several studies, 3 meta-analysis; empty = conceptual, theoretical or editorial (no column)
+    level: 1
+    studies: 1
+    basis: "One qualitative case study (extended case method) of a single brand event, Taco Bell's 2019 pop-up hotel, built from 15,862 tweets, 742 Instagram posts, 23 videos, media coverage and about 80 pages of the researchers' field notes."
+
+sections:
+  - h: "What the researchers did"
+    body: |
+      Kimberley Preiksaitis of Siena University and Alexander I. Mitchell of Butler University studied one event in
+      depth: The Bell, a hotel in Palm Springs, California, that Taco Bell took over and rebranded for four nights in
+      August 2019. Marketing research calls an event of this kind a brandfest, a festival that a brand organises
+      around itself. Earlier studies looked at brandfests for owners and fans, such as rallies for motorcycle or
+      off-road vehicle owners, which aim to strengthen a community of customers.
+
+      The authors asked what happens when the audience is not a community. They use the term brand public for a
+      loose crowd of people who post about the same brand online without knowing one another. To study it, they
+      followed the hotel on Twitter and Instagram from its announcement in May 2019 until a month after it closed,
+      read the posts as they appeared, and kept field notes. This is a qualitative, interpretive study of public
+      posts. It reports no survey or sales figures.
+    facts:
+      - ["Design", "Qualitative case study (extended case method)"]
+      - ["Event", "The Bell: A Taco Bell Hotel and Resort, 8 to 11 August 2019"]
+      - ["Period observed", "16 May to 11 September 2019"]
+      - ["Twitter", "15,862 tweets after cleaning"]
+      - ["Instagram", "742 posts with 1,132 images"]
+      - ["Other material", "23 videos, press coverage, company documents, about 80 pages of field notes"]
+      - ["Published", "International Journal of Research in Marketing, online 15 September 2026"]
+
+  - h: "People imagined the hotel before it existed"
+    body: |
+      Taco Bell announced the hotel with few details. People filled in the rest themselves. Some posted what they
+      hoped for, such as tacos by room service on a birthday. Others joked about what the food would do to the
+      bathrooms, or linked the hotel to a 1993 science fiction film in which every restaurant is a Taco Bell. One in
+      five of all the tweets in the dataset appeared in the five days after the announcement, when there was nothing
+      yet to see.
+
+      Not all of it was friendly. Some people doubted the hotel would open at all and compared it to a music festival
+      that had collapsed two years earlier. When every room was taken almost as soon as booking opened, others complained that
+      influencers had taken places from loyal customers. The authors treat the praise, the jokes and the doubts alike
+      as material that adds to what the brand means to people (Preiksaitis & Mitchell, 2026). In their account, the
+      brand did not control this conversation and did not try to.
+    chart: periods
+
+  - h: "Guests reported to their own followers"
+    body: |
+      Once the hotel opened, the people inside behaved like presenters. They posted tours of their rooms, pictures of
+      the minibar, reviews of the food and running commentary from the pool. The authors call this performing
+      microcelebrity: being well known to a small audience, and using the event to hold that audience's attention.
+      Guests were not there to meet other fans. They were there for an experience they could show to people who
+      already followed them.
+
+      The first night was reserved for the press and for invited content creators. The paper points out who was
+      invited. One creator pairs Taco Bell menu items with wines and had a few thousand followers. Another sings
+      drive-through orders in the style of show tunes for about 7,500 subscribers. Both had made content about the
+      brand for years. The authors contrast this with the common practice of choosing influencers by the size of
+      their following.
+
+  - h: "People who were left out made their own versions"
+    body: |
+      Most people could only watch. Some of them responded by copying the event. Twelve days after the hotel closed,
+      a YouTube creator with more than four million subscribers published a video in which he turned his house into
+      a version of it, with branded robes he made himself, a check-in desk and a pool party. He said the idea came
+      from his fear of missing out. Other creators made a make-up tutorial in the hotel's colours and a mock
+      fine-dining evening in a local Taco Bell restaurant.
+
+      The authors name these imitative homages. They are affectionate, not satirical, and their makers want to be
+      seen as part of a cultural moment. For the brand, they carry the event to audiences that have little or no
+      connection with it. The accounts that reacted to the house video were almost entirely different from those
+      that had posted during the event itself.
+
+  - h: "What it means for brand events"
+    body: |
+      The paper separates two kinds of brand event. One is built for a community: it is repeated every year, owners
+      attend in person, and the value lies in the bonds between them. The other is built for a brand public: it
+      happens once, in a setting designed for pictures, and most people experience it through other people's
+      posts. Here the value is publicity, both for the brand and for each person who posts.
+
+      This is what Preiksaitis means by weak ties in her comment above. Most of the people who
+      posted about the hotel had only a passing connection with Taco Bell, and few posted more than once. The
+      authors argue that an everyday, low-priced brand can still benefit from such contacts, because each post adds
+      awareness and new associations. They also note what the brand gave up. It let guests and onlookers tell the
+      story in their own way, including the unflattering jokes.
+
+how_to:                           # 6 steps: 1–2 Ready (decide, prepare), 3–4 Set (build), 5–6 Market (launch, measure)
+  - ["Decide who the event is for", "Choose between an event for committed customers and one for people who know the brand only casually. Write the choice down, because the setting, the guest list and the measures all follow from it."]
+  - ["Plan a setting made to be photographed", "Design a one-time, time-limited place that looks unlike your normal outlets. Make sure every room, product and uniform is worth a picture."]
+  - ["Announce early and leave details open", "Release the idea and the dates first and hold back the specifics. Let people speculate, joke and ask questions, and do not correct every comment."]
+  - ["Invite creators with a record of posting about you", "Search for people who have covered the brand for a long time, even if their audience is small. Give them the first access to the event."]
+  - ["Give guests things to show", "Schedule small surprises through each day, such as free food, performances and limited items. Let guests describe them in their own words, without scripts or required messages."]
+  - ["Count the people who were not there", "After the event, record posts and remakes by people who did not attend, and note which accounts were new to the brand. Compare the totals with your last campaign."]
+
+expect:
+  - "**Short peaks of attention.** Posting rose sharply at the announcement, on the booking day and during the event, and fell between them."
+  - "**One-time participants.** Few people posted in more than one of those periods, so a lasting community is unlikely to form."
+  - "**Jokes and doubts next to praise.** Mockery of the product and suspicion about influencers circulated with the enthusiasm."
+  - "**Content from outsiders.** Remakes and tributes by non-attendees reached audiences the brand did not."
+
+limits:
+  - "**One brand, one event.** The case is a single 2019 pop-up by a US fast-food chain. Other brands, categories and countries may differ."
+  - "**Public posts only.** The authors did not interview guests or onlookers, so private reactions and motives are inferred from what people published."
+  - "**No measured brand outcomes.** The paper argues that the event added to brand equity but reports no awareness, attitude or sales data."
+  - "**Platforms have changed.** The data come from Twitter and Instagram in 2019, and the findings depend on the platforms of that time, as the authors acknowledge."
+
+faq:
+  - q: "What is a brandfest?"
+    a: "A brandfest is a brand-run event, such as an owners' rally or a pop-up experience. Earlier research treated these events as tools for building loyalty among existing owners."
+  - q: "Why did Taco Bell open a hotel?"
+    a: "According to the case study, the hotel was designed to create attention. It was small and open only briefly, so nearly all of its audience saw it on social media (Preiksaitis & Mitchell, 2026)."
+  - q: "Did the pop-up hotel create a brand community?"
+    a: "No. Participation was brief and mostly one-off. The authors describe the audience as a brand public: many people posting about the same brand without lasting contact with one another."
+  - q: "Which content creators should a brand invite to an event?"
+    a: "Those whose interest in the brand is real and long-standing. In the case study, the invited guests included creators with small, specialised audiences built around the brand's menu."
+  - q: "Can a mass-market brand run an event like this?"
+    a: "The authors say yes. Their case is a fast-food chain, and they list similar one-time events by a gin brand, a soft drink and a video rental store working with a home-rental platform."
+
+also:
+  - doi: "10.1002/mar.70270"
+    title: "When Bad Feels Better: How Negative Online Brand Engagement Transforms Into Consumer Happiness"
+    authors: "Dong, Veloutsou, & Morgan-Thomas"
+    journal: "Psychology & Marketing"
+    year: 2026
+    text: >-
+      Not all online engagement with a brand is positive. This paper followed consumers who reject a brand or define
+      themselves against it, using two qualitative studies to build a model and a survey to test it. Negative
+      thoughts led to both constructive behaviour, such as warning others, and destructive behaviour, such as
+      attacking the brand online. Negative feelings led mainly to the destructive kind. Both kinds of behaviour were
+      linked to greater happiness for the consumer, and the destructive kind more strongly. It is a useful companion
+      to the jokes and complaints that surrounded the pop-up hotel.
+  - doi: "10.1108/jrim-06-2026-0499"
+    title: "Language and the measurement of social media engagement: a framework and research agenda"
+    authors: "Barger"
+    journal: "Journal of Research in Interactive Marketing"
+    year: 2026
+    text: >-
+      Ten years after an earlier review of consumer engagement on social media, this conceptual article returns to
+      how engagement is measured. Its argument is that counts of likes, comments and shares record that someone
+      engaged but not what they thought or felt. Analysing the language of posts, including with large language
+      models, can recover that content. The article proposes treating the whole conversation between consumer and
+      firm, not the single post, as the unit to measure.
+
+charts:
+  periods:
+    title: "Tweets about the hotel in each of the five busiest periods (number)"
+    scale: [0, 6000]
+    step: 1000
+    unit: ""
+    decimals: 0
+    bars:
+      - ["Hotel announced (16 to 20 May)", 3327, false]
+      - ["Booking date announced (20 to 21 June)", 552, false]
+      - ["Booking opens and sells out (27 June to 1 July)", 2556, false]
+      - ["The event (8 to 14 August)", 5713, true]
+      - ["Creator's home version (23 to 24 August)", 510, false]
+    source: "Table 2 of the paper. These five periods hold 12,658 of the 15,862 tweets collected between 16 May and 11 September 2019."
+
+related_pages: [measuring-consumer-engagement-social-media-content]   # paper pages on this site worth linking (slugs)
