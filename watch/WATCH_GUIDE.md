@@ -337,13 +337,27 @@ hold; if any does not, use nothing, record why in the author log and tell Bruno 
    diacritics, middle initials, no title. Never take the name from the email display name alone.
 4. **Right affiliation.** As the author signs it in the reply; otherwise as printed in the paper. If the two differ,
    use the signature and note it in the log.
-5. **Right words.** The comment is the author's own text from that email, copied exactly: leave out the greeting,
-   sign-off, signature and any quoted earlier message. Also cut any opening words that answer the invitation rather
+5. **Right words, and they read on their own.** The comment is the author's own text from that email. Leave out the
+   greeting, sign-off, signature and any quoted earlier message. Cut any opening words that answer the invitation rather
    than speak to readers ("In response to your question about marketing managers,", "To answer your question,",
    "Happy to help!", "Here is my sentence:") and capitalise the first remaining word (Bruno, 8 Dec 2026: "of course
-   you need to cut"; first case: issue 55). No edits beyond that. Our style rules do not apply to it. Well
-   past 80 words: reply asking which sentence or two to use, and wait. Promotional, off topic or about another paper:
-   ask Bruno.
+   you need to cut"; first case: issue 55).
+   - **Then read what is left as a reader would, someone who has seen neither the email nor our invitation** (Bruno,
+     8 Dec 2026: "update this rule, to avoid such problems"). In issue 55 the cut left "One thing they could change...",
+     and "they" pointed to words that were no longer there.
+   - **If a word points to something that was cut or was only in our invitation** ("they", "them", "this", "it",
+     "these", "your question", "as you asked"), replace it with the plain noun it stood for and change nothing else:
+     "One thing they could change" became "One thing marketing managers could change".
+   - **Allowed changes, and no others:** the cuts above, that one-noun replacement, the capital letter, and an obvious
+     typo. Never change the meaning, add or drop a claim, shorten for style, or apply our style rules to the author's
+     words.
+   - **If it still does not read on its own after that,** do not rewrite it. Use nothing yet, and ask Bruno in one line,
+     giving the author's wording and the smallest change you would make.
+   - **Record every change:** a comment line above `text:` in the staging file (or the issue file) saying what was cut or
+     replaced, and the author's original wording in the author log row.
+   - This check replaces "exactly as written" wherever a run prompt or an older note says it.
+   - Well past 80 words: reply asking which sentence or two to use, and wait. Promotional, off topic or about another
+     paper: ask Bruno.
 6. **Right photo.** Only an image attached to that same author's email, sent for this purpose (never one from a
    university page, a social profile or the web). Look at it: one person, a face, not a logo or a group. Several
    images or anything unclear: ask the author, do not pick one. Run `python scripts/author_photo.py FILE
