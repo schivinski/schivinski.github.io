@@ -338,7 +338,10 @@ hold; if any does not, use nothing, record why in the author log and tell Bruno 
 4. **Right affiliation.** As the author signs it in the reply; otherwise as printed in the paper. If the two differ,
    use the signature and note it in the log.
 5. **Right words.** The comment is the author's own text from that email, copied exactly: leave out the greeting,
-   sign-off, signature and any quoted earlier message; no edits beyond that. Our style rules do not apply to it. Well
+   sign-off, signature and any quoted earlier message. Also cut any opening words that answer the invitation rather
+   than speak to readers ("In response to your question about marketing managers,", "To answer your question,",
+   "Happy to help!", "Here is my sentence:") and capitalise the first remaining word (Bruno, 8 Dec 2026: "of course
+   you need to cut"; first case: issue 55). No edits beyond that. Our style rules do not apply to it. Well
    past 80 words: reply asking which sentence or two to use, and wait. Promotional, off topic or about another paper:
    ask Bruno.
 6. **Right photo.** Only an image attached to that same author's email, sent for this purpose (never one from a
