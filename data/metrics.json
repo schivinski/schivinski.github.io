@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "scholar_snapshot": "2026-11-23",
  "baseline": "2026-11-23",
  "h_index": 34,
@@ -120,7 +120,7 @@
    "key": "10.1080/13527266.2022.2152077",
    "count": 25,
    "need": 10,
-   "per_month": 0.56,
+   "per_month": 0.55,
    "velocity_source": "openalex",
    "months_to_cross": 18.0,
    "year": 2024,
@@ -132,7 +132,7 @@
    "need": 5,
    "per_month": 0.27,
    "velocity_source": "openalex",
-   "months_to_cross": 18.3,
+   "months_to_cross": 18.4,
    "year": 2021,
    "title": "Empirical evidence for robust personality-gaming disorder associations from a large-scale international investigation applying the APA and WHO frameworks"
   },
@@ -152,7 +152,7 @@
    "need": 10,
    "per_month": 0.47,
    "velocity_source": "openalex",
-   "months_to_cross": 21.1,
+   "months_to_cross": 21.2,
    "year": 2022,
    "title": "Online Gambling Disorder Questionnaire (OGD-Q): An item response theory examination"
   },
@@ -162,7 +162,7 @@
    "need": 10,
    "per_month": 0.46,
    "velocity_source": "openalex",
-   "months_to_cross": 21.9,
+   "months_to_cross": 22.0,
    "year": 2024,
    "title": "Translating the user-avatar bond into depression risk: A preliminary machine learning study"
   },
@@ -172,7 +172,7 @@
    "need": 10,
    "per_month": 0.09,
    "velocity_source": "openalex",
-   "months_to_cross": 105.5,
+   "months_to_cross": 106.1,
    "year": 2019,
    "title": "The Effect of Online Reviews on Consumer-Based Brand Equity: Case-Study of the Polish Restaurant Sector"
   },
