@@ -1,6 +1,6 @@
 # Marketing in 3 issue. Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md
 # Built into watch/posts/<slug>/index.qmd by scripts/build_watch.py. Edit this file, not the page.
-# Written on 10 Dec 2026 for Bruno to read first. Held (status: draft) until Cátia Alves sends her comment and headshot
+# Written on 10 Dec 2026 for Bruno to read first. Held (status: live) until Cátia Alves sends her comment and headshot
 # (Bruno, 10 Dec 2026: "we hold until we get that"); it goes live later the same day, still dated Thursday 10 December.
 issue: 54
 week_of: "2026-12-10"            # the issue's own date (Thursday; moved from Mon 7 Dec by Bruno on 5 Dec 2026)
@@ -33,6 +33,17 @@ short_answer: >-
   professional creatives in 17 advertising agencies, scripts written for a disliked brand carried more product facts
   and fewer emotional elements. Writers feared their dislike would harm the work, so they tried to stay rational and
   hold back their feelings. The ads were not worse; they were different.
+
+author_comments:                  # the author's own words, by email reply of 9 Dec 2026 (22:16 UTC) to the invitation
+  # leading list dash removed; no other change (WATCH_GUIDE.md, check 5)
+  - name: "Cátia Alves"
+    affiliation: "IE University"
+    text: >-
+      Before briefing creatives, ask them how they personally feel about the brand. Our research shows that creatives’
+      personal attitudes toward brands influence whether they rely more on emotional or functional elements in their
+      work. Managers should therefore consider these attitudes to better align creative work with the brand’s
+      communication objectives.
+    photo: authors/2026-12-10-alves.jpg
 
 takeaways:
   - "In the authors' pilot surveys, over 50% of creatives had produced content for a brand they disliked."
@@ -142,7 +153,7 @@ sections:
 
 how_to:                           # 6 steps: 1–2 Ready (decide, prepare), 3–4 Set (build), 5–6 Market (launch, measure)
   - ["Decide the mix the campaign needs", "Before anyone writes, state in the brief whether the work should lead with facts or with feeling. A launch or an unfamiliar market often needs facts; a familiar brand often needs feeling."]
-  - ["Ask how each writer feels about the brand", "At the kick-off, ask every writer privately whether they like the brand, feel neutral or dislike it. Record the answer next to their name."]
+  - ["Find out where each writer stands on the brand", "At the kick-off, ask every writer privately whether they like the brand, feel neutral or dislike it. Record the answer next to their name."]
   - ["Match the writer to the brief", "Give a fact-led brief to someone who is neutral or cool on the brand. For a feeling-led brief, prefer someone who likes it or feels neutral."]
   - ["Count facts and feelings in each draft", "Mark every line of the script as fact or feeling and count both. Compare the balance with the mix you set in the brief."]
   - ["Ask for the reason behind the balance", "Have the writer explain in two or three sentences why the draft leans the way it does. Accept it only if the reason is the objective or the audience."]
