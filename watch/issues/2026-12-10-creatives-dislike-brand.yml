@@ -1,0 +1,226 @@
+# Marketing in 3 issue. Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md
+# Built into watch/posts/<slug>/index.qmd by scripts/build_watch.py. Edit this file, not the page.
+# Written on 10 Dec 2026 for Bruno to read first. Held (status: draft) until Cátia Alves sends her comment and headshot
+# (Bruno, 10 Dec 2026: "we hold until we get that"); it goes live later the same day, still dated Thursday 10 December.
+issue: 54
+week_of: "2026-12-10"            # the issue's own date (Thursday; moved from Mon 7 Dec by Bruno on 5 Dec 2026)
+slug: creatives-dislike-brand
+status: draft
+
+title: "What happens to an ad when the person making it dislikes the brand? What an International Journal of Research in Marketing study found"
+dek: >-
+  When the brand on the brief is one the writer dislikes, the ad leans on facts and holds back feeling. The cause is an
+  effort to stay fair, not a lack of effort.
+short_title: "Creatives who dislike the brand they promote"
+
+description: >-
+  Alves et al. find that creatives writing ads for brands they dislike use more product facts and less emotion, as
+  they try to correct for their own bias.
+
+keywords: [advertising creatives, brand attitudes, creative brief, functional versus emotional advertising, rational
+  appeals, emotional appeals, copywriting, ad agency management, content creators, influencer content, bias
+  correction, International Journal of Research in Marketing]
+topics: [Advertising, Creative]
+
+image:
+  file: issue-54-creatives-dislike-brand.jpg
+  og: issue-54-creatives-dislike-brand-og.jpg
+  alt: "Two hands crumpling a sheet of paper on a dark wooden desk, with balled-up drafts around them"
+  caption: "Drafts that did not make it. The study looks at what ends up in an ad when the writer dislikes the brand. Photo: Sasun Bughdaryan on Unsplash."
+
+short_answer: >-
+  It becomes more factual and less emotional. Across eight experiments with almost 2,000 people, among them 88
+  professional creatives in 17 advertising agencies, scripts written for a disliked brand carried more product facts
+  and fewer emotional elements. Writers feared their dislike would harm the work, so they tried to stay rational and
+  hold back their feelings. The ads were not worse; they were different.
+
+takeaways:
+  - "In the authors' pilot surveys, over 50% of creatives had produced content for a brand they disliked."
+  - "Asked to imagine a disliked brand, 49% expected their attitude to hurt the work; with a liked brand, 88% expected it to help."
+  - "Without being asked, 40% of participants named disliking the brand as something that could bias their work."
+  - "With the emotional option already selected, 37% of marketing and creative professionals who disliked the brand switched to the factual one, against 16% of those who liked it."
+
+paper:
+  doi: "10.1016/j.ijresmar.2026.09.011"
+  title: "What if you dislike the brand you promote? How creatives' brand attitudes affect promotional content"
+  authors: ["Alves, C.", "Consiglio, I.", "van Osselaer, S. M. J.", "Martinez, L. F."]
+  authors_full: ["Cátia Alves", "Irene Consiglio", "Stijn M.J. van Osselaer", "Luis F. Martinez"]
+  year: 2026
+  journal: "International Journal of Research in Marketing"
+  online: "2026-10-09"
+  open_access: true
+  licence: "CC BY 4.0"
+  researchers:   # names and affiliations as printed in the paper; ORCID iDs as listed by Crossref for this paper (checked 10 Dec 2026)
+    - name: "Cátia Alves"
+      affiliation: "IE Business School, IE University, Madrid"
+      orcid: "0000-0002-9038-601X"
+    - name: "Irene Consiglio"
+      affiliation: "Nova School of Business and Economics, Nova University of Lisbon"
+      orcid: "0000-0002-8060-4191"
+    - name: "Stijn M.J. van Osselaer"
+      affiliation: "Samuel Curtis Johnson Graduate School of Management, Cornell University"
+      orcid: "0000-0002-9141-3040"
+    - name: "Luis F. Martinez"
+      affiliation: "Nova School of Business and Economics, Nova University of Lisbon"
+      orcid: "0000-0002-9554-5374"
+  evidence:   # Bruno, 31 Oct 2026: 1 one study, 2 several studies, 3 meta-analysis; empty = conceptual, theoretical or editorial (no column)
+    level: 2
+    studies: 8
+    basis: "Eight experiments as the authors count them (Studies 1A to 5B), 1,992 participants after exclusions, including 88 professional creatives in 17 advertising agencies. Six pilot studies and two further replications in the web appendix are not counted."
+
+sections:
+  - h: "What the researchers did"
+    body: |
+      Cátia Alves of IE University in Madrid, Irene Consiglio and Luis F. Martinez of Nova SBE, the business school of
+      Nova University of Lisbon, and Stijn M.J. van Osselaer of Cornell University asked a question agencies rarely ask:
+      should anyone care whether the person writing an ad likes the brand? Their pilot work suggested the situation is common. In
+      interviews, 35 creative directors from 25 agencies said disliking a brand could harm a creative's work, but none
+      described how it might change the content itself.
+
+      The team then ran eight experiments. In most, people wrote a TV commercial script for a brand they liked or
+      disliked, and three coders, blind to the conditions, marked whether each script contained functional
+      elements (facts about the product, its performance or its benefits) and emotional elements (sensory detail,
+      feelings, stories). In others, people chose between pairs of ready-made elements, such as an objective tone or
+      an enthusiastic one.
+    facts:
+      - ["Design", "Eight experiments, plus six pilot studies"]
+      - ["Participants", "1,992 after exclusions, most recruited on Prolific"]
+      - ["Professionals", "88 creatives in 17 agencies (Study 2); marketing and creative professionals (Study 4)"]
+      - ["Task", "Write a TV commercial script, or choose between ad elements"]
+      - ["Measure", "Whether functional and emotional elements appear, judged by three independent coders"]
+      - ["Published", "International Journal of Research in Marketing, online 9 October 2026 (open access)"]
+
+  - h: "Inside the agencies: more facts, less feeling"
+    body: |
+      The most realistic test took place at the offices of 17 agencies, including international networks such as
+      Ogilvy, Publicis and Leo Burnett. Each creative named the brand they liked most and the brand they liked least,
+      and a few days later wrote a script for each, with 15 minutes per script. Scripts for the disliked brand
+      contained functional elements more often and emotional ones less often (Alves et al., 2026).
+
+      Two explanations the authors could test did not hold. Creatives said they put about the same effort into both
+      scripts. Seniority offered no protection either: the effect was the same at every level of experience. A larger
+      online study with fast-food brands added a neutral group and showed that the shift came from disliking a brand:
+      writers who felt neutral produced the most emotional scripts, and those who liked the brand did not differ much
+      from them.
+    chart: agencies
+
+  - h: "Why writers turn to facts"
+    body: |
+      According to the authors, people see their own dislike as a bias. In the first experiments,
+      participants who pictured themselves on an account they disliked rated "staying rational" and "suppressing emotions" as
+      more important for a good commercial than those on an account they liked, and rated "expressing emotions"
+      as less important.
+
+      When the researchers asked people to think about anything that might bias their work, without mentioning brand
+      attitudes, the same strategies appeared. Given three choices between a factual and an emotional element for a
+      fast-food ad, people prompted to think about bias chose the factual one about half the time, while the others
+      chose it in roughly one case in four.
+
+  - h: "Writing against a brand reverses the pattern"
+    body: |
+      The last two experiments changed the task to negative advertising: an ad that criticises a brand and asks people
+      to avoid it. Now it was the people who liked the brand who felt biased, and they wrote the more factual,
+      less emotional scripts. Those who disliked the brand wrote with more feeling.
+
+      This reversal is what makes the explanation convincing. The facts do not come from disliking a
+      brand as such. They come from the writer's belief that a personal view might spoil the work, and from the
+      strategy most people use against that: to keep emotion out of it.
+    chart: reversal
+
+  - h: "What it means for creative teams"
+    body: |
+      Factual content is not a worse result, the paper stresses. Facts can be the better choice, for example when a
+      product is launched in a new market. Their advice is to know the effect and to manage it: when a campaign needs
+      facts, a creative who is cool on the brand may suit it; when it needs warmth, the assignment deserves a second
+      thought, or the draft a second look.
+
+      Most briefs leave room for interpretation, and in the pilot studies brand managers said they accept changes that
+      creatives propose. That freedom is where the writer's attitude shows up. The authors suggest asking creators to
+      explain their choice of elements in terms of the campaign's objectives and audience, whatever their seniority.
+      The pattern also held among freelancers hired on Fiverr, in a replication reported in the paper's web appendix,
+      so it is likely to apply to influencers and other paid content creators as well.
+
+how_to:                           # 6 steps: 1–2 Ready (decide, prepare), 3–4 Set (build), 5–6 Market (launch, measure)
+  - ["Decide the mix the campaign needs", "Before anyone writes, state in the brief whether the work should lead with facts or with feeling. A launch or an unfamiliar market often needs facts; a familiar brand often needs feeling."]
+  - ["Ask how each writer feels about the brand", "At the kick-off, ask every writer privately whether they like the brand, feel neutral or dislike it. Record the answer next to their name."]
+  - ["Match the writer to the brief", "Give a fact-led brief to someone who is neutral or cool on the brand. For a feeling-led brief, prefer someone who likes it or feels neutral."]
+  - ["Count facts and feelings in each draft", "Mark every line of the script as fact or feeling and count both. Compare the balance with the mix you set in the brief."]
+  - ["Ask for the reason behind the balance", "Have the writer explain in two or three sentences why the draft leans the way it does. Accept it only if the reason is the objective or the audience."]
+  - ["Use the same check for freelancers and creators", "Apply the same count to work from freelancers and influencers. Track which balance performed best for each campaign."]
+
+expect:
+  - "**Shifts, not failures.** Writers who disliked the brand still produced complete ads; the change was in the balance of facts and emotion."
+  - "**A change you can read.** The difference lies in which elements appear, so a line-by-line read of the draft is enough to spot it."
+  - "**Larger shifts with firmer views.** The authors expect strong likes and dislikes, common for brands tied to social or political issues, to produce bigger changes. This was not tested."
+  - "**Comparative and campaign ads.** When the job is to criticise a brand, expect the writers who are fond of that brand to strip out the emotion."
+
+limits:
+  - "**No audience test.** The studies measured what went into the ads, not how consumers responded to them."
+  - "**Mostly one category and one format.** Most experiments used fast-food brands and TV scripts, often written in a short time or only planned."
+  - "**Strong feelings.** Several studies used each person's most liked and most disliked brands; milder attitudes may have smaller effects."
+  - "**Individuals, not teams.** Each script had one author. Whether mixed teams behave differently remains open."
+
+faq:
+  - q: "Does a copywriter's opinion of a brand change the ads they write?"
+    a: "Yes, in this research. Ads drafted for a brand the writer disliked contained more factual elements and fewer emotional ones than scripts for a liked brand, and the pattern held for agency professionals as well as online participants (Alves et al., 2026)."
+  - q: "Are ads written by people who dislike the brand worse?"
+    a: "Not necessarily. They lean on product facts and benefits and use less emotion. Whether that is a problem depends on what the campaign needs."
+  - q: "Why does disliking a brand make an ad more factual?"
+    a: "Writers see their dislike as a possible bias and try to correct for it by staying rational and holding back emotion. When the task was to criticise a brand, the people who liked it felt biased and wrote the more factual ads."
+  - q: "Does experience protect against the effect?"
+    a: "No. Among the agency creatives, the most experienced writers shifted their content as much as the newest ones."
+  - q: "Should agencies stop assigning creatives to brands they dislike?"
+    a: "The authors do not recommend that. They suggest matching assignments to the campaign's needs and asking creators to justify the balance of factual and emotional elements against the brief."
+
+also:
+  - doi: "10.1016/j.jbusres.2026.116483"
+    title: "Adapting to generative AI in creative work: a technological frames perspective on creative advertising"
+    authors: "von Richthofen, Köhne, & Golf-Papez"
+    journal: "Journal of Business Research"
+    year: 2026
+    text: >-
+      Advertising creatives do not all react to generative AI the same way. Drawing on three years of observing online
+      advertising communities and on interviews with creatives, this study traces competing views of the technology:
+      how much it does in the creative process, what it means for jobs, and how it changes where the value of the work
+      lies. Each view leads to a different response, from learning the new tools, to retraining, to deliberately
+      building the human skills that AI cannot easily copy. It is a second reminder that what creatives believe shapes
+      the work they deliver.
+  - doi: "10.1080/00913367.2026.2754719"
+    title: "Fan or Foe: How Human Versus Virtual Influencers and Review Type Drive Consumer Brand Hate"
+    authors: "Diwanji & Cortese"
+    journal: "Journal of Advertising"
+    year: 2026
+    text: >-
+      What happens when the content creator talks about a brand negatively? Two experiments, one with a café and one
+      with an airline, compared reviews from human and virtual influencers that were unfairly negative, fairly negative
+      or positive. Negative reviews from human influencers produced stronger brand hate, from avoiding the brand to
+      calling for a boycott, than the same reviews from virtual influencers, above all when the criticism was unfair.
+      The study attributes this to a sense among followers that the influencer had broken an unwritten agreement with them.
+
+charts:
+  agencies:
+    title: "Scripts by professional creatives in 17 agencies: how often coders found each type of element (%)"
+    scale: [0, 100]
+    step: 20
+    unit: "%"
+    decimals: 1
+    bars:
+      - ["Facts: disliked brand", 60.0, true]
+      - ["Facts: liked brand", 38.6, false]
+      - ["Emotion: disliked brand", 57.6, true]
+      - ["Emotion: liked brand", 74.6, false]
+    source: "Study 2, 88 creatives, 176 scripts. Share of coder judgments that found functional or emotional elements in a script. Both differences significant (p < .001)."
+  reversal:
+    title: "Scripts for ads against a brand: how often coders found each type of element (%)"
+    scale: [0, 100]
+    step: 20
+    unit: "%"
+    decimals: 1
+    bars:
+      - ["Facts: writer liked the brand", 71.7, true]
+      - ["Facts: writer disliked the brand", 61.2, false]
+      - ["Emotion: writer liked the brand", 47.9, true]
+      - ["Emotion: writer disliked the brand", 58.4, false]
+    source: "Study 5B, 361 participants writing negative advertising against a fast-food brand. Both differences significant (p < .001)."
+
+related_pages: [social-media-communication-brand-perceptions]   # paper pages on this site worth linking (slugs)
