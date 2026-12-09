@@ -2,3 +2,6 @@
 # One DOI (e.g. 10.1108/jpbm-09-2025-6337) or one exact title per line.
 # Polish-title duplicate of 10.17951/h.2015.49.3.117 (same article, ORCID entry without DOI)
 Wpływ postrzeganego ryzyka związanego z markami własnymi na zachowania nabywców--przegląd czterech dekad badań
+# Correction notice (Int J Ment Health Addiction 22(3), 1740, 2024) to Rozgonjuk et al. (2023), 10.1007/s11469-021-00590-3;
+# not a separate article. The correction is described, with its DOI, on that paper's page
+10.1007/s11469-022-00830-0

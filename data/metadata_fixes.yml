@@ -21,3 +21,38 @@
   # Article in Polish; English title from the journal's English metadata (page in English at Bruno's request)
   title: "The study of Polish consumer’s online brand-related activities"
   venue: "e-mentor (article in Polish)"
+# Audit of 2019-2027 records against Crossref and the publishers' pages (9 Dec 2026). ORCID dates a paper by the year it
+# first appeared online and does not update it when the paper is placed in a journal issue, so the issue year is set here.
+"10.1108/jpbm-04-2025-5959":
+  # Journal of Product & Brand Management 35(1), 99-115: issue of 6 January 2026 (online 13 October 2025)
+  year: 2026
+  venue: "Journal of Product & Brand Management"
+  authors: ["Schivinski, B.", "Li, X.L.", "Alahmari, A.M.", "Nguyen, Q.P.", "Czarnecka, B.", "Loureiro, S.M.C."]
+"10.1080/13527266.2023.2191618":
+  # Journal of Marketing Communications 31(1), 1-20: issue of 2 January 2025 (online 27 March 2023)
+  year: 2025
+"10.1080/0965254x.2019.1572641":
+  # Journal of Strategic Marketing 29(1), 1-23: 2021 issue (online 10 February 2019)
+  year: 2021
+"10.1080/2153599x.2022.2070255":
+  # Religion, Brain & Behavior 13(3), 237-283: 2023 issue (online 6 July 2022). The paper has 253 authors; ORCID holds
+  # only the first 51, so the list showed the wrong last author and left Bruno out
+  year: 2023
+  authors: ["Suzanne Hoogeveen", "Alexandra Sarafoglou", "Balazs Aczel", "…", "Bruno Schivinski", "…", "Eric-Jan Wagenmakers"]
+"10.1080/2153599x.2022.2070248":
+  venue: "Religion, Brain & Behavior"
+"10.1080/0144929x.2025.2504510":
+  venue: "Behaviour & Information Technology"
+"10.1080/10548408.2024.2317748":
+  venue: "Journal of Travel & Tourism Marketing"
+"10.1371/journal.pone.0296162":
+  venue: "PLOS ONE"
+"10.1016/j.abrep.2022.100449":
+  authors: ["Daniel Zarate", "K. Monger", "Maria Prokofieva", "Bruno Schivinski"]
+"10.4324/9781003184638-9":
+  # Full chapter title as Routledge prints it (Crossref holds it without the subtitle)
+  title: "Place branding and social media in the sharing economy: A literature review"
+"Place branding and social media in the sharing economy: A literature review":
+  # Scopus copy of 10.4324/9781003184638-9 without a DOI (the same chapter listed twice); "other" keeps it off the site.
+  # Not in hide.txt, because a title line there would also hide the DOI record, which now has the same title.
+  type: "other"

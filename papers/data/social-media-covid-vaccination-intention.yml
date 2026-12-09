@@ -49,7 +49,7 @@ authors:
     family: "McLachlan"
     affiliation: ["RMIT University"]
 
-cite_short: "Park et al., 2023"
+cite_short: "Park et al., 2025"
 badges: ["428 adults in Australia", "Online survey", "Structural equation modelling", "Mediation analysis", "COVID-19"]
 keywords:
   # Article's own keywords
@@ -94,21 +94,21 @@ findings:
     text: >-
       Among 428 adults in Australia, positive evaluations of official sources&rsquo; social media communication about
       COVID-19 vaccines had a total effect on intention to take the vaccine of &beta; = 0.28 (<i>p</i> = .001); the
-      direct effect, reported as positive in the article, was &beta; = 0.05 (<i>p</i> = 0.10) (Park et al., 2023).
+      direct effect, reported as positive in the article, was &beta; = 0.05 (<i>p</i> = 0.10) (Park et al., 2025).
   - headline: "User-generated posts work only through beliefs about the vaccine."
     text: >-
       User-generated social media communication had no direct effect on intention (&beta; = &minus;0.01,
       <i>p</i> = .87) but raised it indirectly through perceived vaccine efficacy (indirect &beta; = 0.08, <i>p</i> = .01)
-      and safety (0.02, <i>p</i> = .03): full mediation (Park et al., 2023).
+      and safety (0.02, <i>p</i> = .03): full mediation (Park et al., 2025).
   - headline: "Perceived efficacy is the strongest route."
     text: >-
       Perceived vaccine efficacy was the strongest predictor of intention (&beta; = 0.57) and carried most of the effect
       of official sources (indirect &beta; = 0.16, 95% CI 0.09&ndash;0.24); perceived safety added a smaller route
-      (0.04) (Park et al., 2023).
+      (0.04) (Park et al., 2025).
   - headline: "Risk perception did not mediate."
     text: >-
       Official posts raised COVID-19 risk perception (&beta; = 0.20), but risk perception did not predict intention
-      (&beta; = 0.06, <i>p</i> = .14), so neither indirect path through it was significant (Park et al., 2023).
+      (&beta; = 0.06, <i>p</i> = .14), so neither indirect path through it was significant (Park et al., 2025).
 
 glance:
   - { label: "Design", value: "Cross-sectional online survey on Qualtrics, late August to early September 2021, shared on Facebook groups and pages (convenience and snowball sampling); structural equation model with mediation, 5,000 bootstrap draws, in R (lavaan)" }
@@ -175,19 +175,19 @@ faq:
     a: >-
       It depends on the source and on what people come to believe. Among 428 adults in Australia, positive views of
       official vaccine information on social media went with a stronger intention to vaccinate, mostly because they
-      raised perceived vaccine efficacy and safety (Park et al., 2023).
+      raised perceived vaccine efficacy and safety (Park et al., 2025).
   - q: "Do posts by ordinary users affect vaccine intentions?"
     a: >-
       Not directly. User-generated social media communication had no direct effect, but it raised intention indirectly
-      by improving perceptions of how effective and safe the vaccine is (Park et al., 2023).
+      by improving perceptions of how effective and safe the vaccine is (Park et al., 2025).
   - q: "Does fear of COVID-19 explain vaccination intentions?"
     a: >-
       Not in this study: COVID-19 risk perception did not predict intention to vaccinate and did not mediate the
-      effects of social media communication (Park et al., 2023).
+      effects of social media communication (Park et al., 2025).
   - q: "What should health campaigns on social media focus on?"
     a: >-
       The authors recommend focusing on vaccine efficacy and safety, using official sources&rsquo; credibility on social
-      media, and encouraging accurate user-generated content (Park et al., 2023).
+      media, and encouraging accurate user-generated content (Park et al., 2025).
 
 concepts:
   - term: "Social media communication (SMC)"

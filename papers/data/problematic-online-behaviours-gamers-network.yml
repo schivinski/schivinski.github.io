@@ -43,7 +43,7 @@ authors:
     orcid: "0000-0001-8112-0837"
     affiliation: ["Ulm University"]
 
-cite_short: "Rozgonjuk et al., 2021"
+cite_short: "Rozgonjuk et al., 2023"
 badges: ["4,416 gamers", "International sample", "Exploratory graph analysis", "Network analysis", "Problematic Internet use"]
 keywords:
   # Article's own keywords
@@ -90,21 +90,21 @@ findings:
     text: >-
       Among 4,416 gamers, problematic online gaming correlated positively with problematic social networking
       (<i>r</i> = 0.389), pornography use (0.318), gambling (0.299) and shopping (0.269), all <i>p</i> &lt; .001
-      (Rozgonjuk et al., 2021).
+      (Rozgonjuk et al., 2023).
   - headline: "But each behaviour is a separate problem."
     text: >-
       Exploratory graph analysis found five dimensions, one per behaviour, in 97.4% of 1,000 bootstrapped networks:
       every item loaded on its own scale, with only one cross-loading of note (gaming item 4 on gambling, &minus;0.15)
-      (Rozgonjuk et al., 2021).
+      (Rozgonjuk et al., 2023).
   - headline: "Gaming was the most problematic, shopping the least."
     text: >-
       On scales from 4 to 20, problematic gaming averaged 10.77, ahead of social networking (8.00), gambling (7.45),
       pornography (6.91) and shopping (5.77); the gap between gaming and the others was medium to large
-      (Cohen&rsquo;s <i>d</i> = 0.71 to 1.27; <i>F</i>(4, 17,660) = 1981.98, <i>p</i> &lt; .001) (Rozgonjuk et al., 2021).
+      (Cohen&rsquo;s <i>d</i> = 0.71 to 1.27; <i>F</i>(4, 17,660) = 1981.98, <i>p</i> &lt; .001) (Rozgonjuk et al., 2023).
   - headline: "Social networking was most closely tied to gaming."
     text: >-
       Problematic social networking had the strongest link with problematic gaming, which the authors suggest may
-      point to unmet social needs among gamers with disordered gaming (Rozgonjuk et al., 2021).
+      point to unmet social needs among gamers with disordered gaming (Rozgonjuk et al., 2023).
 
 glance:
   - { label: "Design", value: "Cross-sectional international online survey in English (Smart Gaming campaign, ESL), 2019 data; convenience sample rewarded with personalised feedback on their gaming" }
@@ -157,16 +157,16 @@ faq:
     a: >-
       Often, yes. Among 4,416 gamers, problematic gaming correlated with problematic social networking, pornography
       use, gambling and shopping (<i>r</i> = 0.27 to 0.39), although gaming was by far the most problematic of the five
-      (Rozgonjuk et al., 2021).
+      (Rozgonjuk et al., 2023).
   - q: "Is Internet addiction one disorder or several?"
     a: >-
       This study supports several: in a network analysis of gamers&rsquo; symptoms, problematic gaming, gambling,
       shopping, pornography use and social networking each formed a separate cluster, even though they were
-      correlated (Rozgonjuk et al., 2021).
+      correlated (Rozgonjuk et al., 2023).
   - q: "Which online behaviour is most linked to problematic gaming?"
     a: >-
       Problematic social networking (<i>r</i> = 0.389), followed by problematic pornography use (0.318) and gambling
-      (0.299) (Rozgonjuk et al., 2021).
+      (0.299) (Rozgonjuk et al., 2023).
   - q: "What is exploratory graph analysis?"
     a: >-
       A network method that estimates the partial correlations between questionnaire items and uses a community
@@ -190,7 +190,7 @@ materials:
   - label: "Exclusion criteria"
     text: "Respondents were excluded if they were outside 12 to 80 years, had not played video games in the past 12 months, reported playing a non-existent game (attention check), reported more than 119 hours of gaming a week or more than 48 hours at weekends, declared themselves professional gamers, or lacked sufficient English."
   - label: "Correction"
-    text: "A correction published on 2 May 2022 replaced the third sentence of the second paragraph of the Sample and Procedure section with: &ldquo;The study has received ethical approval by the research team&rsquo;s University Ethics Committee (College Research Ethics Committee of the Nottingham Trent University [2018/95]).&rdquo;"
+    text: "A correction published online on 2 May 2022 (International Journal of Mental Health and Addiction, 22(3), 1740, 2024; <a href=\"https://doi.org/10.1007/s11469-022-00830-0\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1007/s11469-022-00830-0</a>) replaced the third sentence of the second paragraph of the Sample and Procedure section with: &ldquo;The study has received ethical approval by the research team&rsquo;s University Ethics Committee (College Research Ethics Committee of the Nottingham Trent University [2018/95]).&rdquo;"
 
 open_science:
   - { label: "Accepted manuscript (PDF)", note: "Free full text, including all tables and figures", url: "manuscripts/rozgonjuk-schivinski-pontes-montag-2021-ijmha-accepted-manuscript.pdf" }

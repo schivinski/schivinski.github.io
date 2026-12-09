@@ -1,6 +1,7 @@
 # Paper page data. Schema and writing rules: see PAPER_PAGES.md
 # Source: full text, Nature Reviews Psychology (2026), Review article (publisher PDF supplied by Bruno, 1 Nov 2026; it
-# prints "Published online: xx xx xxxx"; Crossref gives 13 August 2026, no volume or pages yet). Not open access
+# prints "Published online: xx xx xxxx"; Crossref gives 13 August 2026). Issue details checked on nature.com and Crossref
+# on 9 Dec 2026: Nat Rev Psychol 5(10), 659-674, October 2026 issue (published online 13 August 2026). Not open access
 # (Springer Nature holds exclusive rights), so no full-text copy is hosted here. The PDF prints the corresponding
 # author's email address; it is not reproduced. Figure 1 is drawn for this page from the Review's text, Table 1 and
 # Fig. 1; the two tables below are short summaries of the Review's Tables 1 and 2, not reproductions.
@@ -12,8 +13,12 @@ doi: "10.1038/s44159-026-00604-8"
 journal: "Nature Reviews Psychology"
 issn: "2731-0574"
 publisher: "Springer Nature"
-published: "2026-08-13"
-published_label: "Published online 13 August 2026"
+volume: "5"
+issue: "10"
+pages: "659–674"
+published: "2026-10"
+published_label: "October 2026 (online 13 August 2026)"
+online: "2026-08-13"
 open_access: false
 
 authors:

@@ -1,6 +1,7 @@
 # Paper page data. Schema and writing rules: see PAPER_PAGES.md
 # Source: full text, Journal of Product & Brand Management (online-first version of record, PDF supplied by Bruno,
-# 28 Oct 2026); dates and ORCID iDs from Crossref. No volume, issue or page numbers yet (Crossref: online 23 July 2026).
+# 28 Oct 2026); dates and ORCID iDs from Crossref. Issue details checked on emerald.com and Crossref on 9 Dec 2026:
+# 35(8), 1251-1267, issue of 10 November 2026 (online 23 July 2026).
 # Status: locked on Bruno's standing instruction to publish straight away
 status: locked
 
@@ -9,8 +10,11 @@ doi: "10.1108/JPBM-09-2025-6337"
 journal: "Journal of Product & Brand Management"
 issn: "1061-0421"
 publisher: "Emerald Publishing"
-published: "2026-07"
-published_label: "2026 (online 23 July 2026)"
+volume: "35"
+issue: "8"
+pages: "1251–1267"
+published: "2026-11"
+published_label: "November 2026 (online 23 July 2026)"
 online: "2026-07-23"
 open_access: false
 
@@ -20,8 +24,8 @@ aam:
     This author accepted manuscript is deposited under a Creative Commons Attribution Non-commercial 4.0
     International (CC BY-NC) licence. This means that anyone may distribute, adapt, and build upon the work for
     non-commercial purposes, subject to full attribution. If you wish to use this manuscript for commercial purposes,
-    please contact permissions@emerald.com. Published version: Journal of Product &amp; Brand Management, Emerald
-    Publishing, https://doi.org/10.1108/JPBM-09-2025-6337
+    please contact permissions@emerald.com. Published version: Journal of Product &amp; Brand Management, 35(8),
+    1251–1267, Emerald Publishing, https://doi.org/10.1108/JPBM-09-2025-6337
 
 authors:
   - given: "Barbara"

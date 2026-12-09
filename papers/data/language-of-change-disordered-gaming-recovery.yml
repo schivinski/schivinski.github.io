@@ -13,6 +13,7 @@ journal: "Scientific Reports"
 issn: "2045-2322"
 publisher: "Springer Nature"
 volume: "16"
+issue: "1"            # Crossref and Springer Nature's citation export give issue 1 (APA: 16(1), Article 3936)
 article_number: "3936"
 published: "2026-01-14"
 published_label: "14 January 2026"

@@ -9,92 +9,91 @@ otherwise Crossref. Only journal articles get full pages.
 
 | # | Year | Paper | Journal | Cited | Status |
 |---|---|---|---|---|---|
-| 1 | 2016 | The effect of social media communication on consumer perceptions of brands | Journal of Marketing Communications | 2124 | locked (`social-media-communication-brand-perceptions`) |
-| 2 | 2016 | Measuring consumers’ engagement with brand-related social-media content: Development an… | Journal of Advertising Research | 1094 | locked (`measuring-consumer-engagement-social-media-content`) |
-| 3 | 2015 | The impact of brand communication on brand equity through Facebook | Journal of Research in Interactive Marketing | 968 | locked (`brand-communication-brand-equity-facebook`) |
-| 4 | 2018 | Reflections on “social media: Influencing customer satisfaction in B2B sales” and a res… | Industrial Marketing Management | 158 | locked (`social-media-b2b-sales-research-agenda`) |
-| 5 | 2019 | Influencing COBRAs: the effects of brand equity on the consumer’s propensity to engage … | Journal of Strategic Marketing | 155 | locked (`influencing-cobras-brand-equity`) |
-| 6 | 2021 | Eliciting brand-related social media engagement: A conditional inference tree framework | Journal of Business Research | 150 | locked (`eliciting-brand-related-social-media-engagement`) |
-| 7 | 2020 | Social media brand engagement in the context of collaborative consumption: the case of … | Journal of Brand Management | 113 | locked (`social-media-brand-engagement-airbnb`) |
-| 8 | 2022 | Effects of social media brand-related content on fashion products buying behaviour – a … | Journal of Product & Brand Management | 96 | locked (`social-media-content-fashion-purchase-self-congruity`) |
-| 9 | 2024 | Influencer marketing effectiveness: giving competence, receiving credibility | Journal of Travel and Tourism Marketing | 92 | locked (`influencer-intimate-self-disclosure-credibility`) |
-| 10 | 2019 | Do Consumers Acculturated to Global Consumer Culture Buy More Impulsively? The Moderati… | Journal of Global Marketing | 86 | locked (`global-consumer-culture-impulsive-buying-advertising`) |
+| 1 | 2016 | The effect of social media communication on consumer perceptions of brands | Journal of Marketing Communications | 2178 | locked (`social-media-communication-brand-perceptions`) |
+| 2 | 2016 | Measuring consumers’ engagement with brand-related social-media content: Development an… | Journal of Advertising Research | 1127 | locked (`measuring-consumer-engagement-social-media-content`) |
+| 3 | 2015 | The impact of brand communication on brand equity through Facebook | Journal of Research in Interactive Marketing | 980 | locked (`brand-communication-brand-equity-facebook`) |
+| 4 | 2018 | Reflections on “social media: Influencing customer satisfaction in B2B sales” and a res… | Industrial Marketing Management | 159 | locked (`social-media-b2b-sales-research-agenda`) |
+| 5 | 2021 | Influencing COBRAs: the effects of brand equity on the consumer’s propensity to engage … | Journal of Strategic Marketing | 157 | locked (`influencing-cobras-brand-equity`) |
+| 6 | 2021 | Eliciting brand-related social media engagement: A conditional inference tree framework | Journal of Business Research | 151 | locked (`eliciting-brand-related-social-media-engagement`) |
+| 7 | 2020 | Social media brand engagement in the context of collaborative consumption: the case of … | Journal of Brand Management | 114 | locked (`social-media-brand-engagement-airbnb`) |
+| 8 | 2022 | Effects of social media brand-related content on fashion products buying behaviour – a … | Journal of Product & Brand Management | 101 | locked (`social-media-content-fashion-purchase-self-congruity`) |
+| 9 | 2024 | Influencer marketing effectiveness: giving competence, receiving credibility | Journal of Travel & Tourism Marketing | 98 | locked (`influencer-intimate-self-disclosure-credibility`) |
+| 10 | 2019 | Do Consumers Acculturated to Global Consumer Culture Buy More Impulsively? The Moderati… | Journal of Global Marketing | 88 | locked (`global-consumer-culture-impulsive-buying-advertising`) |
 
 ## Highlighted papers (3)
 
 | # | Year | Paper | Journal | Cited | Status |
 |---|---|---|---|---|---|
-| 11 | 2021 | Measurement and Conceptualization of Gaming Disorder According to the World Health Orga… | International Journal of Mental Health and Addiction | 419 | locked (`gaming-disorder-test`) |
+| 11 | 2021 | Measurement and Conceptualization of Gaming Disorder According to the World Health Orga… | International Journal of Mental Health and Addiction | 429 | locked (`gaming-disorder-test`) |
 | 12 | 2024 | What if utilitarian products are regarded as high-status? The moderate role of iconic a… | Journal of Marketing Communications | 23 | locked (`utilitarian-products-high-status-brand-coolness`) |
-| 13 | 2025 | City branding’s influence on social media engagement: the cool factor | Journal of Product and Brand Management | 6 | locked (`city-branding-cool-factor`) |
+| 13 | 2026 | City branding’s influence on social media engagement: the cool factor | Journal of Product & Brand Management | 8 | locked (`city-branding-cool-factor`) |
 
-## Newest to oldest (66)
+## Newest to oldest (65)
 
 | # | Year | Paper | Journal | Cited | Status |
 |---|---|---|---|---|---|
 | 14 | 2027 | More alike than unalike: Contextually aligned authority arguments amplify sustainable c… | Food Quality and Preference | 0 | locked (`more-alike-than-unalike`) |
-| 15 | 2026 | Individualism and the desire for unique consumer products: the roles of need for unique… | Journal of Product & Brand Management | 1 | locked (`individualism-desire-unique-consumer-products`) |
+| 15 | 2026 | Individualism and the desire for unique consumer products: the roles of need for unique… | Journal of Product & Brand Management | 2 | locked (`individualism-desire-unique-consumer-products`) |
 | 16 | 2026 | Language of change in online narratives of recovery from disordered gaming | Scientific Reports | 3 | locked (`language-of-change-disordered-gaming-recovery`) |
-| 17 | 2026 | Machine learning of digital traces to detect risk for behavioural addictions online | Nature Reviews Psychology | 0 | locked (`digital-traces-machine-learning-behavioural-addictions`) |
+| 17 | 2026 | Machine learning of digital traces to detect risk for behavioural addictions online | Nature Reviews Psychology | 1 | locked (`digital-traces-machine-learning-behavioural-addictions`) |
 | 18 | 2026 | The role of videogame genre and platform in gaming disorder tendencies: A large-scale w… | Journal of Behavioral Addictions | 0 | locked (`videogame-genre-platform-gaming-disorder`) |
 | 19 | 2026 | Wine Online and Digital Decanting: Naturalness Effects in Large-Scale Consumer Reviews … | Wine Economics and Policy | 0 | locked (`wine-naturalness-online-reviews`) |
-| 20 | 2025 | A longitudinal analysis of the network structure of internet gaming disorder and its as… | Behaviour and Information Technology | 6 | locked (`igd-distress-longitudinal-network`) |
-| 21 | 2025 | Consumer perceptions of date labelling and storage advice and its relationship with foo… | Future Foods | 32 |  |
-| 22 | 2025 | Online flow experience: The contribution of distinct depressive profiles. | Canadian Journal of Behavioural Science | 1 |  |
-| 23 | 2025 | The Internet Gaming Disorder Scale 9-Short Form: longitudinal measurement invariance ac… | Clinical Psychologist | 4 |  |
-| 24 | 2024 | Circular practices in the hospitality sector regarding food waste | Journal of Cleaner Production | 68 | locked (`circular-practices-food-waste-hospitality`) |
-| 25 | 2024 | Emerging adult gamers and their diet – a socio-ecological approach to improve health be… | Journal of Social Marketing | 10 |  |
-| 26 | 2024 | Exploring the role of brand experience in driving consumer emotions and engagement with… | Scientific Papers of Silesian University of Technology Organization and Management Series | 0 | locked (`sports-brand-experience-emotions-engagement`) |
-| 27 | 2024 | In the eye of the (fire)storm: better safe or sorry? Crisis communication strategies fo… | Journal of Marketing Communications | 38 | locked (`crisis-communication-online-firestorms-apology`) |
-| 28 | 2024 | Machine Learning(s) in gaming disorder through the user-avatar bond: A step towards con… | Journal of Behavioral Addictions | 2 |  |
-| 29 | 2024 | Place branding: Religion in shaping the three-dimensional essence of a city brand throu… | Plos One | 13 | locked (`religion-city-branding-saudi-arabia`) |
-| 30 | 2024 | Smart TV Users and Interfaces: Who’s in Control? | International Journal of Communication | 8 |  |
-| 31 | 2024 | Translating the user-avatar bond into depression risk: A preliminary machine learning s… | Journal of Psychiatric Research | 25 |  |
-| 32 | 2024 | “What Are You Eating?” Is the Influence of Fortnite Streamers Expanding Beyond the Game? | Journal of Electronic Gaming and Esports | 8 |  |
-| 33 | 2023 | Consumer Perceptions of Food Packaging in Its Role in Fighting Food Waste | Sustainability | 57 |  |
-| 34 | 2023 | Many analysts and few incentives | Religion Brain and Behavior | 9 | locked (`many-analysts-few-incentives`) |
-| 35 | 2023 | Problematic Online Behaviors Among Gamers: the Links Between Problematic Gaming, Gambli… | International Journal of Mental Health and Addiction | 86 | locked (`problematic-online-behaviours-gamers-network`) |
-| 36 | 2023 | The effect of social media communication on intention to vaccinate against COVID-19: A … | Journal of Marketing Communications | 4 | locked (`social-media-covid-vaccination-intention`) |
-| 37 | 2022 | A many-analysts approach to the relation between religiosity and well-being | Religion, Brain & Behavior | 169 |  |
-| 38 | 2022 | Correction to: Problematic Online Behaviors Among Gamers: the Links Between Problematic… | International Journal of Mental Health and Addiction | 1 |  |
-| 39 | 2022 | Disordered gaming, loneliness, and family harmony in gamers before and during the COVID… | Addictive Behaviors Reports | 51 | locked (`disordered-gaming-loneliness-family-covid`) |
-| 40 | 2022 | Improving the Health of Emerging Adult Gamers—A Scoping Review of Influences | Nutrients | 26 |  |
-| 41 | 2022 | Individualism/collectivism and perceived consumer effectiveness: The moderating role of… | Journal of Consumer Behaviour | 50 | locked (`individualism-collectivism-perceived-consumer-effectiveness`) |
-| 42 | 2022 | Investigating gaming disorder and individual differences in gaming motives among profes… | Addictive Behaviors | 38 | locked (`gaming-motives-professional-gamers-esports`) |
-| 43 | 2022 | Masculine men do not like feminine wording: The effectiveness of gendered wording in he… | PLOS ONE | 10 | locked (`gendered-wording-health-promotion-leaflets`) |
-| 44 | 2022 | Network analyses of internet gaming disorder symptoms and their links with different ty… | BMC Psychiatry | 64 |  |
-| 45 | 2022 | Online Gambling Disorder Questionnaire (OGD-Q): An item response theory examination | Addictive Behaviors Reports | 24 |  |
-| 46 | 2022 | The interplay between time spent gaming and disordered gaming: A large-scale world-wide… | Social Science & Medicine | 174 | locked (`time-spent-gaming-disordered-gaming`) |
-| 47 | 2021 | Empirical evidence for robust personality-gaming disorder associations from a large-sca… | PLOS ONE | 30 | locked (`personality-gaming-disorder-apa-who`) |
-| 48 | 2021 | Is the proposed distinction of gaming disorder into a predominantly online vs. offline … | Addictive Behaviors Reports | 55 | locked (`online-offline-gaming-disorder-devices`) |
-| 49 | 2021 | Where Do Online Games Fit into the Health Behaviour Ecology of Emerging Adults: A Scopi… | Nutrients | 25 |  |
-| 50 | 2020 | Exploring the Role of Social Media Use Motives, Psychological Well-Being, Self-Esteem, … | Frontiers in Psychology | 236 | locked (`problematic-social-media-use-motives`) |
-| 51 | 2020 | How values of individualism and collectivism influence impulsive buying and money budge… | Journal of Consumer Behaviour | 85 | locked (`individualism-collectivism-impulsive-buying-budgeting`) |
-| 52 | 2020 | Proteus Effect Profiles: How Do They Relate with Disordered Gaming Behaviours? | Psychiatric Quarterly | 46 |  |
-| 53 | 2019 | Laxer Clinical Criteria for Gaming Disorder May Hinder Future Efforts to Devise an Effi… | Journal of Clinical Medicine | 49 | locked (`laxer-criteria-gaming-disorder-ctree`) |
-| 54 | 2019 | Psychopathological symptoms and gaming motives in disordered gaming—a psychometric comp… | Journal of Clinical Medicine | 175 | locked (`gaming-motives-who-apa`) |
-| 55 | 2019 | The Effect of Online Reviews on Consumer-Based Brand Equity: Case-Study of the Polish R… | Central European Management Journal | 25 | locked (`online-reviews-brand-equity-restaurants`) |
-| 56 | 2019 | The influence of interpersonal motivation on polish consumers’ online brand-related act… | Argumenta Oeconomica | 5 | locked (`interpersonal-influence-online-brand-related-activity`) |
-| 57 | 2019 | The Influence of Social Media Communication on Consumer's Attitudes and Behavioral Inte… | Event Management | 66 | locked (`social-media-brand-sponsored-events`) |
-| 58 | 2018 | Psychometric assessment of the Internet Gaming Disorder diagnostic criteria: An Item Re… | Addictive Behaviors Reports | 156 | locked (`igds9sf-polish-item-response-theory`) |
-| 59 | 2017 | Antecedents and consequences of brand loyalty | Handel Wewnętrzny | 34 |  |
-| 60 | 2017 | Antecedents of consumer-based store brand equity - conceptual model | Annales Universitatis Mariae Curie-Skłodowska, sectio H, Oeconomia | 0 | locked (`store-brand-equity-antecedents-conceptual-model`) |
-| 61 | 2017 | Brand trust as a mediator between perceived risk and electronic word-of-mouth | Handel Wewnętrzny | 1 |  |
-| 62 | 2017 | Literature review on conceptualisation of online consumer engagement | Handel Wewnętrzny | 14 |  |
-| 63 | 2017 | Wymiary kapitału marki jako moderatory związku pomiędzy kapitałem marki bazującym na ko… | Handel Wewnętrzny | 5 |  |
-| 64 | 2015 | Determinanty zakupu marek własnych sieci handlowych przez polskich konsumentów | Handel Wewnętrzny | 4 |  |
-| 65 | 2015 | Effects of Store Brand Perceived Risk on Buyers’ Behavior – Four Decades of Research Ov… | Annales Universitatis Mariae Curie-Skłodowska, sectio H, Oeconomia | 1 | locked (`store-brand-perceived-risk-review`) |
-| 66 | 2015 | Implementing the consumer-based brand equity scale for beer brands -- a Tyskie and Żywi… | Zeszyty Naukowe Uniwersytetu Szczecińskiego. Problemy Zarządzania, Finansów i Marketingu | 2 |  |
-| 67 | 2015 | Pomiar kapitału marek własnych detalistów | Annales Universitatis Mariae Curie-Skłodowska. Sectio H. Oeconomia | 2 |  |
-| 68 | 2015 | The influence of Polish consumers’ online brand-related activity on brand equity | e-mentor (article in Polish) | 1 | locked (`cobra-consumer-based-brand-equity-poland`) |
-| 69 | 2015 | The study of Polish consumer’s online brand-related activities | e-mentor (article in Polish) | 11 | locked (`polish-consumers-online-brand-related-activities`) |
-| 70 | 2015 | Typologia aktywnósci online konsumenta w zakresie marki | Marketing i Rynek | 4 |  |
-| 71 | 2015 | User-generated images and its impact on consumer-based brand equity and on purchase int… | Logistyka | 27 |  |
-| 72 | 2014 | Rozwój badań nad kapitałem marki bazującym na konsumencie -- przegląd literatury | Marketing i Rynek | 12 |  |
-| 73 | 2014 | The consumer-based brand equity inventory: scale construct and validation | Working Paper Series A, Gdansk University of Technology, Faculty of Management and Economics | 49 |  |
-| 74 | 2014 | The importance of gender in the process of purchasing store brands – a multigroup analysis | Prace Naukowe Uniwersytetu Ekonomicznego we Wrocławiu (article in Polish) | 4 | locked (`gender-store-brand-purchase-multigroup`) |
-| 75 | 2014 | Wpływ postrzeganego ryzyka oraz czynników wizerunkowych na zamiar zakupu marek własnych… | Marketing i Rynek | 11 |  |
-| 76 | 2013 | Effects of social media communication on brand equity and brand purchase intention | PhD Interdisciplinary Journal | 42 |  |
-| 77 | 2013 | Implementing second-order CFA model for the factorial validity of brand equity | PhD Interdisciplinary Journal | 9 |  |
-| 78 | 2012 | The concept of aida applied to online interactive advertisement: An YouTube case study | PhD interdisciplinary Journal | 0 |  |
-| 79 | 2011 | Publicity Available Lecture Webcasts: e-Learning or Promotion Tool? Case Study | Knowledge as Business Opportunity: Proceedings of the Management, Knowledge and Learning International Conference 2011 | 0 |  |
+| 20 | 2025 | A longitudinal analysis of the network structure of internet gaming disorder and its as… | Behaviour & Information Technology | 6 | locked (`igd-distress-longitudinal-network`) |
+| 21 | 2025 | Consumer perceptions of date labelling and storage advice and its relationship with foo… | Future Foods | 33 |  |
+| 22 | 2025 | Online flow experience: The contribution of distinct depressive profiles. | Canadian Journal of Behavioural Science | 2 |  |
+| 23 | 2025 | The effect of social media communication on intention to vaccinate against COVID-19: A … | Journal of Marketing Communications | 4 | locked (`social-media-covid-vaccination-intention`) |
+| 24 | 2025 | The Internet Gaming Disorder Scale 9-Short Form: longitudinal measurement invariance ac… | Clinical Psychologist | 4 |  |
+| 25 | 2024 | Circular practices in the hospitality sector regarding food waste | Journal of Cleaner Production | 81 | locked (`circular-practices-food-waste-hospitality`) |
+| 26 | 2024 | Emerging adult gamers and their diet – a socio-ecological approach to improve health be… | Journal of Social Marketing | 12 |  |
+| 27 | 2024 | Exploring the role of brand experience in driving consumer emotions and engagement with… | Scientific Papers of Silesian University of Technology Organization and Management Series | 0 | locked (`sports-brand-experience-emotions-engagement`) |
+| 28 | 2024 | In the eye of the (fire)storm: better safe or sorry? Crisis communication strategies fo… | Journal of Marketing Communications | 39 | locked (`crisis-communication-online-firestorms-apology`) |
+| 29 | 2024 | Machine Learning(s) in gaming disorder through the user-avatar bond: A step towards con… | Journal of Behavioral Addictions | 2 |  |
+| 30 | 2024 | Place branding: Religion in shaping the three-dimensional essence of a city brand throu… | PLOS ONE | 14 | locked (`religion-city-branding-saudi-arabia`) |
+| 31 | 2024 | Smart TV Users and Interfaces: Who’s in Control? | International Journal of Communication | 9 |  |
+| 32 | 2024 | Translating the user-avatar bond into depression risk: A preliminary machine learning s… | Journal of Psychiatric Research | 25 |  |
+| 33 | 2024 | “What Are You Eating?” Is the Influence of Fortnite Streamers Expanding Beyond the Game? | Journal of Electronic Gaming and Esports | 8 |  |
+| 34 | 2023 | A many-analysts approach to the relation between religiosity and well-being | Religion, Brain & Behavior | 172 |  |
+| 35 | 2023 | Consumer Perceptions of Food Packaging in Its Role in Fighting Food Waste | Sustainability | 59 |  |
+| 36 | 2023 | Many analysts and few incentives | Religion, Brain & Behavior | 9 | locked (`many-analysts-few-incentives`) |
+| 37 | 2023 | Problematic Online Behaviors Among Gamers: the Links Between Problematic Gaming, Gambli… | International Journal of Mental Health and Addiction | 87 | locked (`problematic-online-behaviours-gamers-network`) |
+| 38 | 2022 | Disordered gaming, loneliness, and family harmony in gamers before and during the COVID… | Addictive Behaviors Reports | 51 | locked (`disordered-gaming-loneliness-family-covid`) |
+| 39 | 2022 | Improving the Health of Emerging Adult Gamers—A Scoping Review of Influences | Nutrients | 28 |  |
+| 40 | 2022 | Individualism/collectivism and perceived consumer effectiveness: The moderating role of… | Journal of Consumer Behaviour | 52 | locked (`individualism-collectivism-perceived-consumer-effectiveness`) |
+| 41 | 2022 | Investigating gaming disorder and individual differences in gaming motives among profes… | Addictive Behaviors | 38 | locked (`gaming-motives-professional-gamers-esports`) |
+| 42 | 2022 | Masculine men do not like feminine wording: The effectiveness of gendered wording in he… | PLOS ONE | 11 | locked (`gendered-wording-health-promotion-leaflets`) |
+| 43 | 2022 | Network analyses of internet gaming disorder symptoms and their links with different ty… | BMC Psychiatry | 65 |  |
+| 44 | 2022 | Online Gambling Disorder Questionnaire (OGD-Q): An item response theory examination | Addictive Behaviors Reports | 25 |  |
+| 45 | 2022 | The interplay between time spent gaming and disordered gaming: A large-scale world-wide… | Social Science & Medicine | 178 | locked (`time-spent-gaming-disordered-gaming`) |
+| 46 | 2021 | Empirical evidence for robust personality-gaming disorder associations from a large-sca… | PLOS ONE | 30 | locked (`personality-gaming-disorder-apa-who`) |
+| 47 | 2021 | Is the proposed distinction of gaming disorder into a predominantly online vs. offline … | Addictive Behaviors Reports | 59 | locked (`online-offline-gaming-disorder-devices`) |
+| 48 | 2021 | Where Do Online Games Fit into the Health Behaviour Ecology of Emerging Adults: A Scopi… | Nutrients | 25 |  |
+| 49 | 2020 | Exploring the Role of Social Media Use Motives, Psychological Well-Being, Self-Esteem, … | Frontiers in Psychology | 246 | locked (`problematic-social-media-use-motives`) |
+| 50 | 2020 | How values of individualism and collectivism influence impulsive buying and money budge… | Journal of Consumer Behaviour | 85 | locked (`individualism-collectivism-impulsive-buying-budgeting`) |
+| 51 | 2020 | Proteus Effect Profiles: How Do They Relate with Disordered Gaming Behaviours? | Psychiatric Quarterly | 47 |  |
+| 52 | 2019 | Laxer Clinical Criteria for Gaming Disorder May Hinder Future Efforts to Devise an Effi… | Journal of Clinical Medicine | 49 | locked (`laxer-criteria-gaming-disorder-ctree`) |
+| 53 | 2019 | Psychopathological symptoms and gaming motives in disordered gaming—a psychometric comp… | Journal of Clinical Medicine | 177 | locked (`gaming-motives-who-apa`) |
+| 54 | 2019 | The Effect of Online Reviews on Consumer-Based Brand Equity: Case-Study of the Polish R… | Central European Management Journal | 25 | locked (`online-reviews-brand-equity-restaurants`) |
+| 55 | 2019 | The influence of interpersonal motivation on polish consumers’ online brand-related act… | Argumenta Oeconomica | 5 | locked (`interpersonal-influence-online-brand-related-activity`) |
+| 56 | 2019 | The Influence of Social Media Communication on Consumer's Attitudes and Behavioral Inte… | Event Management | 66 | locked (`social-media-brand-sponsored-events`) |
+| 57 | 2018 | Psychometric assessment of the Internet Gaming Disorder diagnostic criteria: An Item Re… | Addictive Behaviors Reports | 158 | locked (`igds9sf-polish-item-response-theory`) |
+| 58 | 2017 | Antecedents and consequences of brand loyalty | Handel Wewnętrzny | 34 |  |
+| 59 | 2017 | Antecedents of consumer-based store brand equity - conceptual model | Annales Universitatis Mariae Curie-Skłodowska, sectio H, Oeconomia | 0 | locked (`store-brand-equity-antecedents-conceptual-model`) |
+| 60 | 2017 | Brand trust as a mediator between perceived risk and electronic word-of-mouth | Handel Wewnętrzny | 1 |  |
+| 61 | 2017 | Literature review on conceptualisation of online consumer engagement | Handel Wewnętrzny | 14 |  |
+| 62 | 2017 | Wymiary kapitału marki jako moderatory związku pomiędzy kapitałem marki bazującym na ko… | Handel Wewnętrzny | 5 |  |
+| 63 | 2015 | Determinanty zakupu marek własnych sieci handlowych przez polskich konsumentów | Handel Wewnętrzny | 4 |  |
+| 64 | 2015 | Effects of Store Brand Perceived Risk on Buyers’ Behavior – Four Decades of Research Ov… | Annales Universitatis Mariae Curie-Skłodowska, sectio H, Oeconomia | 1 | locked (`store-brand-perceived-risk-review`) |
+| 65 | 2015 | Implementing the consumer-based brand equity scale for beer brands -- a Tyskie and Żywi… | Zeszyty Naukowe Uniwersytetu Szczecińskiego. Problemy Zarządzania, Finansów i Marketingu | 2 |  |
+| 66 | 2015 | Pomiar kapitału marek własnych detalistów | Annales Universitatis Mariae Curie-Skłodowska. Sectio H. Oeconomia | 2 |  |
+| 67 | 2015 | The influence of Polish consumers’ online brand-related activity on brand equity | e-mentor (article in Polish) | 1 | locked (`cobra-consumer-based-brand-equity-poland`) |
+| 68 | 2015 | The study of Polish consumer’s online brand-related activities | e-mentor (article in Polish) | 0 | locked (`polish-consumers-online-brand-related-activities`) |
+| 69 | 2015 | Typologia aktywnósci online konsumenta w zakresie marki | Marketing i Rynek | 4 |  |
+| 70 | 2015 | User-generated images and its impact on consumer-based brand equity and on purchase int… | Logistyka | 27 |  |
+| 71 | 2014 | Rozwój badań nad kapitałem marki bazującym na konsumencie -- przegląd literatury | Marketing i Rynek | 12 |  |
+| 72 | 2014 | The consumer-based brand equity inventory: scale construct and validation | Working Paper Series A, Gdansk University of Technology, Faculty of Management and Economics | 51 |  |
+| 73 | 2014 | The importance of gender in the process of purchasing store brands – a multigroup analysis | Prace Naukowe Uniwersytetu Ekonomicznego we Wrocławiu (article in Polish) | 0 | locked (`gender-store-brand-purchase-multigroup`) |
+| 74 | 2014 | Wpływ postrzeganego ryzyka oraz czynników wizerunkowych na zamiar zakupu marek własnych… | Marketing i Rynek | 11 |  |
+| 75 | 2013 | Effects of social media communication on brand equity and brand purchase intention | PhD Interdisciplinary Journal | 42 |  |
+| 76 | 2013 | Implementing second-order CFA model for the factorial validity of brand equity | PhD Interdisciplinary Journal | 9 |  |
+| 77 | 2012 | The concept of aida applied to online interactive advertisement: An YouTube case study | PhD interdisciplinary Journal | 0 |  |
+| 78 | 2011 | Publicity Available Lecture Webcasts: e-Learning or Promotion Tool? Case Study | Knowledge as Business Opportunity: Proceedings of the Management, Knowledge and Learning International Conference 2011 | 0 |  |
