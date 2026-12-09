@@ -1,7 +1,10 @@
 # Paper page data. Schema and writing rules: see PAPER_PAGES.md
 # Source: full text, Journal of Marketing Communications 31(1), 1-20 (online-first PDF supplied by Bruno, 28 Oct 2026);
-# issue details from Crossref. The version of record is now open access (hybrid, CC BY-NC-ND 4.0, per Crossref and
-# Unpaywall), so the text is re-typeset without changes; the article has no figures (the model below is drawn from Table 2).
+# issue details from Crossref. The version of record is open access (hybrid, CC BY-NC-ND 4.0, per Crossref and
+# Unpaywall). Under a NoDerivatives licence the publisher's PDF would have to be hosted unchanged (PAPER_PAGES.md), and
+# it prints the corresponding author's email address, so no copy is hosted; the page links to the free published
+# version. The re-typeset copy published on 28 Oct 2026 was taken down on 10 Dec 2026 (Bruno); its sources stay in
+# papers/manuscripts/src but are not published. The article has no figures (the model below is drawn from Table 2).
 # Status: locked on Bruno's standing instruction to publish straight away
 status: locked
 
@@ -19,16 +22,6 @@ online: "2023-03-27"
 open_access: true
 licence: "CC BY-NC-ND 4.0"
 licence_url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-
-aam:
-  file: "park-schivinski-et-al-2023-jmc-covid-vaccination.pdf"
-  button: "Download the full text (PDF)"
-  note: "Free full text: the open access article (CC BY-NC-ND 4.0), re-typeset as a clean PDF with unchanged content. Please cite the published version."
-  statement: >-
-    Open access article distributed under the terms of the Creative Commons Attribution-NonCommercial-NoDerivatives
-    4.0 International License (https://creativecommons.org/licenses/by-nc-nd/4.0/). Originally published in Journal of
-    Marketing Communications, 31(1), 1–20 (online 27 March 2023), https://doi.org/10.1080/13527266.2023.2191618. Only
-    the format has changed: the text has been re-typeset; the content is unchanged.
 
 authors:
   - given: "Dooyeon"
@@ -210,8 +203,7 @@ materials:
     text: "Respondents had to live in Australia and be older than 16, the age from which COVID-19 vaccination was available at the time."
 
 open_science:
-  - { label: "Full text (PDF)", note: "Open access article (CC BY-NC-ND 4.0), re-typeset", url: "manuscripts/park-schivinski-et-al-2023-jmc-covid-vaccination.pdf" }
-  - { label: "Published version", note: "Journal of Marketing Communications (Taylor &amp; Francis, open access)", url: "https://doi.org/10.1080/13527266.2023.2191618" }
+  - { label: "Published version", note: "Journal of Marketing Communications (Taylor &amp; Francis, open access, CC BY-NC-ND 4.0)", url: "https://doi.org/10.1080/13527266.2023.2191618" }
 
 tables:
   - id: "1"
