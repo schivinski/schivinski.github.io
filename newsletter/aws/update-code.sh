@@ -20,6 +20,7 @@ esac
 FN="marketing-in-3-$WHICH"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 SRC="$HERE/../lambda"
+ROOT="$(git -C "$HERE" rev-parse --show-toplevel)"      # git paths below are relative to the repository root
 TMP="$(mktemp -d)"
 
 aws sts get-caller-identity --query Account --output text >/dev/null
@@ -31,8 +32,8 @@ if cmp -s "$TMP/cur/$FILE" "$SRC/$FILE"; then
   echo "RUNNING CODE: already the same as the repository. Nothing to do."
   exit 0
 fi
-LAST="$(git -C "$HERE" log --format=%H -n 1 -- "newsletter/lambda/$FILE")"
-if git -C "$HERE" show "$LAST~1:newsletter/lambda/$FILE" 2>/dev/null | cmp -s - "$TMP/cur/$FILE"; then
+LAST="$(git -C "$ROOT" log --format=%H -n 1 -- "newsletter/lambda/$FILE")"
+if [ -n "$LAST" ] && git -C "$ROOT" show "$LAST~1:newsletter/lambda/$FILE" 2>/dev/null | cmp -s - "$TMP/cur/$FILE"; then
   echo "RUNNING CODE: matches the repository before its latest change (${LAST:0:7}). Only that change goes live."
 else
   echo "RUNNING CODE: is NOT the repository's previous version of $FILE."
