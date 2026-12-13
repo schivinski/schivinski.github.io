@@ -1,0 +1,255 @@
+# Marketing in 3 issue. Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md
+# Built into watch/posts/<slug>/index.qmd by scripts/build_watch.py. Edit this file, not the page.
+# Written ahead on 14 Dec 2026 on Bruno's request, corrected with him and agreed by him the same day ("agreed on this
+# version"). The Monday 11 January 2027 run only sets status: live, builds and publishes; it does not rewrite the
+# issue. The author thank-you goes through the email queue.
+issue: 3                         # 2027 No. 3 (Bruno, 13 Dec 2026: numbers restart each year). Planned as issue 62: the image files, run file and scheduled task keep 62.
+week_of: "2027-01-11"            # the issue's own date (Monday)
+email_key: 20270111              # the subscriber email is recorded under this number, not under 3, which 2026 issue 3 already used (newsletter/send_issue.py send_key)
+slug: social-media-love-hate
+status: draft
+
+title: "Why do people keep using social media they dislike? What a Psychology & Marketing study found"
+dek: >-
+  People praised social media and complained about it in the same answer. Some had deleted certain apps and kept the
+  ones they still valued.
+short_title: "Why people stay on social media they dislike"
+
+description: >-
+  Krishen et al. report that 13.5% of coded statements from 504 surveyed adults mixed praise of social media with
+  complaint. Two Reddit threads showed the same.
+
+keywords: [social media use, love-hate relationship with social media, why people stay on social media, quitting
+  social media, digital well-being, attention economy, engagement metrics, mixed emotions, social media addiction,
+  netnography, World Values Survey, Psychology & Marketing]
+topics: [Social media, UGC]
+
+image:
+  file: issue-62-social-media-love-hate.jpg
+  og: issue-62-social-media-love-hate-og.jpg
+  alt: "A young man wrapped in a striped blanket in a dark room, his face lit by the phone in his hands"
+  caption: "On the phone in the dark, long after the lights are out. Photo: Dipqi Ghozali on Unsplash."
+
+short_answer: >-
+  The authors' answer is that people value it and resent it at the same time. In a survey of 504 adults and in two
+  Reddit threads, connection, news and enjoyment were described alongside wasted time, comparison and loss of control,
+  often by the same person. Staying away was described as a relief and as a loss. In a 64-country survey, heavy
+  reliance on social media appeared among satisfied and dissatisfied people alike.
+
+author_comments:                  # the author's own words, by email reply to the invitation; staged in m3-papers authors/issue-62.yml
+  # check 5: only the surrounding quotation marks removed; no lead-in to cut, no wording changed. 85 words, accepted
+  # by Bruno as it is, 14 Dec 2026. Affiliation as she signs it (matches the paper).
+  - name: "Maria Petrescu"
+    affiliation: "Embry-Riddle Aeronautical University"
+    text: >-
+      It is time for marketers, brand managers, and digital platform developers to rethink success beyond clicks,
+      screen time, and engagement rates. Instead of competing exclusively for consumers’ attention, businesses should
+      prioritize meaningful interactions, respect consumers’ digital boundaries, avoid manipulative engagement
+      tactics, and incorporate consumer well-being into their performance metrics. Ultimately, the most sustainable
+      competitive advantage in the attention economy may come not from capturing more of consumers’ time, but from
+      making the time they choose to spend with a brand more valuable, rewarding, and trustworthy.
+    photo: authors/2027-01-11-petrescu.jpg
+
+takeaways:
+  - "In the survey, statements that mixed praise with complaint (71) were almost as numerous as purely negative ones (73)."
+  - "In a Reddit thread arguing that social media destroys everything of value, 9.5% of coded statements were still positive and 11.5% were mixed."
+  - "In a thread about people with no social media, positive (15.3%) and negative (16.2%) statements were almost level."
+  - "Two groups relied on social media for information more than 50% above the sample average. Satisfaction with household finances was 25% above average in one and 31% below it in the other."
+
+paper:
+  doi: "10.1002/mar.70281"
+  title: "Love It, Hate It, Can't Quit It: Mapping the Duality of Social Media Use"
+  authors: ["Krishen, A.", "Berezan, O.", "Orzan, M.", "Petrescu, M."]
+  authors_full: ["Anjala Krishen", "Orie Berezan", "Mihai Orzan", "Maria Petrescu"]
+  year: 2026
+  journal: "Psychology & Marketing"
+  online: "2026-10-08"
+  open_access: false
+  licence: ""
+  researchers:   # names and affiliations as printed in the paper; ORCID iDs as linked on the PDF's first page (Krishen, Orzan, Petrescu; none printed for Berezan), 14 Dec 2026
+    - name: "Anjala Krishen"
+      affiliation: "University of Nevada Las Vegas"
+      orcid: "0000-0002-4749-5130"
+    - name: "Orie Berezan"
+      affiliation: "California State University Dominguez Hills"
+      orcid: ""
+    - name: "Mihai Orzan"
+      affiliation: "Bucharest University of Economic Studies"
+      orcid: "0000-0002-4154-0156"
+    - name: "Maria Petrescu"
+      affiliation: "Embry-Riddle Aeronautical University"
+      orcid: "0000-0002-4261-6773"
+  evidence:   # Bruno, 31 Oct 2026: 1 one study, 2 several studies, 3 meta-analysis; empty = conceptual, theoretical or editorial (no column)
+    level: 2
+    studies: 3
+    basis: "Three studies (the authors' own count, 'a three-study, multi-method design'): an open-question survey of 504 adults, a netnography of two Reddit threads (829 and 1,602 comments) and a cluster analysis of 91,545 World Values Survey respondents."
+
+sections:
+  - h: "What the researchers did"
+    body: |
+      Anjala Krishen of the University of Nevada Las Vegas, Orie Berezan of California State University Dominguez
+      Hills, Mihai Orzan of the Bucharest University of Economic Studies and Maria Petrescu of Embry-Riddle
+      Aeronautical University started from a familiar complaint. People say social media keeps them close to friends
+      and family, and the same people say it takes too much of their time. Marketing models often treat this as a
+      sum. Benefits are added, drawbacks are taken away, and one score such as satisfaction or engagement is left.
+
+      The authors asked whether the two sides stay separate instead. They looked in three places. First, they asked
+      adults one open question about the effect of social media on their lives. Next, they collected every comment
+      from two large Reddit discussions, one attacking social media and one about people who do not use it. Last,
+      they grouped respondents to an international survey by their reliance on social media for information and by
+      their satisfaction. For the survey answers and the Reddit comments, software mapped the themes and scored
+      each coded statement, usually a sentence, as positive, negative, mixed or neutral.
+    facts:
+      - ["Design", "Three studies: an open-question survey, an analysis of Reddit comments and a segmentation of survey data"]
+      - ["Study 1", "504 adults aged 21 or older, each using at least two kinds of social media, surveyed in 2024"]
+      - ["Study 2", "829 and 1,602 comments from two Reddit threads posted in 2024"]
+      - ["Study 3", "91,545 respondents to World Values Survey Wave 7, which covers 64 countries (interviews 2017 to 2022)"]
+      - ["Text analysis", "Leximancer for themes, NVivo for automated sentiment coding"]
+      - ["Segmentation", "X-means cluster analysis"]
+      - ["Published", "Psychology & Marketing, online 8 October 2026"]
+
+  - h: "Praise and complaint in the same answer"
+    body: |
+      The survey invited people to write as much as they liked. The group was recruited through referrals across
+      three generations: 46 baby boomers, 165 from Generation X and 293 millennials, and 62.7% were women. They wrote
+      about staying in contact, learning, having fun and keeping up with trends. They also wrote about addiction,
+      bullying, comparing themselves with others, self-esteem problems and lost time. Positive statements were about
+      twice as common as negative ones.
+
+      The authors were most interested in a third group, the answers that held both. One respondent had deleted
+      Snapchat and Instagram two days before the survey, after realising that looking up former partners and
+      following celebrities was keeping them from more productive things. The same respondent wrote of still loving
+      social media and had kept Facebook, because that is where the family stays connected (Krishen et al., 2026).
+    chart: sentiment
+
+  - h: "What the two Reddit threads showed"
+    body: |
+      The two Reddit threads were chosen because they start from opposite positions. The first was titled "Social
+      media is destroying everything of value" and had gathered more than 10,000 upvotes. Negative statements were
+      about three times as common as positive ones there. Even so, benefits such as information appeared among its
+      themes, and some comments held both views. One person who had stopped using social media described gaining
+      and losing at once: less anger at a friend's posts, and less of the small, easy contact with people.
+
+      The second thread asked for opinions on "someone with no social media". Commenters listed what social media
+      gives, such as easy connection, and its downsides, such as wasted time, online stalking and bullying. The paper's interpretation is that people weighed what staying away would spare them against what it
+      would take from them. Mixed statements were less common here, at 7.7%. One caution from the authors applies. In a
+      thread about staying away, a positive statement may be praise for not using social media, so the scores have
+      to be read together with the text.
+
+  - h: "Heavy reliance went with high and low satisfaction"
+    body: |
+      The third study used answers that already existed. World Values Survey respondents rate how often they use
+      social media and the internet as sources of information, from never to daily. They also rate their
+      satisfaction with life and with their household's finances, and how much freedom of choice and control they
+      feel, each from 1 to 10. A cluster analysis of these answers and age group sorted the respondents into four
+      groups.
+
+      Two of the groups fit the usual view: people who rely on social media and are satisfied, and people who do
+      neither. The other two do not fit it. One group relied heavily on social media and reported low satisfaction.
+      Another hardly used it for information, was older than average and reported high satisfaction. According to
+      the authors, the two heavy-reliance groups differ in perceived freedom of choice. They conclude that mixed
+      feelings are part of using social media and are not a trait of one kind of consumer.
+    chart: segments
+
+  - h: "How marketers can use the findings"
+    body: |
+      The authors describe the pattern in three steps borrowed from dialectical thinking, and the labels are theirs.
+      The value people perceive is the thesis. The harm they experience, which the paper calls the experienced cost,
+      is the antithesis. How they respond, for example by setting limits, moving to another platform or trying to
+      stop, is the synthesis. The authors call it imperfect, because it does not necessarily remove the tension. For
+      a brand, the consequence is that a customer can be active on its channels and still be dissatisfied with them.
+
+      The paper's advice is to measure the quality of engagement next to its volume. Ask customers directly which
+      contacts they value, such as connection and useful information, and which they do not want, such as
+      distraction, social pressure and a feeling of lost control. Activity data alone do not show how a
+      person is doing. Platforms could test feed preferences, notification settings and a pause that is easy to find.
+      Brands could test how often they communicate and which rewards they offer. The authors' example is a brand
+      community that compares rewards for reaching milestones with rewards for taking part every day.
+
+      In the comment above, Petrescu states the conclusion as a change of metrics: count well-being and the quality
+      of the time, not only clicks and screen time. The paper is careful on one point. None of the three studies
+      tried these ideas, so they are proposals to test.
+
+how_to:                           # 6 steps: 1–2 Ready (decide, prepare), 3–4 Set (build), 5–6 Market (launch, measure)
+  - ["List every place you ask for daily attention", "Write down each channel where your brand asks people to come back: notifications, emails, streaks, daily rewards and community prompts. Count how many messages one customer receives in a week."]
+  - ["Ask customers two separate questions", "In your next survey, ask what people value about following you. Then ask what bothers them about it. Keep the two answers apart, and do not merge them into one satisfaction score."]
+  - ["Give people controls they can find", "Add a choice of message frequency, a mute option and a 30-day pause. Place all three no more than two taps away from any message you send."]
+  - ["Reward milestones as well as daily visits", "Build a second version of your loyalty or community reward that is given when a member reaches a goal. Run it next to the reward that depends on showing up every day."]
+  - ["Test fewer messages against your usual number", "Over one month, keep half of one segment on your normal schedule and send the other half about half as many messages. Compare purchases, replies, opt-outs and the answers to your two questions."]
+  - ["Report quality next to volume", "Add three lines to your monthly dashboard: the share of customers who call the contact useful, the share who feel pressured, and the number who paused or reduced contact. Read them beside clicks and screen time."]
+
+expect:
+  - "**A large neutral share.** Between 47% and 61% of the coded statements in the three sets of texts carried no clear sentiment. Expect plenty of plain description in what customers write."
+  - "**Two answers from one customer.** The same person may value the contact and resent the time it takes. A single satisfaction score will hide one of the two."
+  - "**Customers will use the controls.** Some will reduce or pause contact when given the choice. The paper reads selective use as a way to keep the valued parts and limit the unwanted ones."
+  - "**No test of the effect on loyalty.** Whether measuring well-being improves trust, loyalty or the length of the relationship has not been examined yet, as the authors say."
+
+limits:
+  - "**Not a count of how many people feel this way.** The survey used referrals and the Reddit threads were picked on purpose. The percentages describe these texts, not the population."
+  - "**Automated coding.** Software assigned the sentiment. It can misread sarcasm, negation and what a comment is about."
+  - "**Information use only.** The 64-country survey asked how often people use social media as a source of information. It did not measure total time, addiction, mixed feelings or attempts to stop."
+  - "**No cause and no timeline.** The three datasets are not linked, and no person was observed at more than one point in time. The cycle of benefit, harm and adjustment is proposed, not tested."
+
+faq:
+  - q: "Why do people stay on social media they say they dislike?"
+    a: "For the authors, what people gain and what they dislike come from the same use, so leaving also removes things they still value, such as contact with family, news and entertainment. In three studies, both appeared in people's own accounts. One respondent had deleted two apps and kept a third for family contact (Krishen et al., 2026)."
+  - q: "Is heavy social media use a sign of an unhappy customer?"
+    a: "Not by itself. Among 91,545 respondents to a survey run in 64 countries, heavy use of social media as an information source appeared in a group with high satisfaction and in a group with low satisfaction. The authors point to perceived freedom of choice as what separates the two."
+  - q: "Does quitting social media make people happier?"
+    a: "The study does not test that. In the Reddit thread on non-users, comments covered both the relief of staying away and what is lost, and about as many statements were positive as negative."
+  - q: "What should brands measure besides engagement?"
+    a: "The authors suggest asking customers directly what they value, what they find unwanted and whether they feel in control, and reading the answers next to activity data. They note that the effect on trust and loyalty has not been tested."
+  - q: "Is social media addictive, according to the study?"
+    a: "The paper makes no such claim. It uses addiction research to explain mechanisms such as loss of control, but it diagnoses nobody. The authors state that heavy use, or talk of quitting, does not mean a person meets clinical criteria for addiction."
+
+also:
+  - doi: "10.1108/jpbm-09-2025-6314"
+    title: "From engagement to loyalty: the mediating roles of brand trust and social media brand posts"
+    authors: "Akroush, Abu ELSamen, Yeh, & Huan"
+    journal: "Journal of Product & Brand Management"
+    year: 2026
+    text: >-
+      A survey of 585 smartphone users in Jordan asked how engagement with a brand on social media turns into
+      loyalty. Brand-level engagement was linked to loyalty both directly and through trust. Engagement with
+      individual posts mattered less, and the actions were not equal: liking a post was related to trust and
+      loyalty, while commenting and sharing were not. Anyone who reports engagement totals has a reason here to
+      check which action makes up the number.
+  - doi: "10.1080/00913367.2026.2754717"
+    title: "Facet World Syndrome: The Accuracy–Worldview Tradeoff in AI-Driven Hyperpersonalized Advertising"
+    authors: "Ahn & Liao"
+    journal: "Journal of Advertising"
+    year: 2026
+    text: >-
+      This conceptual article looks at advertising that generative AI tailors to one person in real time. Its
+      argument is that such ads seem accurate and make people feel understood, so they stop searching sooner and see
+      a narrower part of what is on offer. The authors call the result facet world syndrome and expect it even among
+      motivated consumers who understand AI. There is no data behind it yet, which makes it a prompt to look at what
+      your own personalised ads leave out.
+
+charts:
+  sentiment:
+    title: "How statements in the survey were coded (% of coded statements)"
+    scale: [0, 50]
+    step: 10
+    unit: "%"
+    decimals: 2
+    bars:
+      - ["Positive", 26.05, false]
+      - ["Negative", 13.88, false]
+      - ["Mixed: praise and complaint together", 13.50, true]
+      - ["Neutral", 46.58, false]
+    source: "Table 1 of the paper (Study 1): 526 coded statements from the answers of 504 adults."
+  segments:
+    title: "Four groups among 91,545 survey respondents (number of people)"
+    scale: [0, 35000]
+    step: 5000
+    unit: ""
+    decimals: 0
+    bars:
+      - ["High reliance, high satisfaction", 32249, false]
+      - ["High reliance, low satisfaction", 22965, true]
+      - ["Low reliance, high satisfaction", 21717, false]
+      - ["Low reliance, low satisfaction", 14614, false]
+    source: "Figure 2 and section 4.5 of the paper (Study 3). Reliance is how often a person uses social media as a source of information."
+
+related_pages: [problematic-social-media-use-motives]   # paper pages on this site worth linking (slugs)
