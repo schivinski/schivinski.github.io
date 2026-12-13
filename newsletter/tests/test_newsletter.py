@@ -310,3 +310,103 @@ def test_no_readers_does_not_use_up_the_issue():
     assert (f"sent#{m['issue']}", "-") not in db.items
     ses.contacts["first@x.co"] = {"EmailAddress": "first@x.co", "UnsubscribeAll": False}
     assert sender.send_issue(db, ses, m)["sent"] == 1
+
+
+# ------------------------------------------------------------------ author emails (signup function, /author)
+import hashlib  # noqa: E402
+
+import author_send  # noqa: E402
+
+
+def author_ev(payload, ip="5.6.7.8"):
+    body = json.dumps(payload, ensure_ascii=False)
+    return ({"requestContext": {"http": {"method": "POST", "path": "/author", "sourceIp": ip}}, "rawPath": "/author",
+             "headers": {"content-type": "application/json"}, "body": body},
+            hashlib.sha256(body.encode("utf-8")).hexdigest())
+
+
+PAYLOAD = {"key": "thankyou-2026-12-14", "to": ["Author@Uni.edu"], "cc": ["co@uni.edu"],
+           "bcc": ["hello@marketingin3.com"], "subject": "Your article is now featured in Marketing in 3",
+           "html": "<p>Dear Professor Ünal,</p>", "text": "Dear Professor Ünal,", "nonce": "ab" * 16}
+
+
+def test_author_email_is_sent_once_and_only_when_the_repository_lists_it(fakes, monkeypatch, capsys):
+    db, ses = fakes
+    e, digest = author_ev(PAYLOAD)
+    monkeypatch.setattr(handler, "fetch_outbox", lambda: set())
+    r = handler.handler(e)
+    assert r["statusCode"] == 409 and status(r) == "not_listed" and not ses.sent
+    monkeypatch.setattr(handler, "fetch_outbox", lambda: {("thankyou-2026-12-14", digest)})
+    r = handler.handler(e)
+    assert status(r) == "sent" and len(ses.sent) == 1
+    m = ses.sent[0]
+    assert m["FromEmailAddress"] == "Bruno Schivinski <hello@marketingin3.com>"
+    assert m["ReplyToAddresses"] == ["hello@marketingin3.com"]
+    assert m["Destination"] == {"ToAddresses": ["author@uni.edu"], "CcAddresses": ["co@uni.edu"],
+                                "BccAddresses": ["hello@marketingin3.com"]}
+    assert "ListManagementOptions" not in m           # a personal email, not a list email
+    assert m["Content"]["Simple"]["Body"]["Html"]["Data"] == PAYLOAD["html"]
+    assert status(handler.handler(e)) == "already_sent" and len(ses.sent) == 1
+    logs = capsys.readouterr().out
+    assert "author_sent" in logs and "uni.edu" not in logs and "@" not in logs
+    assert "@" not in json.dumps(db.items[("author#thankyou-2026-12-14", "-")])
+
+
+def test_author_email_refuses_a_changed_request_and_bad_input(fakes, monkeypatch):
+    db, ses = fakes
+    _, digest = author_ev(PAYLOAD)
+    monkeypatch.setattr(handler, "fetch_outbox", lambda: {("thankyou-2026-12-14", digest)})
+    changed, _ = author_ev({**PAYLOAD, "to": ["someone.else@example.com"]})
+    assert status(handler.handler(changed)) == "not_listed"
+    other_key, _ = author_ev({**PAYLOAD, "key": "thankyou-2026-12-17"})
+    assert status(handler.handler(other_key)) == "not_listed"
+    for bad in ({**PAYLOAD, "to": []}, {**PAYLOAD, "to": ["not an address"]}, {**PAYLOAD, "key": "X"},
+                {**PAYLOAD, "subject": "a\nb"}, {**PAYLOAD, "html": ""}, {**PAYLOAD, "cc": "co@uni.edu"}):
+        r = handler.handler(author_ev(bad)[0])
+        assert r["statusCode"] == 400, bad
+    assert not ses.sent
+
+
+def test_author_email_can_be_tried_again_after_ses_refuses(fakes, monkeypatch):
+    db, ses = fakes
+    e, digest = author_ev(PAYLOAD)
+    monkeypatch.setattr(handler, "fetch_outbox", lambda: {("thankyou-2026-12-14", digest)})
+    ses.fail = {"author@uni.edu": "MessageRejected"}
+    r = handler.handler(e)
+    assert r["statusCode"] == 502 and ("author#thankyou-2026-12-14", "-") not in db.items
+    ses.fail = {}
+    assert status(handler.handler(e)) == "sent"
+
+
+def test_author_email_when_the_list_cannot_be_read(fakes, monkeypatch):
+    def down():
+        raise RuntimeError("outbox unavailable")
+    monkeypatch.setattr(handler, "fetch_outbox", down)
+    r = handler.handler(author_ev(PAYLOAD)[0])
+    assert r["statusCode"] == 503 and not fakes[1].sent
+
+
+def test_author_send_prepares_exactly_what_the_function_checks(tmp_path, monkeypatch, fakes):
+    out = tmp_path / "out"
+    out.mkdir()
+    base = out / "author-thankyou-55"
+    (out / "author-thankyou-55.html").write_text("<p>Dear Professor Ünal,</p>", encoding="utf-8")
+    (out / "author-thankyou-55.txt").write_text("Dear Professor Ünal,", encoding="utf-8")
+    (out / "author-thankyou-55.subject.txt").write_text("Your article is now featured in Marketing in 3\n")
+    monkeypatch.setattr(author_send, "OUT", out)
+    monkeypatch.setattr(author_send, "OUTBOX", tmp_path / "outbox.json")
+    args = author_send.argparse.Namespace(key="thankyou-2026-12-14", base=str(base), to="author@uni.edu",
+                                          cc="none", no_bcc=False)
+    assert author_send.prepare(args) == 0
+    body = (out / "thankyou-2026-12-14.payload.json").read_bytes()
+    box = json.loads((tmp_path / "outbox.json").read_text())
+    assert "@" not in json.dumps(box)                      # hashes only in the repository
+    listed = {(x["key"], x["sha256"]) for x in box["allow"]}
+    monkeypatch.setattr(handler, "fetch_outbox", lambda: listed)
+    e = {"requestContext": {"http": {"method": "POST", "path": "/author", "sourceIp": "9.9.9.9"}},
+         "rawPath": "/author", "headers": {"content-type": "application/json"}, "body": body.decode("utf-8")}
+    assert status(handler.handler(e)) == "sent"
+    m = fakes[1].sent[0]
+    assert m["Destination"] == {"ToAddresses": ["author@uni.edu"], "BccAddresses": ["hello@marketingin3.com"]}
+    assert author_send.prepare(args) == 0                  # preparing again replaces the entry, never adds a second
+    assert len(json.loads((tmp_path / "outbox.json").read_text())["allow"]) == 1

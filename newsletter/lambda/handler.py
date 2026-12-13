@@ -1,8 +1,11 @@
 """Marketing in 3 signup function (AWS Lambda, Python 3.12, behind a Lambda function URL).
 
-Two routes, both POST:
+Three routes, all POST:
   /subscribe  {email, website?, source?}  ->  sends a confirmation email (double opt-in)
   /confirm    {t}                         ->  adds the confirmed address to the SES contact list
+  /author     {key, to, cc, bcc, subject, html, text, nonce}
+                                          ->  sends one author email (thank-you, comment invitation, "your comment
+                                              is live") from hello@marketingin3.com. See "author emails" below.
 
 The confirmation link points to the Subscribe page (schivinski.com/watch/subscribe.html?t=...), which calls /confirm. Email link scanners
 that open links without running scripts therefore cannot confirm on a reader's behalf.
@@ -13,7 +16,16 @@ unsubscribe header to every issue and removes people who leave. DynamoDB (table 
   pend#<email>        when the last confirmation email went out, expires after 10 minutes
   consent#<email>     the consent record (sk = confirmation time): when, what wording, from which page
   rate#...            short-lived rate-limit counters
+  author#<key>        one row per author email sent (when, SES message id, hash of the request; no addresses)
 IP addresses are never stored, only a keyed hash used for rate limiting.
+
+Author emails. Marketing in 3 writes to the authors of each featured paper. Those emails are built in the
+repository (newsletter/author_email.py, author_invite.py) and sent here, so nothing depends on anyone's computer.
+Nobody holds a password or key for this route. Instead the repository vouches for each email: a request is sent
+only if the SHA-256 of its exact body is listed, under the same key, in newsletter/outbox.json on the main branch
+of the site's repository (newsletter/author_send.py writes that entry). The list holds hashes only, never an
+address; each body carries a random nonce, so a hash cannot be guessed or reversed. So only someone who can push
+to the repository can make this function send, each key is sent once, and logs show counts, never addresses.
 """
 from __future__ import annotations
 
@@ -26,7 +38,9 @@ import os
 import re
 import secrets
 import time
+import urllib.error
 import urllib.parse
+import urllib.request
 
 import boto3
 from botocore.exceptions import ClientError
@@ -54,6 +68,19 @@ LIMIT_GLOBAL_DAY = 400          # confirmation emails a day, across everyone (pr
 
 EMAIL_RE = re.compile(r"^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?"
                       r"(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)+$")
+
+# Author emails (see the module docstring).
+AUTHOR_FROM = os.environ.get("AUTHOR_FROM", "Bruno Schivinski <hello@marketingin3.com>")
+AUTHOR_REPLY_TO = os.environ.get("AUTHOR_REPLY_TO", "hello@marketingin3.com")
+OUTBOX_REPO = os.environ.get("OUTBOX_REPO", "schivinski/schivinski.github.io")
+# Always the main BRANCH, never a commit id: GitHub serves commits from forks under the parent repository's name.
+OUTBOX_API = f"https://api.github.com/repos/{OUTBOX_REPO}/contents/newsletter/outbox.json?ref=main"
+OUTBOX_RAW = f"https://raw.githubusercontent.com/{OUTBOX_REPO}/main/newsletter/outbox.json"
+AUTHOR_MAX_BYTES = 400_000
+AUTHOR_LIMIT_DAY = 40           # author emails a day, across everything
+AUTHOR_LIMIT_IP_HOUR = 30       # requests an hour from one address, sent or refused
+AUTHOR_KEY_RE = re.compile(r"^[a-z0-9][a-z0-9-]{2,63}$")
+SHA_RE = re.compile(r"^[0-9a-f]{64}$")
 
 _db = None
 _ses = None
@@ -252,12 +279,116 @@ def confirm(event: dict, data: dict) -> dict:
     return reply(200, {"status": "ok"})
 
 
+# ---------------------------------------------------------------- author emails
+def fetch_outbox() -> set[tuple[str, str]]:
+    """The (key, sha256) pairs the repository vouches for. The GitHub API is fresh; the raw file (cached for a
+    few minutes) is the fallback when the API limits anonymous readers."""
+    last = None
+    for url, headers in ((OUTBOX_API, {"Accept": "application/vnd.github.raw+json"}), (OUTBOX_RAW, {})):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "marketing-in-3-signup", **headers})
+            with urllib.request.urlopen(req, timeout=4) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            return {(str(e.get("key", "")), str(e.get("sha256", ""))) for e in data.get("allow", [])
+                    if isinstance(e, dict)}
+        except (urllib.error.URLError, TimeoutError, ValueError, AttributeError) as e:
+            last = e
+    raise RuntimeError(f"outbox unavailable: {type(last).__name__}")
+
+
+def addresses(value, most: int) -> list[str] | None:
+    """A clean list of addresses, or None if anything in it is not a plain address."""
+    if value is None:
+        return []
+    if not isinstance(value, list) or len(value) > most:
+        return None
+    out = [normalise(v) if isinstance(v, str) else None for v in value]
+    return None if any(a is None for a in out) else out
+
+
+def author(event: dict) -> dict:
+    raw = event.get("body") or ""
+    body = base64.b64decode(raw) if event.get("isBase64Encoded") else raw.encode("utf-8")
+    if not body or len(body) > AUTHOR_MAX_BYTES:
+        return reply(413 if body else 400, {"status": "invalid"})
+    try:
+        d = json.loads(body.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        return reply(400, {"status": "invalid"})
+    if not isinstance(d, dict):
+        return reply(400, {"status": "invalid"})
+    key, subject, html_, text = d.get("key"), d.get("subject"), d.get("html"), d.get("text")
+    to, cc, bcc = addresses(d.get("to"), 3), addresses(d.get("cc"), 8), addresses(d.get("bcc"), 2)
+    if (not isinstance(key, str) or not AUTHOR_KEY_RE.match(key) or not to or cc is None or bcc is None
+            or not isinstance(subject, str) or not subject.strip() or len(subject) > 250 or "\n" in subject
+            or "\r" in subject or not isinstance(html_, str) or not html_.strip()
+            or not isinstance(text, str) or not text.strip()):
+        return reply(400, {"status": "invalid"})
+    db, ses = clients()
+    if bump(db, f"rate#author#{ip_hash(event)}", 3600) > AUTHOR_LIMIT_IP_HOUR:
+        return reply(429, {"status": "slow_down"})
+    digest = hashlib.sha256(body).hexdigest()
+    try:
+        allowed = fetch_outbox()
+    except RuntimeError:
+        return reply(503, {"status": "outbox_unavailable"})
+    if (key, digest) not in allowed:
+        return reply(409, {"status": "not_listed"})
+
+    item = {"pk": {"S": f"author#{key}"}, "sk": {"S": "-"}}
+    now = int(time.time())
+    claim = {**item, "status": {"S": "sending"}, "started": {"N": str(now)}, "sha256": {"S": digest}}
+    try:
+        db.put_item(TableName=TABLE, Item=claim, ConditionExpression="attribute_not_exists(pk)")
+    except ClientError as e:
+        if e.response["Error"]["Code"] != "ConditionalCheckFailedException":
+            raise
+        cur = db.get_item(TableName=TABLE, Key=item, ConsistentRead=True).get("Item") or {}
+        if cur.get("status", {}).get("S") == "sent":
+            return reply(200, {"status": "already_sent", "key": key, "at": int(cur.get("finished", {"N": "0"})["N"])})
+        if now - int(cur.get("started", {"N": "0"})["N"]) < 120:
+            return reply(409, {"status": "in_progress"})
+        db.put_item(TableName=TABLE, Item=claim)      # a send that stopped part-way: take it over
+    if bump(db, "rate#author#day", 86400) > AUTHOR_LIMIT_DAY:
+        db.delete_item(TableName=TABLE, Key=item)
+        return reply(429, {"status": "daily_limit"})
+    dest = {"ToAddresses": to}
+    if cc:
+        dest["CcAddresses"] = cc
+    if bcc:
+        dest["BccAddresses"] = bcc
+    try:
+        r = ses.send_email(
+            FromEmailAddress=AUTHOR_FROM, Destination=dest, ReplyToAddresses=[AUTHOR_REPLY_TO],
+            ConfigurationSetName=CONFIG_SET,
+            Content={"Simple": {"Subject": {"Data": subject.strip(), "Charset": "UTF-8"},
+                                "Body": {"Html": {"Data": html_, "Charset": "UTF-8"},
+                                         "Text": {"Data": text, "Charset": "UTF-8"}}}})
+    except ClientError as e:
+        db.delete_item(TableName=TABLE, Key=item)     # nothing went out: the same request may be tried again
+        code = e.response["Error"]["Code"]
+        print(json.dumps({"event": "author_error", "key": key, "code": code}))
+        return reply(502, {"status": "not_sent", "code": code})
+    db.update_item(TableName=TABLE, Key=item, UpdateExpression="SET #s = :s, finished = :t, message_id = :m",
+                   ExpressionAttributeNames={"#s": "status"},
+                   ExpressionAttributeValues={":s": {"S": "sent"}, ":t": {"N": str(int(time.time()))},
+                                              ":m": {"S": str((r or {}).get("MessageId", ""))}})
+    print(json.dumps({"event": "author_sent", "key": key, "to": len(to), "cc": len(cc), "bcc": len(bcc)}))
+    return reply(200, {"status": "sent", "key": key})
+
+
 def handler(event, context=None):
     http = (event.get("requestContext") or {}).get("http") or {}
     method = http.get("method", "GET").upper()
     path = (event.get("rawPath") or http.get("path") or "/").rstrip("/") or "/"
     if method != "POST":
         return reply(405 if path != "/" else 200, {"status": "ok" if path == "/" else "method"})
+    if path == "/author":
+        try:
+            return author(event)
+        except ClientError as e:
+            print(json.dumps({"event": "error", "code": e.response["Error"]["Code"], "path": path}))
+            return reply(503, {"status": "error"})
     data, form = parse_body(event)
     try:
         if path == "/subscribe":
