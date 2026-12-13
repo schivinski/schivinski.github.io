@@ -40,6 +40,9 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
 - exposed at the edges
 - re: \bthe real risk\b
 - builds slowly
+- re: \b(had|has|have|having) (a|an|its|their|some|real|hidden|no) (cost|costs|price)\b
+- re: \b(comes?|came|coming) at (a|the|some|no) (cost|price)\b
+- re: \bat (a|the) (cost|price) of\b
 - allow * :: spiral of silence
 - allow attention-heart-rate :: buy attention instead of impressions
 - allow asmr-whisper-ads :: \bwhisper(s|ed|ing)?\b
@@ -56,6 +59,10 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
   inactive, visible or unnoticed, did not reply, withdrew, imprecise, off-peak.
 - Only people and organisations buy, and they buy with money. A quality, a tactic, a label or a result does not "buy"
   attention, trust, loyalty or time. Use draws, attracts, earns, brings, gains or leads to.
+- Cost, price and pay are words for money. A choice, a habit or a tactic does not "have a cost" or "come at a price"
+  unless money is meant. Name the drawback or what is lost, or write drawback, downside, harm or loss.
+- Headings, deks and bullet labels are plain descriptions of what follows ("What the two Reddit threads showed"), never
+  a two-part contrast. The automatic check does not cover them: read each one against the entries by hand.
 - Prefer precise, literal wording to metaphors and catchy contrasts. Say "difference", not a coined "gap"; "weaker", not
   "thinner"; "had the opposite effect" or "was linked to more change", not "pushed the other way"; plain labels such as
   "Small effects", not "A dip, not an exodus".
@@ -172,3 +179,27 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
   label that seems honest but makes the image seem artificial" (issue 36); "each minute saved there does the most for
   loyalty", "can create trust that nobody has yet earned" and "can earn credibility that bragging rarely does" (2024 tab);
   "a token budget gives less protection than a steady one" (2025 tab). No email was sent.
+
+### 7. "had a cost" for a drawback that is not money (14 Dec 2026, 2027 No. 3, social media people dislike, draft)
+- **Flagged (Bruno, in the chat, on the draft sent for his acceptance):** the section heading "Critics still saw value,
+  and leaving had a cost": "i thought this was already in the memory for not using this style." He also asked: "have
+  you checked the template for linguistic style???"
+- **What went wrong:** the draft passed `scripts/style_check.py`, but the heading used a money word as an image, which
+  entry 6 already rules out, and it was a two-part contrast of the kind entry 4 rules out. The hand check of headings
+  and labels against the entries had been skipped.
+- **Rules:**
+  - Cost, price and pay follow the rule for buy in entry 6: money only. Leaving, staying, waiting, a tactic or a habit
+    does not "have a cost", "carry a price" or "come at a cost".
+  - Say what happens: name what is lost ("staying away meant less contact with family"), or use drawback, downside,
+    harm or loss.
+  - When the paper's own term contains the word ("experienced cost"), name it once as the authors' term and use plain
+    words everywhere else.
+  - A heading is a plain label of what the section holds. No "X, and Y had a cost" contrasts.
+  - Before any draft goes to Bruno, read every heading, dek, takeaway, bullet label and caption against entries 1 to 7
+    by hand, after the script has passed.
+- **Fixed in the draft:** heading "What the two Reddit threads showed"; dek "Some had deleted certain apps and kept the
+  ones they still valued."; "what it costs" became "its downsides"; "costs are taken away" became "drawbacks are taken
+  away"; "while limiting the costs" became "and limit the unwanted ones"; label "No proven return yet" became "No test
+  of the effect on loyalty"; "pays out" became "is given"; "time spent" became "screen time".
+- **Not yet swept (forward-only until Bruno asks):** 9 earlier uses, all on the 2023, 2024 and 2025 tabs
+  (`python3 scripts/style_check.py` lists them). Those that are about money, such as a product's price, would stay.
