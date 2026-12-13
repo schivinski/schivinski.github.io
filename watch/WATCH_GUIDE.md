@@ -311,7 +311,7 @@ email to see if emails were received from authors ... ensure to check everything
   bold. The signature shows the web address alone ("clean up that floating w").
 - **Always Cc hello@schivinski.com (Bruno, 25 Nov 2026).** `author_invite.py` adds it to every invitation and live note
   (it is not a co-author, so it does not change the greeting). The full Cc list to type is in the `.cc.txt` file.
-- **Which issues.** Each Monday run invites the authors of every planned issue dated 7 to 14 days ahead that is firm
+- **Which issues.** Each Monday run invites the authors of every planned issue dated 6 to 15 days after today's Sydney date (never the UTC date; fixed 13 Dec 2026 after issue 57 was skipped), plus any earlier unpublished issue not yet invited, that is firm
   (paper text in hand: PDF in m3-papers or an open-access version) and not yet invited (author log "Comment
   invitations", and Gmail Sent). So a Monday issue gets a week's notice at least, a Thursday issue ten days.
 - **Sending.** The same route as the thank-you, From hello@marketingin3.com: create the draft with the Gmail connector
