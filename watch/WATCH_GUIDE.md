@@ -276,8 +276,8 @@ be used. we start from this round". First round: issues 51 to 62 (December 2026)
 ## Author thank-you email design (Bruno, 29 October 2026)
 - The author thank-you matches the subscriber email: HTML in the same design, built with `python newsletter/author_email.py --date YYYY-MM-DD
   --salutation "Professor Surname" --cc "<co-author addresses>"` (or `--cc none`; `--date` is the issue's own date; the wording stays as in project doc
-  claude/mkt3-author-thankyou-template.md). It is sent from hello@marketingin3.com through a Gmail draft opened in Chrome, by the
-  sender task only (14 Dec 2026: "Author emails go through a queue and one sender task"). The real addresses in To and Cc are checked before sending.
+  claude/mkt3-author-thankyou-template.md). It is sent from hello@marketingin3.com by the sender task only, through the site's
+  mail service (14 Dec 2026: "Author emails go through a queue and the site's mail service"). The To and Cc counts are checked before sending.
 
 ## Author comments and headshots (Bruno, 25 November 2026)
 Each featured paper's authors are invited to add a sentence or two for readers and, if they like, a headshot. The
@@ -315,15 +315,10 @@ email to see if emails were received from authors ... ensure to check everything
   (paper text in hand: PDF in m3-papers or an open-access version) and not yet invited (author log "Comment
   invitations", and Gmail Sent). So a Monday issue gets a week's notice at least, a Thursday issue ten days.
 - **Sending (from 14 Dec 2026 done by the sender task only; the Monday run adds a queue row, see "Author emails go through a
-  queue and one sender task").** The same route as the thank-you, From hello@marketingin3.com: create the draft with the Gmail connector
-  (To, the Cc addresses from `.cc.txt`, the subject from `.subject.txt`, the `.txt` as a placeholder body,
-  includeSignature false); open the draft in Claude in Chrome; run the generated `.paste.js` with the javascript tool
-  (it replaces the body with the exact HTML). The paste check must show imgs 2, link hosts schivinski.com and
-  pg.edu.pl only, red true, signature false; anything else, do not send. Then pick "Bruno Schivinski
-  <hello@marketingin3.com>" in From, check that the To and Cc chips are exactly the intended addresses (Cc includes
-  hello@schivinski.com), check again that no "Pozdrawiam" signature was added, send, close the tab, confirm the sender
-  with get_message. Never send the connector draft as it is (its HTML is degraded). Label the thread "Mkt3/Author
-  requests" (Label_18). If Chrome is unavailable or any check fails, the row stays in the queue and the sender's next run tries again.
+  queue and the site's mail service").** The same route as the thank-you, From hello@marketingin3.com: built with
+  `author_invite.py`, handed over with `author_send.py` (To the corresponding author, Cc from the `.cc.txt`, which
+  includes hello@schivinski.com). If a check or the send fails, the row stays in the queue and the sender's next run
+  tries again.
   One invitation per paper, no reminder.
 
 ### Checking a reply before anything is published (Bruno, 25 Nov 2026)
@@ -384,8 +379,8 @@ in the run's report. Only a failed check, a question, a decline or anything uncl
 - **Issue already live:** add `author_comments` to the live issue file and the photo to watch/images/authors/, rebuild
   and publish (commit only those two files; never while a publish dispatch is running), open the live page and confirm
   the name, affiliation, words and photo, then queue the short note from `author_invite.py --live --slug ...` (a live-note row in
-  claude/m3-email-queue.md; the sender task sends it the same way as the invitation: HTML pasted with its `.paste.js`, From hello@marketingin3.com, Cc from its `.cc.txt`; its paste
-  check shows imgs 2 and link hosts schivinski.com, www.linkedin.com and pg.edu.pl)). The subscriber email is not sent
+  claude/m3-email-queue.md; the sender task sends it the same way as the invitation: From hello@marketingin3.com, Cc from its `.cc.txt`; its
+  links go to schivinski.com, www.linkedin.com and pg.edu.pl only)). The subscriber email is not sent
   again: the sender sends each issue number once.
 - Issue file format: `author_comments: [{name, affiliation, text, photo}]` (`photo: authors/YYYY-MM-DD-<surname>.jpg`).
   ORCID comes from paper.researchers by name.
@@ -408,30 +403,44 @@ in the run's report. Only a failed check, a question, a decline or anything uncl
 - Issue 44 (Fang, Wu, Yuan & Zhang) went out with "Dear Professor Yuan," and three co-authors in Cc, which is what prompted
   the rule.
 
-## Author emails go through a queue and one sender task (Bruno, 14 December 2026)
-This replaces "Author email failed: retry every 3 hours until it is sent" (Bruno, 9 November 2026).
-- **What changed.** Scheduled runs that work in the cloud (the issue runs, the daily author-replies run, the Monday
-  invitations run) can no longer reach Chrome on Bruno's computer, and they cannot create scheduled tasks. Issue 55
-  (14 Dec 2026) was published on time, but its thank-you was not sent and no retry could be booked. Bruno: "fix on your
-  end ... so everything is automated".
-- **The rule.** A cloud run never sends an author email: no Gmail draft, no Chrome, no `create_trigger`, no `send_later`,
-  and it never asks Bruno to click, approve or finish anything. It makes sure the email has a row in the queue, project
-  doc `claude/m3-email-queue.md` (the doc's own rules say how).
-- **The sender.** The scheduled task "Marketing in 3: send author emails" runs on Bruno's computer four times a day
-  (08:43, 12:43, 16:43 and 21:43 Sydney). It sends every row that is due (thank-yous once their issue is live,
-  invitations, "your comment is now live" notes) through Chrome from hello@marketingin3.com, with the same build
-  scripts, paste check, From switch and recipient check as before, and records the result in the queue doc. A try that
-  fails is picked up by the next run; after three failed tries the row is held and Bruno is told once.
-- **Publishing never waits for Chrome.** The issue goes live at 08:00 from the cloud whether or not the computer is on;
-  the email follows when the computer is next on.
-- **Thank-you rows are added ahead**, when an issue is planned (status waiting), with `author_email.py --date <issue
-  date>`: from 2027 the issue numbers restart each year, so the date names the issue. The issue run only checks or
-  corrects its row.
-- Still true: never send the Gmail connector draft as it is, never another route or address, never an email about
-  Bruno's own papers, one email per author and occasion.
-- A task that needs Bruno's computer must be created with that requirement (it cannot be added to an existing task
-  without Bruno switching it on by hand), and its prompt can only be changed with his approval on that computer. Keep
-  such tasks few: the sender is the only Marketing in 3 task that needs Chrome for email.
+## Author emails go through a queue and the site's mail service (Bruno, 14 December 2026)
+This replaces "Author email failed: retry every 3 hours until it is sent" (Bruno, 9 November 2026) and the Chrome
+paste route (2 November 2026).
+- **What changed.** Scheduled runs that work in the cloud can no longer reach Chrome on Bruno's computer, and they
+  cannot create scheduled tasks. Issue 55 (14 Dec 2026) was published on time, but its thank-you was not sent and no
+  retry could be booked. Bruno: "fix on your end ... so everything is automated", then "cant you automate that in case
+  the computer is off? using your own website and your build in tools?"
+- **The route.** Author emails (thank-you, comment invitation, "your comment is now live") are sent by the site's own
+  mail service, Amazon SES, the one that sends each issue to subscribers: from "Bruno Schivinski
+  <hello@marketingin3.com>", replies to the same address, in the agreed HTML design exactly as the build script wrote
+  it, with a blind copy to hello@marketingin3.com so a copy reaches Bruno's mailbox (Gmail files it under Sent and
+  Inbox). No Chrome, no Gmail connector, no computer. First used for issue 55's thank-you, 14 Dec 2026, 10:07 Sydney.
+- **How a send is authorised.** Nobody holds a password or key. `python3 newsletter/author_send.py prepare` writes the
+  exact request and lists its SHA-256 under a send key in `newsletter/outbox.json`; that file is committed and pushed;
+  `python3 newsletter/author_send.py post` hands the request to the mail function (`/author` on the signup function,
+  newsletter/lambda/handler.py). The function sends only a request whose fingerprint is listed on the main branch of
+  this repository, and sends each key once, ever. The list holds fingerprints only: an address never goes into this
+  repository, a commit message or a log.
+- **The queue.** A run that plans or publishes never sends. It makes sure the email has a row in project doc
+  `claude/m3-email-queue.md` (the doc's own rules say how). Thank-you rows are added ahead, when an issue is planned
+  (status waiting), with `author_email.py --date <issue date>`: from 2027 the issue numbers restart each year, so the
+  date names the issue. The issue run only checks or corrects its row.
+- **The sender.** The scheduled task "Marketing in 3: send author emails (cloud)" runs at 08:43, 09:43, 12:43, 16:43
+  and 21:43 Sydney, sends every row that is due (thank-yous once their issue is live) and records the result in the
+  queue doc. A try that fails is picked up by its next run; after three failed tries the row is held and Bruno is told
+  once. Nobody creates retry tasks, and Bruno is never asked to click, approve or finish anything.
+- **Send keys.** `thankyou-<issue date>`, `invite-<issue date>`, `livenote-<issue date>-<surname>`. The same key on
+  every retry, so nothing can go twice. A second copy on purpose needs Bruno's word and a new key (`...-b`).
+- **Checks before a send.** The build script's printed greeting (right person; "and colleagues" only with a Cc), the
+  dates in an invitation, an image in the HTML, links only to schivinski.com, www.linkedin.com and pg.edu.pl, and the
+  To, Cc and Bcc counts that `prepare` prints.
+- Still true: never an email about Bruno's own papers, one email per author and occasion, never reword an email.
+  Never send through the Gmail connector (it sends from Bruno's personal address and strips the images).
+- **Changing the mail function** needs the AWS console: `bash newsletter/aws/update-code.sh signup` in CloudShell
+  uploads the code only, after checking what is running (see newsletter/README.md). That is the one step that needs
+  Bruno's signed-in browser, and only when the function's code changes.
+- A scheduled task that needs Bruno's computer must be created with that requirement and cannot be changed without
+  his approval on that computer. Keep such tasks few; nothing in the author emails needs one any more.
 
 ## Missed issue runs: check and run them (Bruno, 16 November 2026)
 - Most scheduled issue runs need Bruno's computer. When it is offline at 08:00 Sydney, the run is suspended
