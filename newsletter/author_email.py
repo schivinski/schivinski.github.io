@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Author thank-you email for a published Marketing in 3 issue, in the same design as the subscriber email.
 
-  python newsletter/author_email.py --issue 44 --salutation "Professor Yuan" --cc "a@uni.edu, b@uni.edu" [--out DIR]
+  python newsletter/author_email.py --date 2026-12-17 --salutation "Professor Yuan" --cc "a@uni.edu, b@uni.edu" [--out DIR]
   python newsletter/author_email.py --issue 50 --salutation "Professor Moorhouse" --cc none
+
+--date is the issue's own date (week_of) and is the safe way to name the issue: from 2027 the issue numbers restart at 1
+each year, so --issue alone takes the newest issue with that number. An issue that is not live is refused.
 
 --cc is required and lists the co-authors being copied (or "none"). Bruno, 2 Nov 2026: when co-authors are copied, the
 greeting addresses them too, "Dear Professor Yuan and colleagues,"; with nobody copied it stays "Dear Professor Yuan,".
@@ -38,12 +41,27 @@ from send_issue import AMBER, AMBER_TEXT, INK, MUTED, PAPER, RULE, SANS, SERIF, 
 OUT = ROOT / "newsletter" / "out"
 
 
-def load_issue(n: int) -> dict:
+def load_issue(n: int | None, date: str | None = None, allow_draft: bool = False) -> dict:
+    """Find the issue by its own date (--date, the file's week_of) or by its number (--issue). From 2027 the numbers
+    restart at 1 each year, so a number alone can match two issues: the date settles it, and with a number alone the
+    newest issue with that number is taken (14 Dec 2026). An issue that is not live is refused unless allow_draft."""
+    hits = []
     for f in sorted((ROOT / "watch" / "issues").glob("*.yml")):
         d = yaml.safe_load(f.read_text(encoding="utf-8"))
-        if d.get("issue") is not None and int(d["issue"]) == n:   # look-back issues (series:) have no issue number
-            return d
-    raise SystemExit(f"issue {n} not found")
+        if d.get("issue") is None:   # look-back issues (series:) and special issues have no issue number
+            continue
+        if date and str(d.get("week_of")) != date:
+            continue
+        if n is not None and int(d["issue"]) != n:
+            continue
+        hits.append(d)
+    if not hits:
+        raise SystemExit(f"issue not found (issue {n}, date {date})")
+    d = max(hits, key=lambda x: str(x["week_of"]))
+    if d.get("status") != "live" and not allow_draft:
+        raise SystemExit(f"issue {d['issue']} ({d['week_of']}) is not live yet (status: {d.get('status')}); "
+                         "the thank-you goes out only after the issue is published")
+    return d
 
 
 def greeting(salutation: str, cc: list[str]) -> str:
@@ -162,14 +180,20 @@ def build(d: dict, salutation: str) -> tuple[str, str, str]:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--issue", type=int, required=True)
+    ap.add_argument("--issue", type=int, help="issue number (from 2027 the numbers restart each year: prefer --date)")
+    ap.add_argument("--date", help="the issue's own date, YYYY-MM-DD (its week_of); settles which year's issue is meant")
+    ap.add_argument("--allow-draft", action="store_true", help="build for an issue that is not live yet (previews only)")
     ap.add_argument("--salutation", required=True, help='corresponding author, e.g. "Professor Yuan"')
     ap.add_argument("--cc", required=True,
                     help='co-author addresses being copied, comma-separated, or "none"; any Cc adds "and colleagues"')
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args()
     cc = [x.strip() for x in a.cc.split(",") if x.strip() and x.strip().lower() != "none"]
-    d = load_issue(a.issue)
+    if a.issue is None and not a.date:
+        raise SystemExit("give --date YYYY-MM-DD (preferred) or --issue N")
+    d = load_issue(a.issue, a.date, a.allow_draft)
+    a.issue = int(d["issue"])
+    print(f"issue {a.issue} · {d['week_of']} · {d['slug']}")
     salutation = greeting(a.salutation, cc)
     subject, text, html = build(d, salutation)
     print(f"greeting: Dear {salutation},  (Cc: {', '.join(cc) or 'none'})")
