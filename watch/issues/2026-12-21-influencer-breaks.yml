@@ -1,0 +1,269 @@
+# Marketing in 3 issue. Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md
+# Built into watch/posts/<slug>/index.qmd by scripts/build_watch.py. Edit this file, not the page.
+# Written ahead on 14 Dec 2026 for Bruno to read before it goes live (his request). The Monday 21 December run only
+# sets status: live, builds and publishes; the author thank-you goes through the email queue.
+issue: 57
+week_of: "2026-12-21"            # the issue's own date (Monday; moved from Thu 17 Dec by Bruno on 5 Dec 2026)
+slug: influencer-breaks
+status: draft
+
+title: "When an influencer takes a break, which followers come back? What a Psychology & Marketing study found"
+dek: >-
+  Followers respond to the reason they see behind a break. A break presented as the influencer's own decision led to
+  more disappointment and more intention to unfollow than a break caused by events outside the influencer's control.
+short_title: "Influencer breaks and follower retention"
+
+description: >-
+  Mehta et al. find that followers were most ready to unfollow when a break looked like the influencer's choice:
+  3.64 on a 7-point scale, against 2.23.
+
+keywords: [influencer break, social media break, unfollow intention, follower retention, influencer marketing,
+  emotional attachment, attribution theory, perceived controllability, disappointment, creator burnout,
+  Instagram influencers, Psychology & Marketing]
+topics: [Influencers, Social media]
+
+image:
+  file: issue-57-influencer-breaks.jpg
+  og: issue-57-influencer-breaks-og.jpg
+  alt: "White capital letters on a black wall spelling WE WILL BE BACK!"
+  caption: "A notice promising a return. Followers of an influencer who pauses want to know the reason. Photo: Jon Tyson on Unsplash."
+
+short_answer: >-
+  Most followers stay, and the ones least likely to leave are those who feel close to the influencer or who believe
+  the break could not be avoided. Mithila Mehta, Anders Gustafsson and Delphine Caruelle ran three experiments with
+  901 Instagram users. Intention to unfollow was highest when a break was presented as a
+  personal choice. Disappointment explained the difference, and the most attached followers felt it most strongly.
+
+author_comments:                  # the author's own words, by email reply to the invitation; staged in m3-papers authors/issue-57.yml
+  # check 5: her lead-in "My response - " was cut (it answered the invitation); nothing else changed
+  - name: "Mithila Mehta"
+    affiliation: "BI Norwegian Business School"
+    text: >-
+      Build a plan for how influencers communicate breaks into your influencer partnerships. Our research shows that
+      when followers believe an influencer could have avoided a break, they experience greater disappointment, and
+      those who feel most emotionally connected can be particularly sensitive.
+    photo: authors/2026-12-21-mehta.jpg
+
+takeaways:
+  - "In the third experiment, intention to unfollow averaged 3.64 out of 7 when the break was presented as the influencer's choice and 2.23 when its cause was outside the influencer's control."
+  - "Among participants shown the more personal version of the account, disappointment reached 4.78 out of 7 after a chosen break and was 2.58 or lower in the other three conditions."
+  - "People asked to think of an influencer they felt close to reported a lower intention to unfollow during an unexplained break: 1.88, against 2.81 for an influencer they felt little connection with."
+  - "During a real one-month break, 341 of the 398 followers who had sent the influencer a message (86%) were still following at the end."
+
+paper:
+  doi: "10.1002/mar.70282"
+  title: "Influencer Breaks as Relational Interruptions: The Roles of Attribution, Disappointment, and Emotional Attachment"
+  authors: ["Mehta, M.", "Gustafsson, A.", "Caruelle, D."]
+  authors_full: ["Mithila Mehta", "Anders Gustafsson", "Delphine Caruelle"]
+  year: 2026
+  journal: "Psychology & Marketing"
+  online: "2026-10-15"
+  open_access: true
+  licence: "CC BY 4.0"
+  researchers:   # names and affiliations as printed in the paper. ORCID iDs: listed by the publisher (Crossref) for each author, and each ORCID record carries this paper's DOI (checked on orcid.org, 14 Dec 2026)
+    - name: "Mithila Mehta"
+      affiliation: "BI Norwegian Business School, Oslo, Norway"
+      orcid: "0009-0004-2197-8478"
+    - name: "Anders Gustafsson"
+      affiliation: "BI Norwegian Business School, Oslo, Norway"
+      orcid: "0000-0001-8278-1442"
+    - name: "Delphine Caruelle"
+      affiliation: "Høyskolen Kristiania, Oslo, Norway"
+      orcid: "0000-0002-0566-2017"
+  evidence:   # Bruno, 31 Oct 2026: 1 one study, 2 several studies, 3 meta-analysis; empty = conceptual, theoretical or editorial (no column)
+    level: 2
+    studies: 3
+    basis: "Three online experiments (Studies 1 to 3; 183, 238 and 480 participants). The pilot field study of 398 followers' messages during a real break is a pilot and is not counted; nor is the pretest of the attachment manipulation (128 participants)."
+
+sections:
+  - h: "What the researchers did"
+    body: |
+      Mithila Mehta and Anders Gustafsson of BI Norwegian Business School and Delphine Caruelle of Høyskolen
+      Kristiania, both in Oslo, studied what followers do when an influencer stops posting for a while. Influencers
+      take such breaks for many reasons, among them exhaustion, health, family duties and holidays. Earlier research
+      explained how the bond between influencers and followers forms and how it ends. Much less was known about a
+      temporary pause.
+
+      The authors expected two things to matter. The first is emotional attachment, meaning how close a follower
+      feels to the influencer. The second comes from attribution theory, which studies how people explain events.
+      Followers judge whether the influencer could have avoided the break, and the paper calls this judgement
+      perceived controllability. A holiday, for example, is something the influencer chooses, while an illness is
+      outside the influencer's control.
+
+      They tested these ideas in three online experiments. In the second and third, participants looked at the
+      Instagram profile and posts of a lifestyle influencer and then saw one of four endings: a break she had
+      chosen, a break forced by circumstances beyond her control, a break announced without a clear reason, or no
+      announcement at all. The account was invented for the study, with images made by an AI tool, so that nobody
+      had a history with her. Participants then rated how disappointed they felt and how likely they were to
+      unfollow.
+    facts:
+      - ["Design", "Three online experiments, after a pilot field study"]
+      - ["First experiment", "183 people who follow influencers on Instagram; attachment varied; no reason given for the break"]
+      - ["Second experiment", "238 women aged 18 to 35; four ways of presenting the break"]
+      - ["Third experiment", "480 women aged 18 to 35; the same four presentations, each with a more or a less personal account"]
+      - ["Pilot", "Messages from 398 followers of a real account during an unannounced one-month break"]
+      - ["Main measures", "Disappointment and intention to unfollow, on 7-point scales"]
+      - ["Published", "Psychology & Marketing, online 15 October 2026 (open access)"]
+
+  - h: "What followers did during a real one-month break"
+    body: |
+      Before the experiments, the authors looked at a real case. One member of the research team runs a parenting
+      and baby-food account on Instagram with about 128,000 followers and normally posts every day. In August 2022
+      the account stopped for about a month, without notice or explanation.
+
+      During that month, followers wrote to the influencer on their own initiative. The authors sorted the messages
+      into four groups: concern for the influencer's wellbeing, disappointment about the absence, followers sharing
+      their own news, and requests for advice. Most of these followers were still following when the break ended. Those who
+      stayed had, on average, followed the account for longer and had exchanged direct messages with the influencer
+      before.
+
+      The authors use this case as background only. It covers one account, and only the followers who chose to
+      write, who are likely to be more involved than the average follower.
+
+  - h: "Followers who felt close were less likely to unfollow"
+    body: |
+      The first experiment tested attachment on its own. One group of participants was asked to think of an
+      Instagram influencer they felt strongly connected to. The other group thought of one they felt only weakly
+      connected to. All of them then read that this influencer had stopped posting and was unavailable for a
+      period, with no reason given.
+
+      Those thinking of an influencer they felt close to were clearly less likely to say they would unfollow. They
+      were no more disappointed than the other group. They did report more concern for the influencer: 4.98 out
+      of 7, against 3.90 in the weak-connection group. With no information about the cause, the closer
+      followers were more worried about the person and more willing to stay.
+
+  - h: "A break presented as a choice led to the most unfollowing"
+    body: |
+      The second and third experiments changed what followers were told. The wording was modelled on real
+      announcements that the authors had collected from influencers' posts. In both experiments, intention to
+      unfollow was highest when the influencer said she had decided to step away, and lowest when the break was
+      caused by circumstances she could not control (Mehta et al., 2026).
+
+      The two unclear cases gave mixed results. In the second experiment, the difference between a chosen break and
+      no announcement was not statistically reliable, and a vague announcement scored close to the unavoidable
+      break. In the third and larger experiment, a chosen break led to more intention to unfollow than no
+      announcement, and a vague announcement scored close to the chosen one. Participants rated the vague announcement as fairly controllable,
+      above 5 on the 7-point scale in both experiments. An announcement without a reason can therefore still look
+      like a choice.
+
+      Even in the least favourable condition, the average stayed below the midpoint of the scale. Most participants
+      said they would keep following.
+    chart: unfollow
+
+  - h: "The most attached followers were the most disappointed by a chosen break"
+    body: |
+      Disappointment explains why the reason mattered. In both experiments, a break that looked avoidable
+      disappointed followers more, and followers who were more disappointed reported a higher intention to
+      unfollow.
+
+      The third experiment also varied how personal the account felt. One version showed the influencer's face,
+      emotional captions and personal stories. The other showed similar lifestyle content without those cues.
+      Participants who saw the personal version felt more attached to her, and they reacted far more strongly to
+      the reason for the break. A chosen break disappointed them most of all. Among participants who saw the
+      impersonal version, disappointment varied much less with the reason, between 2.24 and 3.28.
+
+      Attachment did not change intention to unfollow directly in this experiment. It mattered because it changed
+      how disappointed followers were. The authors conclude that attachment has two roles: it keeps followers in
+      the relationship, and it makes them more sensitive to a break that seems to disregard them. They add that
+      these followers are usually the most engaged and the most responsive to recommendations.
+    chart: disappointment
+
+  - h: "What it means for brands that work with influencers"
+    body: |
+      Breaks are a normal part of a creator's work, and the paper treats them that way. Its advice to brands and
+      agencies is to prepare for them: support the creator's wellbeing, allow flexibility in campaign schedules, and agree
+      how an absence will be communicated. This is the plan Mehta asks for in her comment above.
+
+      The findings do not point to one best announcement. When the cause really is outside the influencer's
+      control, a short and honest explanation helps followers see it that way. When the break is a choice,
+      explaining it may not reduce disappointment compared with giving no explanation. The authors are clear that
+      this is no reason to present a chosen break as an unavoidable one. That would be dishonest, and it would
+      undermine the authenticity that the relationship with followers depends on.
+
+      For a brand, the followers to think about first are the most attached ones. They are the least likely to
+      leave and the most affected by how a break is explained.
+
+how_to:                           # 6 steps: 1–2 Ready (decide, prepare), 3–4 Set (build), 5–6 Market (launch, measure)
+  - ["Agree what happens when posting stops", "Before a partnership of three months or more begins, write down who tells followers about a break, on which channel and how soon. Sign it together with the campaign dates."]
+  - ["Find the creators with the closest audiences", "Read one month of comments and replies on each creator's account. Mark the creators whose followers write to them personally and often. Their breaks need the most careful explanation."]
+  - ["Ask for one clear announcement", "Ask the creator to post a short message on the day the break starts. It should say that they are stopping and, if they know, when they expect to return."]
+  - ["State the true reason in one sentence", "If the cause is outside the creator's control, such as illness, exhaustion or a family matter, name it plainly. If the break is a holiday or a personal choice, say so briefly. Never invent or exaggerate a reason."]
+  - ["Move sponsored posts away from the break", "Reschedule paid content that falls inside the break. Publish it at least seven days after the creator has returned and is posting normally again."]
+  - ["Compare follower numbers before and after", "Record the follower count on the day the break starts, the day it ends and 30 days later. Compare the change with an ordinary month for the same account."]
+
+expect:
+  - "**Limited unfollowing.** Unfollowing was the exception in the real break and in all three experiments."
+  - "**More unfollowing after a chosen break.** A break presented as a personal decision produced the highest intention to unfollow in both experiments that compared reasons."
+  - "**Little gain from explaining a choice.** Announcing a voluntary break was no better than no announcement in one experiment and worse in the other."
+  - "**Strong reactions from attached followers.** They are less likely to leave, and they are the most disappointed when a break looks avoidable."
+
+limits:
+  - "**Stated intentions.** The experiments asked what people would do. Only the pilot recorded real unfollowing, and intentions do not always match behaviour."
+  - "**An invented influencer.** Participants met the account for a few minutes. A relationship built over years may respond differently."
+  - "**Women aged 18 to 35 on Instagram.** The two main experiments used this group only, recruited from an online panel whose members come mostly from Western countries."
+  - "**One break of fixed length.** The studies did not vary how long a break lasts, how often breaks happen or how the influencer returns."
+
+faq:
+  - q: "Do influencers lose followers when they take a break?"
+    a: "Some, but the large majority stay. In a pilot on a real Instagram account that stopped posting for about a month, 14% of the followers who had sent a message had unfollowed by the end. In the three experiments, intention to unfollow was low on average, whatever reason was given (Mehta et al., 2026)."
+  - q: "Should an influencer explain why they are taking a break?"
+    a: "It depends on the reason. When the cause was outside the influencer's control, followers were the least disappointed and reported the lowest intention to unfollow. A break presented as a personal choice led to the most disappointment. The authors warn against presenting a voluntary break as unavoidable."
+  - q: "Is it better to announce a break or to say nothing?"
+    a: "The experiments do not give one answer. An announcement with no clear reason and no announcement at all produced similar levels of disappointment. An announcement that named an unavoidable cause did best, and one that named a personal choice did worst."
+  - q: "Why do loyal followers react more strongly to a break?"
+    a: "In the third experiment, participants who felt more attached to the influencer were much more disappointed when the break looked like a choice. The authors' explanation is that close followers expect more continuity and consideration, so an avoidable absence breaks a stronger expectation."
+  - q: "What should a brand do when an influencer it works with takes a break?"
+    a: "The authors advise brands and agencies to treat breaks as a normal part of creator work: support the creator's wellbeing, build flexibility into campaign plans and agree how absences are communicated. The study did not test these steps."
+
+also:
+  - doi: "10.1002/cb.70288"
+    title: "From Real to Rival: Follower Schadenfreude in Response to Influencer Vulnerability Disclosures"
+    authors: "Kuchmaner"
+    journal: "Journal of Consumer Behaviour"
+    year: 2026
+    text: >-
+      Influencers often share a personal setback to seem more authentic. Across three experiments on financial,
+      professional and personal setbacks, this paper found that such posts can also give followers a feeling of
+      satisfaction at the influencer's misfortune, especially followers who envy the influencer. That feeling
+      lowered how authentic the influencer seemed, and with it engagement and intention to buy the recommended
+      products. The pattern appeared when followers held the influencer responsible for the setback, and not when
+      the cause was external. Before a creator shares a difficulty next to a sponsored product, consider whether
+      followers are likely to see it as self-inflicted.
+  - doi: "10.1016/j.jretconser.2026.105172"   # online 17 Oct 2026; the journal volume is dated February 2027
+    title: "Influencer beware: The buffering role of sponsor–influencer fit in the commercialization-authenticity trade-off"
+    authors: "Lee & Andonopoulos"
+    journal: "Journal of Retailing and Consumer Services"
+    year: 2026
+    text: >-
+      Followers also leave for commercial reasons. In three experiments, a higher level of sponsored content made an
+      influencer seem less authentic as a person, and that lowered people's intention to follow the account, share
+      its posts and buy. A good fit between the sponsor and the influencer weakened this effect. When you add a
+      creator who already works with many sponsors, choose one whose usual content matches your product.
+
+charts:
+  unfollow:
+    title: "Intention to unfollow after each kind of break, third experiment (1 to 7)"
+    scale: [1, 7]
+    step: 1
+    unit: ""
+    decimals: 2
+    bars:
+      - ["Break chosen by the influencer", 3.64, true]
+      - ["Announced with no clear reason", 3.32, false]
+      - ["No announcement", 2.84, false]
+      - ["Cause outside her control", 2.23, false]
+    source: "Study 3, 480 participants. The chosen break differs from the unavoidable break (p < 0.001) and from no announcement (p = 0.003). In Study 2 (238 participants) the means in the same order were 3.30, 2.27, 2.62 and 2.00."
+  disappointment:
+    title: "Disappointment after each kind of break, third experiment (1 to 7)"
+    scale: [1, 7]
+    step: 1
+    unit: ""
+    decimals: 2
+    bars:
+      - ["Break chosen by the influencer", 4.06, true]
+      - ["Announced with no clear reason", 2.55, false]
+      - ["No announcement", 2.54, false]
+      - ["Cause outside her control", 1.99, false]
+    source: "Study 3, 480 participants, both versions of the account combined (Appendix E of the paper). The chosen break differs from each of the other three (p < 0.001)."
+
+related_pages: [influencer-intimate-self-disclosure-credibility]   # paper pages on this site worth linking (slugs)
