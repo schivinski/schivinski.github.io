@@ -1,4 +1,10 @@
 {
  "about": "Author emails the repository vouches for (newsletter/author_send.py). Hashes only: no address or email text is ever listed here.",
- "allow": []
+ "allow": [
+  {
+   "key": "test-2026-12-14-a",
+   "sha256": "f8ffdb5f999a1382e02a1c2736753200bc7a76620bbf176b1c0aef60a5328f1c",
+   "added": "2026-12-14"
+  }
+ ]
 }
