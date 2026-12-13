@@ -378,12 +378,18 @@ def long_date(d: str) -> str:
 TWICE_WEEKLY_FROM = 43   # Bruno, 27 Oct 2026: issues come out every Monday and Thursday from issue 43
 
 
+def twice_weekly(d: dict) -> bool:
+    """True when the issue came out twice weekly, so the page shows the day instead of 'Week of'. Issue numbers
+    restart at 1 each year (Bruno, 13 Dec 2026), so from 2027 the year decides it, not the number."""
+    return str(d["week_of"]) >= "2027" or int(d["issue"]) >= TWICE_WEEKLY_FROM
+
+
 def dateline(d: dict) -> str:
     """The issue's date as readers see it: 'Week of 12 January 2026' up to issue 42, then the day itself
     ('Monday 2 November 2026', 'Thursday 5 November 2026'). Look-back issues show the paper's own date."""
     if is_lookback(d):   # 'dateline:' overrides, e.g. for a paper first online earlier but in a 2025 journal issue
         return d.get("dateline") or f"Paper published {long_date(d['week_of'])}"
-    if is_special(d) or int(d["issue"]) >= TWICE_WEEKLY_FROM:
+    if is_special(d) or twice_weekly(d):
         x = dt.date.fromisoformat(d["week_of"])
         return f"{x.strftime('%A')} {long_date(d['week_of'])}"
     return f"Week of {long_date(d['week_of'])}"
@@ -768,7 +774,7 @@ def build(d: dict, prev_next: tuple, data: list) -> dict:
         "date": page_date(d),
         "date-format": "D MMMM YYYY",
         "language": {"title-block-published": "Week of" if not is_lookback(d) and not is_special(d)
-                     and int(d["issue"]) < TWICE_WEEKLY_FROM else "Date"},
+                     and not twice_weekly(d) else "Date"},
         "dateline": dateline(d),
         "categories": d.get("topics", []),
         "image": f"../../images/{d['image']['og']}",

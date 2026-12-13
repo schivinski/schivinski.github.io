@@ -70,10 +70,14 @@ def is_special(d: dict) -> bool:
 def send_key(d: dict) -> int:
     """The number the AWS sender records a send under (sent#<n>). A special issue has no issue number, so it uses its
     date as YYYYMMDD (e.g. 20261201), which can never clash with a real issue number. `email_key` in the issue file
-    fixes that number when a special issue's date is corrected after its email went out, so it is never sent twice."""
+    fixes that number when a special issue's date is corrected after its email went out, so it is never sent twice.
+    Issue numbers restart at 1 each year (Bruno, 13 Dec 2026), so from 2027 every issue uses its date the same way,
+    or 2027 No. 1 would be read as 2026 issue 1 and the email would be skipped as already sent."""
     if d.get("email_key"):
         return int(d["email_key"])
-    return int(d["week_of"].replace("-", "")) if is_special(d) else int(d["issue"])
+    if is_special(d) or str(d["week_of"]) >= "2027":
+        return int(d["week_of"].replace("-", ""))
+    return int(d["issue"])
 
 
 def issue_url(d: dict, campaign: bool = True) -> str:
