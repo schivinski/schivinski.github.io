@@ -30,9 +30,9 @@ image:
 
 short_answer: >-
   Most followers stay, and the ones least likely to leave are those who feel close to the influencer or who believe
-  the break could not be avoided. Mithila Mehta, Anders Gustafsson and Delphine Caruelle ran three experiments with
-  901 Instagram users. Intention to unfollow was highest when a break was presented as a
-  personal choice. Disappointment explained the difference, and the most attached followers felt it most strongly.
+  the break could not be avoided. Three experiments with 901 Instagram users found that intention to unfollow was
+  highest when a break was presented as a personal choice. Disappointment explained the difference, and the most
+  attached followers felt it most strongly.
 
 author_comments:                  # the author's own words, by email reply to the invitation; staged in m3-papers authors/issue-57.yml
   # check 5: her lead-in "My response - " was cut (it answered the invitation); nothing else changed
@@ -45,7 +45,7 @@ author_comments:                  # the author's own words, by email reply to th
     photo: authors/2026-12-21-mehta.jpg
 
 takeaways:
-  - "In the third experiment, intention to unfollow averaged 3.64 out of 7 when the break was presented as the influencer's choice and 2.23 when its cause was outside the influencer's control."
+  - "Intention to unfollow averaged 3.64 out of 7 when the break was presented as the influencer's choice and 2.23 when its cause was outside the influencer's control."
   - "Among participants made to feel closer to the influencer, disappointment reached 4.78 out of 7 after a chosen break and was 2.58 or lower in the other three conditions."
   - "People asked to think of an influencer they felt close to reported a lower intention to unfollow during an unexplained break: 1.88, against 2.81 for an influencer they felt little connection with."
   - "During a real one-month break, 341 of the 398 followers who had sent the influencer a message (86%) were still following at the end."
@@ -84,7 +84,7 @@ sections:
       explained how the bond between influencers and followers forms and how it ends. Much less was known about a
       temporary pause.
 
-      The authors expected two things to matter. The first is emotional attachment, meaning how close a follower
+      They expected two things to shape the response. The first is emotional attachment, meaning how close a follower
       feels to the influencer. The second comes from attribution theory, which studies how people explain events.
       Followers judge whether the influencer could have avoided the break, and the paper calls this judgement
       perceived controllability. A holiday, for example, is something the influencer chooses, while an illness is
@@ -152,7 +152,7 @@ sections:
 
   - h: "The most attached followers were the most disappointed by a chosen break"
     body: |
-      Disappointment explains why the reason mattered. In both experiments, a break that looked avoidable
+      Disappointment is the step between the reason and the decision. In both experiments, a break that looked avoidable
       disappointed followers more, and followers who were more disappointed reported a higher intention to
       unfollow.
 
@@ -162,8 +162,8 @@ sections:
       the reason for the break. A chosen break disappointed them most of all. Among participants who saw the
       impersonal version, disappointment varied much less with the reason, between 2.24 and 3.28.
 
-      Attachment did not change intention to unfollow directly in this experiment. It mattered because it changed
-      how disappointed followers were. The authors conclude that attachment has two roles: it keeps followers in
+      Attachment did not change intention to unfollow directly in this experiment. Its effect worked through
+      disappointment. The authors conclude that attachment has two roles: it keeps followers in
       the relationship, and it makes them more sensitive to a break that seems to disregard them. They add that
       these followers are usually the most engaged and the most responsive to recommendations.
     chart: disappointment

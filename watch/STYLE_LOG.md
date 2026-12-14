@@ -42,6 +42,9 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
 - builds slowly
 - re: \b(had|has|have|having) (a|an|its|their|some|real|hidden|no) (cost|costs|price)\b
 - re: \b(comes?|came|coming) at (a|the|some|no) (cost|price)\b
+- re: \b(matters|mattered|mattering)\b
+- re: \b(to|would|will|can|could|may|might|does|do|did|not|really|still|also|truly|actually) matter\b
+- re: \b(that|which|things?|outcomes?|features?|details?|numbers?) matter\b
 - re: \bat (a|the) (cost|price) of\b
 - allow * :: spiral of silence
 - allow attention-heart-rate :: buy attention instead of impressions
@@ -63,6 +66,8 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
   unless money is meant. Name the drawback or what is lost, or write drawback, downside, harm or loss.
 - Headings, deks and bullet labels are plain descriptions of what follows ("What the two Reddit threads showed"), never
   a two-part contrast. The automatic check does not cover them: read each one against the entries by hand.
+- Never write that something "matters", "mattered" or is "what matters". Say what it does: it changes the result,
+  it decides whether people stay, it is what the effect runs through. "Matter" as a noun ("a family matter") is fine.
 - Prefer precise, literal wording to metaphors and catchy contrasts. Say "difference", not a coined "gap"; "weaker", not
   "thinner"; "had the opposite effect" or "was linked to more change", not "pushed the other way"; plain labels such as
   "Small effects", not "A dip, not an exodus".
@@ -203,3 +208,38 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
   of the effect on loyalty"; "pays out" became "is given"; "time spent" became "screen time".
 - **Not yet swept (forward-only until Bruno asks):** 9 earlier uses, all on the 2023, 2024 and 2025 tabs
   (`python3 scripts/style_check.py` lists them). Those that are about money, such as a product's price, would stay.
+
+### 8. "matter" as a verb, and other lines that read as written by AI (14 Dec 2026, issue 57, influencer breaks, draft)
+- **Flagged (Bruno, in the chat, on the draft sent for his approval):** "lets substitute the word matter. it reads AI
+  (claude). two important things. issues, etc." The draft said "The authors expected two things to matter",
+  "Disappointment explains why the reason mattered" and "It mattered because it changed how disappointed followers were".
+- **Rules:**
+  - Do not use "matter" as a verb in any form: no "two things to matter", "what matters most", "X mattered",
+    "it does not matter", "the numbers that matter". It is filler: it says something is important without saying
+    what it does. Name the effect instead: "shape the response", "is the step between the reason and the decision",
+    "worked through disappointment", "decides whether followers stay", "changes the result".
+  - The noun is untouched: "a family matter", "a matter of principle", "subject matter".
+  - The wider rule, as in entry 5: a sentence that states importance instead of stating the finding reads as written
+    by AI. Write the finding.
+- **Fixed in the draft:** "They expected two things to shape the response."; "Disappointment is the step between the
+  reason and the decision."; "Its effect worked through disappointment."
+- **Also fixed on 14 Dec 2026, in the two unpublished drafts** (issue 56, Thu 17 Dec, and 2027 No. 3), so they go out
+  under the new rule.
+- **Not yet swept (forward-only until Bruno asks):** 296 verb uses in 159 earlier issues across the live series and
+  the 2023, 2024 and 2025 tabs (`python3 scripts/style_check.py` lists them). The 13 noun uses would stay.
+
+### 9. Author names belong in the first paragraph, not in the short answer (14 Dec 2026, issue 57, influencer breaks, draft)
+- **Flagged (Bruno, in the chat):** "names of the authros should be highlighted in the first paragraph, not in the
+  short answer."
+- **Rule:** the short answer states the finding and names nobody. The authors are named, with their universities, in
+  the first sentence of the first section, which is where the builder links each full name to ORCID
+  (watch/WATCH_GUIDE.md, "Authors' names link to ORCID"). Citations elsewhere stay author and year only.
+- **Fixed in the draft:** the short answer now reads "Three experiments with 901 Instagram users found that ...", and
+  the ORCID links fall in the opening paragraph.
+
+### 10. A key takeaway starts with the finding (14 Dec 2026, issue 57, influencer breaks, draft)
+- **Flagged (Bruno, in the chat):** "key takeawas, delete in the third exp. Start w/ Intention to..."
+- **Rule:** a takeaway opens with the result, not with where it came from. No "In the third experiment, ...",
+  "In Study 2, ...", "Across the experiments, ...". The study is named in the chart source line and in the sections.
+- **Fixed in the draft:** "Intention to unfollow averaged 3.64 out of 7 when the break was presented as the
+  influencer's choice and 2.23 when its cause was outside the influencer's control."
