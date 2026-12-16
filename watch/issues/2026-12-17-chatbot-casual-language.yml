@@ -1,0 +1,237 @@
+# Marketing in 3 issue. Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md
+# Built into watch/posts/<slug>/index.qmd by scripts/build_watch.py. Edit this file, not the page.
+issue: 56
+week_of: "2026-12-17"            # the issue's own date (Thursday; moved from Mon 14 Dec by Bruno on 5 Dec 2026)
+slug: chatbot-casual-language
+status: live
+
+title: "Does a chatbot that types \"thx\" sound less sincere? What a European Journal of Marketing study found"
+dek: >-
+  Text-speak made a service chat look careless. A casual chatbot came across as more sincere, and whether that tone
+  helped the brand depended on how customers already felt about it.
+short_title: "Chatbot language style and sincerity"
+
+description: >-
+  Sands et al. find chatbots that use text abbreviations seem less sincere, while a casual tone helps brands that
+  customers feel close to or see as premium.
+
+keywords: [chatbot language style, chatbot tone of voice, informal chatbot communication, text abbreviations in
+  customer service, perceived sincerity, AI customer service, conversational AI, brand closeness, premium and budget
+  brands, chatbot message length, European Journal of Marketing]
+topics: [AI, Service]
+
+image:
+  file: issue-56-chatbot-casual-language.jpg
+  og: issue-56-chatbot-casual-language-og.jpg
+  alt: "A phone screen showing a text conversation in pink chat bubbles, one reading OH THANKS FOR TELLING ME THAT!!! and another reading Oh and by the way."
+  caption: "A casual text conversation on a phone. The study asks what happens when a brand's chatbot writes this way. Photo: Russel Bailo on Unsplash."
+
+short_answer: >-
+  Yes, if it uses text-speak. In four experiments with 878 US consumers, service messages full of abbreviations such
+  as "thx" were rated less sincere than the same messages in full words, and as showing less effort. A casual chatbot
+  was rated more sincere than a formal one, but its style only helped the brand when customers felt close to it or saw
+  it as premium.
+
+author_comments:                  # the author's own words, by email reply to the invitation (checked against WATCH_GUIDE.md)
+  - name: "Colin Campbell"
+    affiliation: "University of San Diego"
+    text: >-
+      Match your chatbot's tone to your brand instead of leaving it on the default. In our studies short, casual
+      replies made a chatbot come across as more sincere and kept people more engaged, but the casual tone only
+      improved brand attitudes and purchase intentions when customers felt close to the brand or saw it as premium.
+    photo: authors/2026-12-17-campbell.jpg
+
+takeaways:
+  - "Messages without abbreviations scored 6.35 out of 7 for sincerity, against 5.68 for the same messages written in text-speak."
+  - "Whether the agent was introduced as a chatbot or a person changed none of the four ratings on its own; abbreviations lowered perceived effort more for the person."
+  - "Short replies kept people talking: 6.95 exchanges with a concise chatbot, against 5.18 with a wordy one."
+  - "Premium brands scored 5.65 for brand attitude after a chat with an informal chatbot, and budget brands 5.24."
+
+paper:
+  doi: "10.1108/EJM-07-2025-0534"
+  title: "Artificially sincere? How chatbot language style shapes consumer perceptions across brand contexts"
+  authors: ["Sands, S.", "Ferraro, C.", "Demsar, V.", "Leckie, C.", "Campbell, C."]
+  authors_full: ["Sean Sands", "Carla Ferraro", "Vlad Demsar", "Civilai Leckie", "Colin Campbell"]
+  year: 2026
+  journal: "European Journal of Marketing"
+  online: "2026-07-15"
+  open_access: true
+  licence: "CC BY 4.0"
+  researchers:   # names and affiliations as printed in the paper; the paper and Crossref list no ORCID iDs; all five linked on Bruno's instruction (8 and 13 Dec 2026) after checking each record
+    - name: "Sean Sands"
+      affiliation: "Department of Marketing and Management, Swinburne University of Technology"
+      orcid: "0000-0001-9192-3676"   # Bruno, 13 Dec 2026 ("you can search online"): record matches name and Swinburne (employment or works)
+    - name: "Carla Ferraro"
+      affiliation: "Department of Management and Marketing, Swinburne University of Technology"
+      orcid: "0000-0002-3134-6712"   # Bruno, 13 Dec 2026 ("you can search online"): record matches name and Swinburne (employment or works)
+    - name: "Vlad Demsar"
+      affiliation: "Department of Management and Marketing, Swinburne University of Technology"
+      orcid: "0000-0002-3161-3729"   # Bruno, 13 Dec 2026 ("you can search online"): record matches name and Swinburne (employment or works)
+    - name: "Civilai Leckie"
+      affiliation: "Department of Management and Marketing, Swinburne University of Technology"
+      orcid: "0000-0003-1200-0094"   # Bruno, 13 Dec 2026 ("you can search online"): record matches name and Swinburne (employment or works)
+    - name: "Colin Campbell"
+      affiliation: "School of Business Administration, University of San Diego"
+      orcid: "0000-0002-6218-0866"   # added on Bruno's instruction, 8 Dec 2026: the record matches his name and the University of San Diego (checked on orcid.org); it does not list this paper yet
+  evidence:   # Bruno, 31 Oct 2026: 1 one study, 2 several studies, 3 meta-analysis; empty = conceptual, theoretical or editorial (no column)
+    level: 2
+    studies: 4
+    basis: "Four online experiments with 878 US consumers recruited on Prolific: one with scripted chat transcripts and three with a live AI chatbot built into the survey. Two pretests (99 and 81 participants) are not counted."
+
+sections:
+  - h: "What the researchers did"
+    body: |
+      Sean Sands, Carla Ferraro, Vlad Demsar and Civilai Leckie of Swinburne University of Technology in Australia
+      and Colin Campbell of the University of San Diego ran four experiments on how a service chatbot should write.
+      In the first, people read a customer service chat in which the agent, introduced as either a person or an AI
+      chatbot, wrote in full words or in abbreviations, opening with lines such as "Thx 4 reaching out. I'm here 2
+      help w/anything u need."
+
+      In the other three, participants chatted with a working AI chatbot placed inside the survey. The team scripted
+      its replies so that only the style changed: short or long, formal or informal. The last two experiments added
+      the brand. People named a brand they felt close to or one they felt no connection with, or were told the
+      chatbot belonged to a premium or a budget brand. After each chat they rated how sincere it felt and how much
+      effort the agent seemed to make, and in the brand experiments also their attitude to the brand and their
+      intention to buy and to recommend it. In these two brand experiments the informal chatbot was told to keep its
+      replies very short and casual, with abbreviations and emojis where they fitted.
+    facts:
+      - ["Design", "Four between-subjects online experiments"]
+      - ["Participants", "878 US residents recruited on Prolific"]
+      - ["Chatbot", "Scripted transcripts in Study 1, a live AI chatbot in Studies 2 to 4"]
+      - ["Style tested", "Abbreviations, formality and message length"]
+      - ["Brand context", "Close or distant brand, premium or budget brand"]
+      - ["Published", "European Journal of Marketing, 60(13), 2026 (open access)"]
+
+  - h: "Abbreviations lowered the chatbot's sincerity ratings"
+    body: |
+      Text-speak lowered every rating in the first experiment. The same replies were judged less sincere, less
+      authentic and lower in effort when written with abbreviations, and readers were less willing to carry on the
+      conversation (Sands et al., 2026). They explain it as a signal of care: spelling words out suggests the
+      sender took time over the message.
+
+      Telling people that the agent was a chatbot made no difference to these ratings on its own. There was one
+      exception. For perceived effort, abbreviations hurt a human agent more than a chatbot, which suggests that
+      customers expect a person to take more trouble over a reply than a machine.
+    chart: abbreviations
+
+  - h: "What formality and length changed"
+    body: |
+      A casual style gave a different result. In the second experiment the chatbot's informal
+      replies were rated more sincere than its formal ones (5.91 against 5.57 out of 7) and higher in effort. The
+      length of the replies did not change either judgement.
+
+      Length changed behaviour instead. People exchanged more messages with the concise chatbot than with the verbose
+      one, and the combination of concise and informal produced the most exchanges of the four versions. None of the
+      style choices changed how authentic the chatbot seemed.
+
+  - h: "The effect of a casual tone depended on the brand"
+    body: |
+      In the third experiment, the chatbot's style had no overall effect on what people thought of the brand. How
+      close they already felt to it decided the result. Style counted only in combination with that closeness: an
+      informal chatbot raised brand attitude and purchase intention for a brand people felt connected to, and made
+      little difference for a brand they felt distant from. The same pattern for recommending the brand was weaker
+      and fell short of conventional significance.
+
+      The fourth experiment kept the chatbot informal and changed the brand's positioning. Participants who believed
+      they were dealing with a premium brand reported a better attitude to it and a stronger intention to recommend
+      it than those dealing with a budget brand, although both groups found the chat equally sincere.
+    chart: brand_tier
+
+  - h: "What it means for a brand's chatbot"
+    body: |
+      The authors recommend fitting the chatbot's voice to the brand instead of one house style. A brand with loyal customers or a premium
+      position can let its chatbot sound relaxed and friendly, and they give the example of a hotel greeting a
+      returning guest with "Hey! We'd love to help with your reservation." A budget brand, or one writing to
+      customers who barely know it, is better served by clear and neutral wording.
+
+      Two points hold for every brand in these studies. Replies should be brief, and heavy shorthand should be
+      avoided. The paper contrasts "Thx 4 reaching out, we'll chk ur order" with "Thanks for reaching out. I'll
+      check your order details and update you shortly", and recommends the second.
+
+how_to:                           # 6 steps: 1–2 Ready (decide, prepare), 3–4 Set (build), 5–6 Market (launch, measure)
+  - ["Decide where your brand stands", "Write down whether customers see your brand as premium or as a low-price choice, and which customer groups feel attached to it. Use survey or loyalty data, not opinion."]
+  - ["Read your chatbot's current replies", "Collect a sample of real conversations and mark every abbreviation, long paragraph and stiff phrase. Note where the default wording does not sound like your brand."]
+  - ["Write a tone guide for the chatbot", "Give the chatbot written instructions on greeting, word choice, contractions and emoji use. Choose a relaxed voice if customers feel close to the brand, and a neutral one if they do not."]
+  - ["Remove text-speak and shorten replies", "Instruct the chatbot to spell every word in full and to answer in one or two short sentences. Check the result on the questions customers ask most often."]
+  - ["Set the tone by customer group", "Use the relaxed voice with signed-in loyalty members and the neutral voice with first-time visitors. Keep facts, prices and policies identical in both versions."]
+  - ["Test the two voices against each other", "Run both versions with comparable customers for a few weeks. Compare satisfaction scores, conversation length, completed purchases and handovers to staff before choosing."]
+
+expect:
+  - "**A lower sincerity rating for shorthand.** Customers judge abbreviated replies as careless whether they come from a chatbot or a person."
+  - "**More exchanges with shorter replies.** Concise answers keep customers in the conversation longer than detailed ones."
+  - "**Small effects of tone on its own.** Differences between formal and informal replies were modest, and some outcomes did not move at all."
+  - "**Tone that follows the relationship.** A relaxed voice adds most where customers already like the brand; it does not create that liking."
+
+limits:
+  - "**Imagined service problems.** Participants followed a scenario and had no real order or complaint, so less was at stake than in an actual enquiry."
+  - "**US English speakers only.** All samples were US residents on Prolific; norms for casual writing differ across languages and cultures."
+  - "**No formal chatbot in the premium and budget test.** The fourth experiment used only the informal style, so it shows that premium brands scored higher, not that informality caused it."
+  - "**Shorthand mixed into the casual style.** In the brand experiments the informal chatbot also used abbreviations and emojis, so those results cannot separate a relaxed tone from shorthand."
+  - "**Style as wording only.** The studies varied abbreviations, formality and length; they did not test empathy, humour, personalisation or how well the chatbot solved the problem."
+
+faq:
+  - q: "Is it a problem if a service chatbot writes \"thx\" or \"u\"?"
+    a: "Yes. Readers took shorthand such as \"thx\" and \"u\" as a sign of low care. Sincerity, authenticity and the wish to keep chatting all dropped when it was used (Sands et al., 2026)."
+  - q: "Is an informal chatbot better than a formal one?"
+    a: "For how the chat feels, yes: informal replies were rated as more sincere and as showing more effort. For the brand, it depends. A relaxed style raised brand ratings and buying intentions only among customers who already felt attached to the brand."
+  - q: "Do short or long chatbot replies work better?"
+    a: "Short ones kept people engaged. Participants exchanged about seven messages with a concise chatbot and about five with a verbose one. Length did not change how sincere the chatbot seemed."
+  - q: "Do customers judge a chatbot's writing differently from a human agent's?"
+    a: "Mostly not. Sincerity, authenticity and willingness to continue were the same whether the agent was presented as human or AI. Abbreviations did reduce perceived effort more for a human agent."
+  - q: "Should premium and budget brands use the same chatbot tone?"
+    a: "Not according to the authors. With the same informal chatbot, premium brands received better brand attitudes and recommendation intentions than budget brands. They suggest a clear, neutral voice for budget brands."
+
+also:
+  - doi: "10.1002/mar.70251"
+    title: "Hello, [Your Name]: Why Name-Based Personalization Enhances Chatbot Effectiveness"
+    authors: "Lee, Pontes, Khan, & Pham"
+    journal: "Psychology & Marketing"
+    year: 2026
+    text: >-
+      Five experiments tested what happens when a chatbot addresses customers by name. Using the customer's name made
+      the chatbot seem more human, which in turn raised the sincerity people saw in both the chatbot and the brand
+      behind it. The benefit had conditions: it depended on the chatbot performing well, and it weakened when the
+      name was repeated too often. Read with the lead study, it suggests that small wording choices shape how sincere
+      a chatbot seems, and that each of them can be overdone.
+  - doi: "10.1002/mar.70267"
+    title: "When AI Remembers: Investigating the Dual Role of Long-Term Memory in Chatbots"
+    authors: "Parvizian, Whittaker, Kalantari Daronkola, Pallant, & Johnson"
+    journal: "Psychology & Marketing"
+    year: 2026
+    text: >-
+      Three experiments examined chatbots that remember earlier conversations. Memory made a chatbot seem more
+      competent, which raised satisfaction and the intention to keep using it. It also gave the chatbot a more
+      human character and raised privacy concerns, and these reactions cancelled part of the gain. Giving users control over
+      what the chatbot stored reduced the privacy concerns.
+
+charts:
+  abbreviations:
+    title: "Ratings of the same service chat written in full words or with abbreviations (1 to 7)"
+    scale: [1, 7]
+    step: 1
+    unit: ""
+    decimals: 2
+    bars:
+      - ["Sincerity: full words", 6.35, true]
+      - ["Sincerity: abbreviations", 5.68, false]
+      - ["Perceived effort: full words", 5.42, true]
+      - ["Perceived effort: abbreviations", 4.82, false]
+      - ["Intention to continue: full words", 6.11, true]
+      - ["Intention to continue: abbreviations", 5.08, false]
+    source: "Study 1, 251 participants; means across human and AI agents. All three differences significant (p < 0.01)."
+  brand_tier:
+    title: "Brand outcomes after a chat with an informal chatbot, premium and budget brands (1 to 7)"
+    scale: [1, 7]
+    step: 1
+    unit: ""
+    decimals: 2
+    bars:
+      - ["Brand attitude: premium", 5.65, true]
+      - ["Brand attitude: budget", 5.24, false]
+      - ["Recommendation intention: premium", 5.04, true]
+      - ["Recommendation intention: budget", 4.48, false]
+      - ["Purchase intention: premium", 5.42, true]
+      - ["Purchase intention: budget", 5.03, false]
+    source: "Study 4, 191 participants. Brand attitude and recommendation intention differ significantly (p < 0.05); the purchase intention difference is marginal (p = 0.094)."
+
+related_pages: []   # paper pages on this site worth linking (slugs)
