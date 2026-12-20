@@ -1,0 +1,262 @@
+# Marketing in 3 issue. Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md
+# Built into watch/posts/<slug>/index.qmd by scripts/build_watch.py. Edit this file, not the page.
+# Written ahead on 21 Dec 2026 for Bruno to read before it goes live (his request: "dont publish till the day. we are
+# just pre-empting the issue"). The Thursday 24 December run only sets status: live, builds and publishes; the author
+# thank-you goes through the email queue.
+issue: 58
+week_of: "2026-12-24"            # the issue's own date (Thursday; moved from Mon 21 Dec by Bruno on 5 Dec 2026)
+slug: celebrity-age-sponsored-posts
+status: draft
+
+title: "Does a celebrity's age change how fans react to sponsored posts? What a Psychology & Marketing study found"
+dek: >-
+  Followers responded more to sponsored posts from younger celebrities and less to sponsored posts from older ones.
+  The pattern appeared on Weibo, in what followers wrote and in an experiment.
+short_title: "Celebrity age and sponsored posts"
+
+description: >-
+  Zhang et al. find that a sponsored post from an older celebrity scored 4.32 out of 7 on intention to like,
+  against 5.23 for the same post with no sponsor.
+
+keywords: [celebrity endorsement, celebrity age, sponsored posts, older celebrities, social media engagement,
+  celebrity marketing, sponsored content, age stereotypes, role congruity theory, social identification, Weibo,
+  Psychology & Marketing]
+topics: [Influencers, Social media, Advertising]
+
+image:
+  file: issue-58-celebrity-age-sponsored-posts.jpg
+  og: issue-58-celebrity-age-sponsored-posts-og.jpg
+  alt: "A smiling woman with white hair in a turquoise suit stands with her hands on her hips against a pale blue wall."
+  caption: "A woman with white hair in a turquoise suit. Followers expect different posts from older and younger celebrities. Photo: Kamil Kalkan on Unsplash."
+
+short_answer: >-
+  Yes. Sponsored posts received more likes, comments and shares than other posts when the celebrity was younger, and
+  slightly fewer when the celebrity was older. The pattern appeared in the Weibo posts of 286 celebrities, in the tone
+  of follower comments and in an experiment with 290 people. When an older celebrity posted sponsored
+  content, followers found it less relevant to their own interests and identified with the celebrity less.
+
+takeaways:
+  - "Intention to like a post from the older celebrity was 5.23 out of 7 when it had no sponsor and 4.32 when it was sponsored."
+  - "Intention to share rose from 3.49 to 4.27 out of 7 when the younger celebrity's post was sponsored."
+  - "Sponsored posts by younger celebrities received more likes, comments and shares than their other posts on Weibo, and sponsored posts by older celebrities received slightly fewer, across 9,920 posts."
+  - "Follower comments were more positive under a younger celebrity's sponsored posts and less positive under an older celebrity's, in a sample of 157 posts by 48 celebrities."
+
+paper:
+  doi: "10.1002/mar.70268"
+  title: "The Age-Fit Hypothesis: Celebrity Age, Content Type, and Consumer Engagement on Social Media"
+  authors: ["Zhang, X.", "Zhang, Q.", "Wan, F.", "Zhang, N.", "Filieri, R."]
+  authors_full: ["Xiaodan Zhang", "Qi Zhang", "Fang Wan", "Nan Zhang", "Raffaele Filieri"]
+  year: 2026
+  journal: "Psychology & Marketing"
+  volume: "44"                   # Crossref: 44(1), 246-265, the issue printed in January 2027; cited by its online year
+  issue: "1"
+  pages: "246-265"
+  online: "2026-09-17"
+  open_access: false
+  licence: ""
+  researchers:   # names and affiliations as printed in the paper. ORCID iDs: only the two the paper prints (linked beside Nan Zhang and Raffaele Filieri in the PDF, and listed for them by the publisher in Crossref)
+    - name: "Xiaodan Zhang"
+      affiliation: "School of Economics and Management, University of Science and Technology Beijing, Beijing, China"
+      orcid: ""
+    - name: "Qi Zhang"
+      affiliation: "Burgundy School of Business, Université Bourgogne Europe, Dijon, France"
+      orcid: ""
+    - name: "Fang Wan"
+      affiliation: "Faculty of Management, The University of British Columbia, Kelowna, British Columbia, Canada"
+      orcid: ""
+    - name: "Nan Zhang"
+      affiliation: "School of Economics and Management, Beijing Jiaotong University, Beijing, China"
+      orcid: "0000-0002-3062-7918"
+    - name: "Raffaele Filieri"
+      affiliation: "Audencia Business School, Nantes, France"
+      orcid: "0000-0002-3534-8547"
+  evidence:   # Bruno, 31 Oct 2026: 1 one study, 2 several studies, 3 meta-analysis; empty = conceptual, theoretical or editorial (no column)
+    level: 2
+    studies: 3
+    basis: "Three studies: Weibo posts by 286 celebrities (Study 1), 67,778 follower comments (Study 2) and an online experiment with 290 participants (Study 3). The expectation pretest in Appendix J is a pretest and is not counted."
+
+sections:
+  - h: "What the researchers did"
+    body: |
+      Xiaodan Zhang of the University of Science and Technology Beijing, Qi Zhang of Burgundy School of Business in
+      Dijon, Fang Wan of the University of British Columbia, Nan Zhang of Beijing Jiaotong University and
+      Raffaele Filieri of Audencia Business School in Nantes wanted to know why the same kind of sponsored post does
+      well for one celebrity and poorly for another. Their answer is the celebrity's age.
+
+      By celebrity the authors mean a person known for work outside social media, such as acting, sport or music.
+      An influencer is different, because an influencer's audience was built on social media itself.
+
+      The authors argue that followers expect different posts from celebrities of different ages. A younger
+      celebrity is still building a public image, so new products and brand partnerships look like a natural part of
+      it. An older celebrity has a long public record, and followers expect new posts to be consistent with it. A
+      sponsored post is the kind most easily read as written for a fee, so it is where an older celebrity is most
+      likely to go against that expectation. The authors call this idea the age-fit hypothesis.
+
+      They tested it in three studies. The first counted the likes, comments and shares on celebrities' posts on
+      Weibo, a large Chinese social media platform. The second scored the tone of what followers wrote under a
+      sample of those posts. In the third, an experiment, one post was presented as coming from a younger or an older
+      celebrity, with or without a brand tag.
+    facts:
+      - ["Design", "Three studies: posts on Weibo, follower comments and an online experiment"]
+      - ["Study 1", "22,619 posts collected from January 2025 to February 2026; those classed as sponsored or non-sponsored were compared"]
+      - ["Study 2", "67,778 follower comments, each scored for how positive it was"]
+      - ["Study 3", "Adults recruited in China; one post, shown with a brand tag or with none, from a celebrity aged 28 or 54"]
+      - ["Main measures", "Likes, comments and shares; tone of comments; intention to like, comment and share on 7-point scales"]
+      - ["Published", "Psychology & Marketing, online 17 September 2026"]
+
+  - h: "Engagement with posts on Weibo"
+    body: |
+      The authors built their list of celebrities from a survey of well-known public figures, from the winners of major Chinese film and
+      television awards and from the guests of the yearly Weibo Night event. The average age was 39, and 45% were
+      women. Software trained for the task marked each post as sponsored, meaning that it openly promoted a brand or
+      product, or as non-sponsored, and people checked and corrected the labels. Age was recorded in two ways: the
+      celebrity's actual age, and whether raters saw the person as younger or older.
+
+      For celebrities seen as younger, sponsoring a post raised all three counts. Compared with non-sponsored
+      posts, the differences were 0.24 of a standard deviation for likes, 0.19 for comments and 0.25 for shares.
+      The standard deviation is a unit that allows measures counted on different scales to be compared. For
+      celebrities seen as older the effect was the opposite and much smaller: sponsored posts were 0.02, 0.05
+      and 0.04 of a standard deviation lower than non-sponsored ones.
+
+      The result stayed the same when the authors used actual age, when they changed the statistical model and when
+      they matched sponsored and non-sponsored posts on other features. Their models also took account of the
+      celebrity's popularity and public image, of how commercial the account was in general, and of the length and
+      style of each post (Zhang et al., 2026).
+
+  - h: "What followers wrote under the posts"
+    body: |
+      Counts do not show whether a reaction is friendly. A comment or a share can express support, and it can also
+      express surprise or criticism. The second study therefore looked at the words. The authors drew a sample of
+      posts from the first study and collected the comments under them. A text-analysis tool for Chinese gave each
+      comment a score from 0, the most negative, to 1, the most positive.
+
+      The pattern in the comments was the same as in the counts. Under posts by younger celebrities, comments on sponsored posts were a
+      little more positive than comments on non-sponsored posts. Under posts by older celebrities, the
+      sponsored ones received less positive comments. The differences were small, about one to two hundredths of the scale, and
+      they were statistically reliable in a sample of this size.
+
+  - h: "An experiment with one post and two ages"
+    body: |
+      The first two studies describe a real platform, where celebrities decide what to post. The third study removed
+      that decision. Participants recruited through a Chinese survey platform were asked to imagine scrolling
+      Weibo and seeing a post from a celebrity. Some were told the celebrity was 28 and the others that the celebrity was
+      54. The post was about making drinks at home in summer. The sponsored version included a brand tag,
+      and the other version did not. Nothing else differed. Participants then rated their intention to
+      like, comment on and share the post.
+
+      For the 28-year-old, the tagged post scored higher on all three ratings. For the 54-year-old, it scored lower
+      on all three. Intention to comment, for example, rose from 3.88 to 4.66 with the tag for the younger celebrity
+      and fell from 4.47 to 3.94 for the older one.
+    chart: like
+
+  - h: "Why the older celebrity's sponsored post did worse"
+    body: |
+      The experiment also asked two questions that the Weibo data could not answer. The first was how relevant the
+      celebrity's content felt to the participant's own values and interests, which the paper calls perceived
+      interest fit. The second was how much the participant identified with the celebrity, for example by wanting
+      to follow them.
+
+      For the older celebrity, the brand tag lowered the first rating. A lower first rating went with lower
+      identification, and lower identification went with less intention to engage with the post. For the younger
+      celebrity, the same sequence showed no reliable effect. The two ratings therefore explain why the sponsored
+      post did worse for the older celebrity. They do not explain why it did better for the younger one.
+
+      The authors checked other explanations. Ratings of the celebrity's competence, power and authenticity did not
+      explain the result. Attractiveness and an impression of success each accounted for part of it when tested
+      alone, and neither replaced the authors' explanation when all were tested together.
+
+      One detail qualifies the experiment. Asked how much the post looked like an advertisement, participants gave
+      the tagged version 5.82 out of 7 and the untagged version 4.63. Even without a brand name, a celebrity's post
+      about a product was read as partly commercial.
+
+  - h: "Advice for brands and talent managers"
+    body: |
+      The advice in the paper differs by age group. For a younger celebrity, a clearly sponsored post is a
+      reasonable choice, most of all for launches, limited editions and products linked to a trend. For an older
+      celebrity, they advise against an openly promotional post. They suggest placing the product inside a personal
+      story, a routine or an experience that is consistent with the celebrity's long-standing public image. They add
+      that older celebrities who present a product in this way may suit brands built on reliability or heritage,
+      such as financial services, luxury goods and wellness.
+
+      They also propose adding age to the criteria for choosing an endorser, next to follower numbers, audience and
+      fit with the brand's image.
+
+      Two cautions apply. The studies compared posts with and without an open brand message. They did not test the
+      personal-story format the authors recommend, so that advice is a proposal to try. The second caution is ours
+      and is not in the paper, which does not discuss advertising rules. In most markets a paid post has to be
+      labelled as advertising whatever its style. A personal story can include the product, and the label still has
+      to be there.
+
+how_to:                           # 6 steps: 1–2 Ready (decide, prepare), 3–4 Set (build), 5–6 Market (launch, measure)
+  - ["Sort your endorsers by career stage", "List every public figure you pay to post. Next to each name, write their age and the number of years they have been publicly known."]
+  - ["Count each person's last 30 posts", "Note how many were paid and how many were personal. Write down the average likes, comments and shares for each kind."]
+  - ["Plan a direct product post for younger celebrities", "Name and tag the brand in the first line. Build the post around something new, such as a launch, a limited edition or a first try."]
+  - ["Plan a personal story for older celebrities", "Ask them to show the product inside something they already do, such as a morning routine or a family meal. Mention the brand once."]
+  - ["Label every paid post", "Add the advertising label your market requires to both formats before publishing. Check the wording against the platform's own rules."]
+  - ["Check the response after seven days", "For each post, record likes, comments and shares and read the first 50 comments. Compare them with that person's averages from step two."]
+
+expect:
+  - "**A lower response to open sponsorship from older celebrities.** In the experiment the tagged post scored lower on liking, commenting and sharing when the celebrity was the older one."
+  - "**A higher response for younger celebrities.** Open sponsorship raised the younger celebrity's ratings in the experiment, and the Weibo data showed the same for younger celebrities."
+  - "**Small differences in real feeds.** On Weibo the decrease for older celebrities was slight, and far smaller than the increase for younger ones."
+  - "**Engagement only.** The three studies measured reactions to posts. None of them measured purchases."
+
+limits:
+  - "**Weibo and China only.** All three studies used Weibo or Chinese participants. The authors think identification with celebrities may be stronger in China than in more individualistic cultures, and they ask for tests on Instagram, TikTok and YouTube."
+  - "**Celebrities only.** The sample covered people known for acting, music or similar work. Creators who became known through social media were left out."
+  - "**Two kinds of post.** Posts were sorted into sponsored and non-sponsored. Many real posts mix a personal story with a product, and that mix was not studied."
+  - "**No random assignment on Weibo.** The celebrities chose what to post and when. Other differences between their sponsored and personal posts may play a part."
+  - "**A single post in the experiment.** Participants imagined one post about drinks from a celebrity described only by age, and they reported intentions."
+
+faq:
+  - q: "Do sponsored posts get less engagement than ordinary posts?"
+    a: "Not always. In this research the answer depended on the celebrity's age. On Weibo, sponsoring a post went with higher engagement when the celebrity was younger and with slightly lower engagement when the celebrity was older (Zhang et al., 2026)."
+  - q: "Should brands avoid older celebrities in social media campaigns?"
+    a: "No. The authors state that older celebrities need not give up commercial work. Their advice is to change the format: let the product appear within a story from the celebrity's own life, and avoid an openly promotional post. That format was not tested in any of the three studies, so it remains a suggestion."
+  - q: "What counts as an older celebrity?"
+    a: "The paper gives no cut-off age. In the experiment the two ages came from the survey the authors had used to choose celebrities for the first study. In the Weibo data, raters classed each celebrity as younger or older, and the results were the same when actual age was used."
+  - q: "Does the same apply to influencers?"
+    a: "The paper cannot say. It studied celebrities whose fame comes from a profession and separates them from influencers, whose audience comes from their content. Whether followers hold the same age-based expectations of influencers is an open question."
+  - q: "Why do followers respond less to an older celebrity's sponsored post?"
+    a: "In the experiment, a brand tag on the older celebrity's post made the content seem less relevant to participants' own interests. Their identification with the celebrity was then lower, and so was their intention to like, comment or share. The authors link this to what followers expect: an older celebrity's posts should stay consistent with a long public record."
+
+also:
+  - doi: "10.1080/02650487.2026.2722506"
+    title: "Enhancing advertising novelty through celebrity cameo endorsement"
+    authors: "Brennan, Ilicic & Kennedy"
+    journal: "International Journal of Advertising"
+    year: 2026
+    text: >-
+      A long-running celebrity campaign can start to look familiar. Two experiments and an analysis of Google search
+      data tested a brief appearance by a second celebrity next to a brand's established endorser. When the guest
+      was at least as visible in the media as the main endorser, the advertisement seemed more novel, and search
+      interest, purchase intention and purchases rose. A less visible guest made the advertisement seem less novel
+      and weakened the campaign. Before adding a second face, compare the guest's media visibility with that of the
+      endorser you already have.
+  - doi: "10.1080/13527266.2026.2714915"
+    title: "The role of influencer–audience fit in shaping influencer credibility across disclosure types"
+    authors: "Nguyen & Mero"
+    journal: "Journal of Marketing Communications"
+    year: 2026
+    text: >-
+      Fit with the audience was the subject of an online experiment with 338 Instagram users. Influencers who matched
+      their audience were rated as more credible, and that credibility explained part of the audience's willingness
+      to engage. A sponsorship label did not significantly weaken the effect, and a statement that a post was not
+      sponsored strengthened it. Choose the influencer for the audience first, and settle the wording of the
+      disclosure second.
+
+charts:
+  like:
+    title: "Intention to like the post, by the celebrity's age and sponsorship (1 to 7)"
+    scale: [1, 7]
+    step: 1
+    unit: ""
+    decimals: 2
+    bars:
+      - ["Younger celebrity, no sponsor", 4.72, false]
+      - ["Younger celebrity, sponsored", 5.18, false]
+      - ["Older celebrity, no sponsor", 5.23, false]
+      - ["Older celebrity, sponsored", 4.32, true]
+    source: "Study 3, 290 participants. Sponsored against no sponsor: p = 0.044 for the younger celebrity and p < 0.001 for the older celebrity. Intention to share in the same order: 3.49, 4.27, 3.97 and 3.15."
+
+related_pages: [measuring-consumer-engagement-social-media-content]   # paper pages on this site worth linking (slugs)

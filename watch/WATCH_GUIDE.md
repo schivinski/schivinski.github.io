@@ -557,6 +557,35 @@ paste route (2 November 2026).
   `RELEASED_LOOKBACK = ("2025", "2024")` and every look-back issue's `published:` set to 2026-11-07. A future look-back
   year starts hidden again: add it to `LOOKBACK_YEARS` but not to `RELEASED_LOOKBACK` until its release day.
 
+## Helper scripts, ORCID drafting and issues written ahead (21 December 2026)
+Added while issue 58 was written through the "marketing-in-3-issues" skill, on Bruno's request to check the skill and
+fix what was missing.
+- **Repetition check.** `python3 scripts/repetition_check.py watch/issues/<file>.yml` lists numbers that appear in
+  three or more blocks of the issue, runs of five or more words repeated inside it, and runs it shares with any other
+  issue. It is a reading aid for the "Freshness rules": names of conditions and scales repeat by necessity; sentence
+  frames and whole clauses are reworded. The agreed title, the paper block, charts and an author's comment are left out.
+- **Preview.** `python3 scripts/preview_issue.py watch/issues/<file>.yml --out <folder>` builds one issue, drafts
+  included, in a throwaway copy of the repo, and writes a PDF of the page, a phone screenshot and a short report
+  (kicker, evidence level, author comment, counts of takeaways, steps and FAQ items, author links, broken images,
+  sideways scroll, JSON-LD). No request leaves the machine, so no analytics hit is sent. The working clone is not
+  touched. Send Bruno the PDF.
+- **ORCID drafting.** `python3 scripts/paper_authors.py <doi> <paper.pdf>` now keeps an iD only when the publisher
+  lists it for that author in Crossref (which mirrors what the paper prints), matches authors by full name, never gives
+  one iD to two authors, and lists the iDs linked in the PDF. An iD that only OpenAlex knows is shown as a comment and
+  not used. Reason: for issue 58 the earlier version gave Nan Zhang's iD to Qi Zhang as well, because it matched on
+  the surname, and gave Xiaodan Zhang an iD the paper does not print.
+- **Author names in the YAML body.** Never let a line end inside an author's name: the builder links the exact full
+  name, so a name split over two lines stays unlinked. The preview report flags it.
+- **Year and volume.** `year` is the year the paper appeared online, and citations use it. Volume, issue and pages come
+  from Crossref even when the printed issue is dated the following year (issue 58: online September 2026, printed in
+  44(1), January 2027).
+- **An issue written ahead.** When Bruno asks to read a booked issue before its day (first cases: issues 55, 57, 58
+  and 2027 No. 2), write it as `status: draft` with a header comment, commit it (a draft is left out of every public
+  build), send him the PDF, and put an "ALREADY WRITTEN" block at the top of its run file so that the booked run only
+  sets it live, publishes and verifies. The publish task stays as booked. Nothing is published early.
+- **Requests to Crossref, OpenAlex and ORCID** identify themselves with a plain client name. No email address goes
+  into a request header or a URL.
+
 ## Style log: Bruno's language corrections (Bruno, 5 November 2026)
 - Bruno is training the writing by flagging sentences that do not sound natural. Every correction becomes a rule in
   **`watch/STYLE_LOG.md`** (copy in the Project doc `claude/m3-style-log.md`). Read it before writing any issue, on the
