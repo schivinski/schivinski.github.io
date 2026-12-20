@@ -220,6 +220,8 @@ def main() -> int:
     for where, text in our_prose(d):
         if DASH.search(text):
             err(f"en or em dash in {where}: \"{flat(text)[:60]}\"")
+        if not where.startswith("also") and re.search(r"\bnot only\b", text, re.I):
+            warn(f"\"not only\" in {where}: the \"not only X but also Y\" shape reads as written, say it plainly")
         for m in re.finditer(r"\(([^()]{3,80}?),? (19|20)\d{2}[a-z]?,\s*([A-Z][^()]{3,80})\)", text):
             err(f"citation with a journal name in {where}: ({m.group(0)[1:60]}")
     for i, s in enumerate(d["sections"], 1):
@@ -304,6 +306,8 @@ def main() -> int:
             for num in re.findall(r"\d[\d,]*\.?\d*", t):
                 num = num.rstrip(".,")
                 bare = num.replace(",", "")
+                if re.fullmatch(r"(19|20)\d{2}", bare):        # a year, usually a date of ours
+                    continue
                 if len(bare) > 1 and bare not in have and (bare, where) not in missing:
                     missing.append((bare, where))
         for bare, where in missing:

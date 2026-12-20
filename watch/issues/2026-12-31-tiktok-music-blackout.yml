@@ -1,0 +1,258 @@
+# Marketing in 3 issue. Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md
+# Built into watch/posts/<slug>/index.qmd by scripts/build_watch.py. Edit this file, not the page.
+# Written ahead on 21 Dec 2026 for Bruno to read before it goes live (his request: "we can try a next run w/ issue 60").
+# The Thursday 31 December run only sets status: live, builds and publishes; the author thank-you goes through the
+# email queue. Last issue of 2026.
+issue: 60
+week_of: "2026-12-31"            # the issue's own date (Thursday; moved from Mon 4 Jan 2027 by Bruno on 20 Dec 2026)
+slug: tiktok-music-blackout
+status: draft
+
+title: "Does TikTok drive music streams? What a Marketing Science study of the Universal blackout found"
+dek: >-
+  When Universal Music removed its songs from TikTok in 2024, its best-known songs were streamed a little more and
+  its lesser-known songs a little less. Videos on the platform had taken the place of some streams and had led
+  listeners to other songs.
+short_title: "TikTok and music streaming"
+
+description: >-
+  Cheng et al. find that Universal's songs gained 2.32% in Spotify streams after leaving TikTok, while its songs
+  that were never on TikTok lost 1.41%.
+
+keywords: [TikTok and music streaming, Universal Music Group, TikTok licensing dispute, music streaming demand,
+  Spotify streams, social media and streaming, substitution effect, music discovery, content licensing,
+  creator platforms, natural experiment, Marketing Science]
+topics: [Social media, UGC]
+
+image:
+  file: issue-60-tiktok-music-blackout.jpg
+  og: issue-60-tiktok-music-blackout-og.jpg
+  alt: "Black over-ear headphones lying on a bright yellow surface."
+  caption: "Headphones on a yellow surface. The study measured what happened to streaming when one label's songs left TikTok. Photo: C D-X on Unsplash."
+
+short_answer: >-
+  Not for songs that are already popular. When Universal Music Group removed its catalogue from TikTok in February
+  2024, total streaming of its songs did not change reliably. Songs that had been on TikTok were streamed slightly
+  more elsewhere, so TikTok had replaced some listening. Songs that had never been on TikTok were streamed slightly
+  less, mostly those by artists with other songs on the platform, which suggests that TikTok had helped listeners
+  discover them.
+
+takeaways:
+  - "Removal from TikTok was followed by 2.32% more Spotify streams and 2.18% more YouTube views for the songs that creators had been able to use."
+  - "Songs that creators could never use on TikTok lost 1.41% of their Spotify streams and 2.62% of their YouTube views while the label's catalogue was off the platform."
+  - "Staying off TikTok would add about $317 million a year to the label's Spotify revenue, by the authors' estimate, against the roughly $111 million a year that TikTok had been paying it."
+  - "The 100 most-viewed videos for each of the label's ten most-used songs had more than 129 billion views on TikTok, and the label was paid for none of those views."
+
+paper:
+  doi: "10.1287/mksc.2024.1170"
+  title: "The Value of Silence: The Effect of UMG's Licensing Dispute with TikTok on Music Demand"
+  authors: ["Cheng, M.", "Ofek, E.", "Yoganarasimhan, H."]
+  authors_full: ["Mengjie (Magie) Cheng", "Elie Ofek", "Hema Yoganarasimhan"]
+  year: 2026
+  journal: "Marketing Science"
+  volume: "45"                   # Crossref: 45(3), 493-514, May 2026
+  issue: "3"
+  pages: "493-514"
+  online: "2026-01-09"           # Crossref gives no online date; this one is from OpenAlex and the plan slot
+  open_access: false
+  licence: ""
+  researchers:   # names as printed. Affiliations and ORCID iDs as the publisher lists them for the article (Crossref); the manuscript in hand prints the schools only and no iDs
+    - name: "Mengjie (Magie) Cheng"
+      affiliation: "Harvard Business School, Harvard University, Boston, Massachusetts 02163"
+      orcid: "0000-0002-8890-7648"
+    - name: "Elie Ofek"
+      affiliation: "Harvard Business School, Harvard University, Boston, Massachusetts 02163"
+      orcid: "0000-0001-9585-0961"
+    - name: "Hema Yoganarasimhan"
+      affiliation: "University of Washington, Seattle, Washington 98195"
+      orcid: "0000-0003-0703-5196"
+  evidence:   # Bruno, 31 Oct 2026: 1 one study, 2 several studies, 3 meta-analysis; empty = conceptual, theoretical or editorial (no column)
+    level: 1
+    studies: 1
+    basis: "One natural experiment: a difference-in-differences comparison of 235,741 tracks from the three major labels over 180 days, with robustness checks on the same data."
+source_basis: "the authors' manuscript of the article (the version of 7 October 2025), so wording and figures may differ slightly in the final typeset version"
+
+sections:
+  - h: "What the researchers did"
+    body: |
+      Mengjie (Magie) Cheng and Elie Ofek of Harvard Business School and Hema Yoganarasimhan of the University of
+      Washington studied a dispute that worked like an experiment. On 1 February 2024, Universal Music Group, the
+      largest of the three major record labels, withdrew its whole catalogue from TikTok. Creators could no longer
+      use its songs, and existing videos that used them played without sound. The songs returned after a new
+      agreement on 1 May 2024.
+
+      The two companies disagreed about what TikTok does to music listening. Universal said TikTok paid too little,
+      because people who hear the best part of a song again and again in videos may stream the full song less.
+      TikTok said its payments were fair, because videos help listeners discover songs and artists, and that
+      increases streaming elsewhere.
+
+      Sony and Warner, the other two major labels, kept their songs on TikTok. The authors therefore compared
+      Universal's songs with Sony's and Warner's. They looked at how the daily Spotify streams and YouTube views of
+      each song changed after 1 February, and at whether the change was different for Universal's songs. Economists
+      call this design difference-in-differences. If Universal's songs were streamed more than expected after
+      leaving TikTok, TikTok had been replacing streams. If they were streamed less, TikTok had been promoting them.
+    facts:
+      - ["Design", "One natural experiment: Universal's songs against Sony's and Warner's, before and after the removal"]
+      - ["Songs", "235,741 tracks by 2,862 artists signed to the three major labels"]
+      - ["Period", "10 October 2023 to 7 April 2024, 180 days"]
+      - ["Measures", "Daily streams on Spotify and daily views on YouTube, for each track"]
+      - ["Available on TikTok beforehand", "28.59% of the tracks"]
+      - ["Published", "Marketing Science, 45(3), 2026; this issue was written from the authors' manuscript"]
+
+  - h: "Total streaming of Universal's songs did not change"
+    body: |
+      Across all of Universal's songs, the removal made no reliable difference. Streams on Spotify and views on
+      YouTube changed in the same way as those of Sony's and Warner's songs. Taken alone, this result would mean
+      that TikTok neither helps nor harms streaming.
+
+      The authors show that the average covers two opposite effects. They split the songs by one fact: whether
+      creators had been able to use the song on TikTok before the dispute. Fewer than a third of the songs had been
+      available there, and they were not typical songs. They were far more popular than the rest (chart), and they
+      were almost three times as likely to come from artists that the data provider classes as superstars.
+    chart: medians
+
+  - h: "More streaming for the songs taken off TikTok"
+    body: |
+      For the songs taken off TikTok, streaming elsewhere went up after the removal. The estimate for
+      Spotify is statistically reliable. The estimate for YouTube rests on fewer days of data and is less certain.
+
+      The authors see substitution here: some listening on TikTok had been taking the place of streams.
+      They give two reasons. A TikTok video usually contains the most memorable part of a song, and hearing it
+      repeatedly can reduce the wish to play the full track. For some users, TikTok is also a place to listen to
+      music. The study did not observe individual listeners, so both reasons are explanations offered by the authors and not observations.
+
+      The payment rule explains why the label objected. A streaming service pays each time a song is played. TikTok
+      paid when a creator used a song in a new video and paid nothing for the views of that video. The authors'
+      example is "Running Up That Hill" by Kate Bush. The 1,000 most popular TikTok videos that used it were viewed
+      almost 5 billion times, while the song was streamed about 400 million times on Spotify.
+
+  - h: "Less streaming for the label's other songs"
+    body: |
+      Songs that creators could not use on TikTok lost a little streaming while Universal's catalogue was away.
+      Nothing had been taken from these songs, so the loss has to come from an indirect effect.
+
+      The authors tested one explanation. They separated artists who had no songs on TikTok from artists who had
+      some songs there and others not. For the first group, nothing changed reliably. The whole decrease came from
+      the second group. When an artist's TikTok songs disappeared, that artist's other songs were streamed less.
+      This fits discovery: a listener meets an artist through one song in a video and then looks for more of that
+      artist's music on a streaming service. They present this as supporting evidence and say it is not a
+      formal test.
+
+      Each company was therefore partly right. For well-known songs, TikTok had taken streams away. For
+      lesser-known songs by artists who were on the platform, it had brought listeners (Cheng et al., 2026).
+
+  - h: "What the streams were worth in revenue"
+    body: |
+      The percentages are small, but the two groups of songs differ greatly in how often they are played. The
+      authors made a rough calculation for Spotify alone, with a payment of $0.003 per stream, the low end of what
+      the service is reported to pay. Over a year, the extra streams of the removed songs would
+      bring Universal far more than the lost streams of the other songs would take away (chart). With the
+      uncertainty of the estimates included, the net gain ranges from $196 million to $463 million.
+
+      Universal has said that TikTok accounted for about 1% of its revenue in 2023. On these figures, staying off
+      TikTok would have earned the label about $206 million a year more than TikTok paid. The dispute ended with a
+      new agreement that, in the companies' words, improves remuneration for songwriters and artists. The authors
+      note that this outcome agrees with their estimates, and that the agreement will also reflect other
+      considerations, such as what missing music did to TikTok's own users.
+
+      The authors present the calculation as a guide to scale and not as exact figures. It leaves out YouTube and
+      every other service, uses one payment rate for all streams and assumes that an effect measured over two
+      months would last a year.
+    chart: revenue
+
+  - h: "Advice for owners of content and for platforms"
+    body: |
+      The authors address three groups. For labels and other owners of content, they suggest payment terms that
+      differ by title: higher payments for established hits, which a platform is more likely to replace, and more
+      flexible terms for emerging artists, who gain from being found. They also suggest linking payment to the views
+      of the videos that use a song, or to the revenue those videos bring the platform, in addition to the number of
+      videos made.
+
+      For platforms, they suggest better tools for discovering music, and reports that show rights holders how
+      exposure on the platform changes searches and streams elsewhere. For artists, they suggest choosing which
+      songs to offer on social platforms and staggering releases between social and streaming services.
+
+      None of these suggestions was tested. The study measured one event, in which a whole catalogue was removed at
+      once for three months. The authors state that their estimates say nothing about the withdrawal of a single
+      song.
+
+how_to:                           # 6 steps: 1–2 Ready (decide, prepare), 3–4 Set (build), 5–6 Market (launch, measure)
+  - ["List what you give to social platforms", "Write down every title, clip or track that a social platform may use, and what the platform pays you for each one."]
+  - ["Split your catalogue in two", "Rank your titles by plays on your paid channels. Mark the top tenth as well known and treat the rest as less known."]
+  - ["Ask for payment by view on well-known titles", "Propose a fee for each view of a video that uses one of them, in place of a fee for each video made."]
+  - ["Keep each lesser-known creator visible", "Leave at least two titles from every lesser-known creator on the platform, so that people can find the rest of that creator's work."]
+  - ["Withdraw 20 well-known titles for four weeks", "Choose 20 similar well-known titles to leave on the platform for comparison. Change nothing else during the test."]
+  - ["Compare plays before and after", "Record daily plays for both sets during the test and for the four weeks before it, on the channels where you are paid. Keep titles off the platform only if the withdrawn set gained more."]
+
+expect:
+  - "**Little change in total plays.** Across the whole catalogue, the gains and the losses came close to cancelling each other."
+  - "**A small rise for well-known titles.** The songs that left TikTok gained about two streams in every hundred."
+  - "**A small fall for lesser-known titles by the same artists.** Their streams fell while the artists' better-known songs were away from the platform."
+  - "**A large difference in revenue.** Well-known songs are played so much more often that a small percentage rise is worth more than the fall elsewhere."
+
+limits:
+  - "**About two months after the removal.** The data end on 7 April 2024. The study cannot say whether the effects would be the same after a year."
+  - "**A whole catalogue at once.** Every Universal song left TikTok on the same day. The effect of withdrawing a single song was not measured."
+  - "**Spotify and YouTube only.** The two services account for about 46% of global streaming demand. Apple Music, Amazon Music and others were not observed."
+  - "**No data on individual listeners.** Fatigue from repeated exposure and discovery through videos are explanations that fit the pattern. Neither was observed directly."
+  - "**Other studies of the same event disagree.** Two studies published in 2026 found that Spotify streams of Universal's songs fell after the removal. Both are summarised under \"Also new this week\"."
+
+faq:
+  - q: "Does TikTok increase streams on Spotify?"
+    a: "The evidence is mixed. In this study, Spotify streams rose a little for the Universal songs that left TikTok and fell a little for the same artists' other songs (Cheng et al., 2026). The authors' explanation for the rise is that videos had been taking the place of some streams. Two further studies of this dispute found a fall in Spotify streams overall."
+  - q: "Why did Universal Music take its music off TikTok?"
+    a: "The two companies could not agree on payment. Universal said that TikTok paid too little for music that is central to its videos, and that its artists and songwriters earned nothing from the views of those videos. TikTok said that exposure on the platform promotes artists. The songs returned on 1 May 2024 under a new agreement."
+  - q: "Do lesser-known artists benefit from being on TikTok?"
+    a: "This study points that way for artists with some songs on the platform. When those songs were removed, the same artists' other songs lost streams on Spotify and YouTube. Artists with no songs on TikTok showed no reliable change."
+  - q: "How was TikTok paying for music?"
+    a: "According to the paper, TikTok paid a label when a creator used a track in a new video. It did not pay for the number of times that video was viewed. Streaming services such as Spotify pay for each play of at least 30 seconds."
+  - q: "Would video, podcasts or articles behave in the same way?"
+    a: "The study covers music only. The authors cite research on Douyin, TikTok's counterpart in China, in which removing short clips of television series reduced viewing of the full series by about 3%. That is the opposite direction, so a result for songs should not be assumed for other content."
+
+also:
+  - doi: "10.1007/s11129-026-09312-2"
+    title: "Does TikTok promote or cannibalize music streaming? Estimands and identification with heavy-tailed outcomes"
+    authors: "Winkler, Hotz-Behofsits, Wlömert, Papies, & Liaukonytė"
+    journal: "Quantitative Marketing and Economics"
+    year: 2026
+    text: >-
+      A second study of the Universal withdrawal reaches a different conclusion. Its authors argue that results differ
+      between studies because each statistical method gives weight to different songs: in their data, the top 10% of
+      songs account for 96% of TikTok video creations and 76% of Spotify streams. Counting streams in total, they find
+      that removing TikTok access lowered Spotify demand for Universal's songs, with the losses concentrated among
+      viral songs. Read the two studies side by side before deciding what TikTok is worth to a catalogue.
+  - doi: "10.1287/mnsc.2024.07720"
+    title: "Social Media, Music Consumption, and Cross-Platform Spillover Effects"
+    authors: "Bairathi, Lambrecht, & Rao"
+    journal: "Management Science"
+    year: 2026
+    text: >-
+      A third study of the same event also uses Sony's and Warner's songs as the comparison and finds that streams of
+      Universal's songs on Spotify declined. They explain it by discovery: identifications of Universal's
+      songs on Shazam, an app for recognising music, fell after the withdrawal, and newer songs lost more. For a new
+      release, plan its presence on TikTok for the first weeks, when exposure appears to help most.
+
+charts:
+  medians:
+    title: "Median daily Spotify streams per track before the dispute"
+    scale: [0, 2500]
+    step: 500
+    unit: ""
+    decimals: 0
+    bars:
+      - ["Tracks that were on TikTok", 2353, true]
+      - ["Tracks that were not on TikTok", 82, false]
+    source: "Table 4 of the paper: average daily streams of each track in the period before the dispute, 10 October 2023 to 31 January 2024."
+  revenue:
+    title: "Authors' estimate for one year of Spotify revenue with Universal's songs off TikTok (USD million)"
+    scale: [0, 400]
+    step: 100
+    unit: ""
+    decimals: 0
+    bars:
+      - ["Gain: songs that were on TikTok", 341, true]
+      - ["Loss: songs never on TikTok", 24, false]
+      - ["Paid by TikTok to Universal, 2023", 111, false]
+    source: "Section 6 of the paper: a gain of $340.87 million and a loss of $24.15 million a year at $0.003 per stream. TikTok's payment is about 1% of Universal's 2023 revenue of $11.11 billion."
+
+related_pages: []   # paper pages on this site worth linking (slugs)

@@ -24,7 +24,7 @@ from pathlib import Path
 import yaml
 
 SKIP_KEYS = {"title", "paper", "charts", "keywords", "image", "author_comments", "related_pages", "topics",
-             "slug", "week_of", "status", "issue", "email_key", "sources", "bibliography", "about"}
+             "slug", "week_of", "status", "issue", "email_key", "sources", "bibliography", "about", "source_basis"}
 BLOCKS = ("dek", "description", "short_answer", "takeaways", "sections", "how_to", "expect", "limits", "faq")
 NUMBER = re.compile(r"(?<![\w.])\d[\d,]*(?:\.\d+)?%?")
 
@@ -106,6 +106,9 @@ def main() -> int:
     for block in BLOCKS:
         for s in strings({block: d.get(block)}):
             for num in NUMBER.findall(s):
+                num = num.rstrip(",.")
+                if re.fullmatch(r"(19|20)\d{2}", num):                              # a year is not a finding
+                    continue
                 if len(num.strip("%").replace(",", "")) > 1 or num.endswith("%"):   # skip bare 1-digit counts
                     where[num].add(block)
     spread = {n: sorted(b) for n, b in where.items() if len(b) >= 3}

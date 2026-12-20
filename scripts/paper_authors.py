@@ -40,13 +40,15 @@ def bare(orcid: str) -> str:
 
 def main(doi: str, pdf: str | None = None) -> None:
     try:
-        oa = get(f"https://api.openalex.org/works/doi:{doi}").get("authorships", [])
+        oa_work = get(f"https://api.openalex.org/works/doi:{doi}")
     except Exception:
-        oa = []
+        oa_work = {}
+    oa = oa_work.get("authorships", [])
     try:
-        cr = get(f"https://api.crossref.org/works/{doi}")["message"].get("author", [])
+        m = get(f"https://api.crossref.org/works/{doi}")["message"]
     except Exception:
-        cr = []
+        m = {}
+    cr = m.get("author", [])
     if not cr and not oa:
         sys.exit("Neither Crossref nor OpenAlex answered. Take the authors from the paper.")
 
@@ -65,10 +67,6 @@ def main(doi: str, pdf: str | None = None) -> None:
             raw = o.get("raw_affiliation_strings") or []
             rows.append([o["author"]["display_name"], raw[0] if raw else "", "", bare(o["author"].get("orcid") or "")])
 
-    try:
-        m = get(f"https://api.crossref.org/works/{doi}")["message"]
-    except Exception:
-        m = {}
     if m:                                            # the top of the paper block, to be checked against the paper
         online = (m.get("published-online") or m.get("published") or {}).get("date-parts", [[None]])[0]
         printed = (m.get("published-print") or {}).get("date-parts", [[None]])[0]
@@ -78,7 +76,8 @@ def main(doi: str, pdf: str | None = None) -> None:
         print("paper:")
         print(f'  doi: "{doi}"')
         print(f'  title: "{re.sub("<[^>]+>", "", (m.get("title") or [""])[0])}"   # as printed in the paper')
-        print("  authors: [" + ", ".join(f'"{f}, {"".join(w[0] + "." for w in g.replace("-", " ").split())}"' for f, g in fam) + "]")
+        initials = lambda g: " ".join(w[0] + "." for w in re.sub(r"\([^)]*\)", " ", g).replace("-", " ").split())
+        print("  authors: [" + ", ".join(f'"{f}, {initials(g)}"' for f, g in fam) + "]")
         print("  authors_full: [" + ", ".join(f'"{g} {f}"' for f, g in fam) + "]")
         print(f"  year: {online[0] if online and online[0] else ''}                     # the year it appeared online")
         print(f'  journal: "{(m.get("container-title") or [""])[0].replace("&amp;", "&")}"')
@@ -89,7 +88,12 @@ def main(doi: str, pdf: str | None = None) -> None:
                 print(f'  issue: "{m.get("issue")}"')
             if m.get("page"):
                 print(f'  pages: "{m.get("page")}"')
-        print(f'  online: "{"-".join(f"{x:02d}" if i else str(x) for i, x in enumerate(online)) if online and online[0] else ""}"')
+        day = "-".join(f"{x:02d}" if i else str(x) for i, x in enumerate(online)) if online and online[0] else ""
+        if not m.get("published-online") or len(online) < 3:
+            day = f'{oa_work.get("publication_date") or day}'
+            print(f'  online: "{day}"           # Crossref gives no full online date; this one is from OpenAlex: check it on the article page')
+        else:
+            print(f'  online: "{day}"')
         print(f"  open_access: {'true' if cc else 'false'}            # true only with an open licence in the PDF or Crossref")
         print(f'  licence: "{cc}"' + ("   # write it as CC BY 4.0 and so on, and check the PDF" if cc else ""))
 

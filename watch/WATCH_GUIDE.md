@@ -560,6 +560,11 @@ paste route (2 November 2026).
 ## Helper scripts, ORCID drafting and issues written ahead (21 December 2026)
 Added while issue 58 was written through the "marketing-in-3-issues" skill, on Bruno's request to check the skill and
 fix what was missing.
+- **One command for every automatic check.** `python3 scripts/check_issue.py watch/issues/<file>.yml --paper <pdf> --preview <folder>` runs the style check, the rule check, the repetition check and the preview, and prints one summary. The hand check against the style log comes after it.
+- **Rule check.** `python3 scripts/issue_lint.py watch/issues/<file>.yml` tests the fixed rules of this guide: counts and lengths, the agreed title, the weekday, where the authors are named, an author's name split over two lines, dashes, citations that name a journal, images and WebP copies, the also-new items (two, never used before), charts, and, with `--paper`, every number against the paper's text. ERROR lines must be fixed; WARN lines are looked at.
+- **Also-new finder.** `python3 scripts/also_new.py search "<words>" --before <issue date>` lists recent journal articles and marks each as used or free; `verify <DOI> <DOI>` prints the abstract, the details and a stub for the `also:` block. The plan's reserve is not pruned, so its papers are checked the same way. A paper on the same event or question that finds something else is the first choice, and the issue says so in its limits and FAQ (issue 60).
+- **Paper block.** `python3 scripts/paper_authors.py <doi> <paper.pdf>` also drafts the top of the `paper:` block (title, authors, year, journal, volume, pages, online date, licence).
+- **A banned word inside a paper's own title** (issue 60: "The Value of Silence") gets one `allow <slug> :: <the exact words>` line in the style log's list. Our own sentences are always rewritten.
 - **Repetition check.** `python3 scripts/repetition_check.py watch/issues/<file>.yml` lists numbers that appear in
   three or more blocks of the issue, runs of five or more words repeated inside it, and runs it shares with any other
   issue. It is a reading aid for the "Freshness rules": names of conditions and scales repeat by necessity; sentence

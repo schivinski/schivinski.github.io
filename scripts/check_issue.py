@@ -45,7 +45,8 @@ def main() -> int:
     rows.append(("repetition (read and reword)", "read", last))
     if a.preview:
         code, last = run("preview_issue.py", [a.issue, "--out", a.preview])
-        rows.append(("preview (page, PDF, report)", "pass" if code == 0 else "FAIL", last))
+        rows.append(("preview (page, PDF, report)", "pass" if code == 0 else "FAIL",
+                     f"PDF, phone screenshot and report are in {a.preview}" if code == 0 else "see \"faults\" in the report above"))
         failed |= code != 0
     print("\n===== summary")
     for name, state, last in rows:

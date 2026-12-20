@@ -51,6 +51,7 @@ of a theory, a sound that is the subject of the study, or words quoted from a st
 - allow asmr-whisper-ads :: \bwhisper(s|ed|ing)?\b
 - allow sensory-words-grocery-reviews :: Sound: noise, loud, quiet
 - allow ruminating-complaint-posts :: noisy neighbours|loud music|words like noisy, loud
+- allow tiktok-music-blackout :: The Value of Silence
 <!-- style-check:end -->
 
 ## General rules drawn from the entries so far
