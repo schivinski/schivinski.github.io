@@ -1,11 +1,14 @@
 # Marketing in 3 issue. Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md
 # Built into watch/posts/<slug>/index.qmd by scripts/build_watch.py. Edit this file, not the page.
 # Written ahead on 14 Dec 2026 on Bruno's request, corrected with him and agreed by him the same day ("agreed on this
-# version"). The Monday 11 January 2027 run only sets status: live, builds and publishes; it does not rewrite the
+# version"). The Thursday 7 January 2027 run only sets status: live, builds and publishes; it does not rewrite the
 # issue. The author thank-you goes through the email queue.
-issue: 3                         # 2027 No. 3 (Bruno, 13 Dec 2026: numbers restart each year). Planned as issue 62: the image files, run file and scheduled task keep 62.
-week_of: "2027-01-11"            # the issue's own date (Monday)
-email_key: 20270111              # the subscriber email is recorded under this number, not under 3, which 2026 issue 3 already used (newsletter/send_issue.py send_key)
+# Moved one slot earlier on 20 Dec 2026 (Bruno: issue 60 closes 2026 on Thu 31 Dec and every 2027 issue comes one slot
+# earlier): it was Monday 11 January, 2027 No. 3. Only the number, the date, the email key and this file's name changed;
+# the text is as agreed. The author photo keeps its file name.
+issue: 2                         # 2027 No. 2 (Bruno, 13 Dec 2026: numbers restart each year). Planned as issue 62: the image files, run file and scheduled task keep 62.
+week_of: "2027-01-07"            # the issue's own date (Thursday)
+email_key: 20270107              # the subscriber email is recorded under this number, not under 2, which 2026 issue 2 already used (newsletter/send_issue.py send_key)
 slug: social-media-love-hate
 status: draft
 
