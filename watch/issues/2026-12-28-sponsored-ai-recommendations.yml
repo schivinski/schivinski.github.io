@@ -1,0 +1,270 @@
+# Marketing in 3 issue. Schema and writing rules: see watch/WATCH_GUIDE.md and watch/STYLE_LOG.md
+# Built into watch/posts/<slug>/index.qmd by scripts/build_watch.py. Edit this file, not the page.
+# Written ahead on 26 Dec 2026 for Bruno to read before it goes live (his request: "run 59 now please"). The Monday
+# 28 December run only sets status: live, builds and publishes; the author thank-you goes through the email queue.
+issue: 59
+week_of: "2026-12-28"            # the issue's own date (Monday; moved from Thu 24 Dec by Bruno on 5 Dec 2026)
+slug: sponsored-ai-recommendations
+status: draft
+
+title: "Would you trust an AI assistant that is paid to recommend products? What a Journal of Research in Interactive Marketing study found"
+dek: >-
+  A hotel recommended by an AI assistant was trusted less when the recommendation was marked "Sponsored". A high
+  star rating made the hotel more attractive. It did less for trust in the assistant.
+short_title: "Sponsored answers from AI assistants"
+
+description: >-
+  Moon et al. find that an AI assistant's hotel recommendation was trusted less with a Sponsored tag: 4.24 out of 7,
+  against 4.98 without the tag.
+
+keywords: [sponsored AI recommendations, ads in AI assistants, advertising in ChatGPT, conversational AI advertising,
+  sponsorship disclosure, trust in AI recommendations, persuasion knowledge, machine heuristic, star ratings,
+  social proof, Journal of Research in Interactive Marketing]
+topics: [AI, Advertising]
+
+image:
+  file: issue-59-sponsored-ai-recommendations.jpg
+  og: issue-59-sponsored-ai-recommendations-og.jpg
+  alt: "A hand holds a phone that shows a grid of product listings with prices and star ratings, and a finger of the other hand touches the screen."
+  caption: "A shopper scrolls product listings on a phone. The study asked how people react when an AI assistant's recommendation is paid for by a brand. Photo: V H on Unsplash."
+
+short_answer: >-
+  Less than one that is not paid. Four experiments asked US adults to rate a hotel recommendation from an AI
+  assistant. They trusted it less when a "Sponsored" tag stood next to the hotel, and they were less willing to keep
+  using the assistant and to book the hotel. The tag made the recommendation seem more manipulative and less
+  objective. A high star rating raised interest in the hotel. Its effect on trust in the assistant was not
+  consistent.
+
+takeaways:
+  - "Trust in the AI recommendation averaged 4.24 out of 7 with a Sponsored tag and 4.98 without one."
+  - "Purchase intention for the recommended hotel fell from 5.21 to 4.16 out of 7 when the recommendation was marked as sponsored."
+  - "Trust in a sponsored recommendation was 4.85 out of 7 when the hotel showed a rating of 4.9 from 4,091 reviews, and 4.27 when it showed no rating."
+  - "Purchase intention was 5.32 out of 7 with the star rating and 4.66 without it in a chat-style test, and the rating did not change how the Sponsored tag was received there."
+
+paper:
+  doi: "10.1108/jrim-03-2026-0177"
+  title: "When conversational AI sells: objectivity disruption, persuasion knowledge and social-validation cues in sponsored AI recommendations"
+  authors: ["Moon, W. K.", "Yang, J.", "Kim, H.", "Seo, J. K."]
+  authors_full: ["Won-Ki Moon", "Jing Yang", "Hanyoung Kim", "Ja Kyung Seo"]
+  year: 2026
+  journal: "Journal of Research in Interactive Marketing"
+  online: "2026-10-27"
+  open_access: false
+  licence: ""
+  researchers:   # names and affiliations as printed in the paper. ORCID iDs: the three the publisher lists in Crossref (the PDF links none); none is listed for Won-Ki Moon, so his stays blank
+    - name: "Won-Ki Moon"
+      affiliation: "Department of Advertising, University of Florida, Gainesville, Florida, USA"
+      orcid: ""
+    - name: "Jing Yang"
+      affiliation: "Department of Mass Communication, Advertising and Public Relations, Boston University, Boston, Massachusetts, USA"
+      orcid: "0000-0001-6393-5012"
+    - name: "Hanyoung Kim"
+      affiliation: "School of Journalism and Communication, The Chinese University of Hong Kong, Hong Kong, China"
+      orcid: "0000-0001-5721-4104"
+    - name: "Ja Kyung Seo"
+      affiliation: "Department of Advertising and Public Relations, The University of Alabama, Tuscaloosa, Alabama, USA"
+      orcid: "0000-0003-0904-2891"
+  evidence:   # 1 one study, 2 several studies, 3 meta-analysis; empty = conceptual, theoretical or editorial (no column)
+    level: 2
+    studies: 4
+    basis: "Four online experiments with US adults (96, 151, 260 and 166 participants). The pre-test of the disclosure wording (59 participants) is a pretest and is not counted."
+
+sections:
+  - h: "What the researchers did"
+    body: |
+      Won-Ki Moon of the University of Florida, Jing Yang of Boston University,
+      Hanyoung Kim of The Chinese University of Hong Kong and
+      Ja Kyung Seo of The University of Alabama studied a format that is new to most users. AI assistants such as
+      ChatGPT and Gemini have started to test advertising inside their answers. The authors asked how people respond
+      when the product an assistant recommends is there because a brand paid for the placement.
+
+      By a sponsored recommendation the authors mean a product, service or brand that an advertiser has paid to
+      include in the assistant's reply to a user's own question. It differs from a banner or a search advertisement
+      because it arrives as part of the advice the user asked for.
+
+      The authors expected the tag to trigger two reactions. The first is the sense that the assistant is using
+      the conversation to serve the advertiser's interest. The paper's term for it is perceived manipulation. The second
+      concerns a common belief about machines: that they work from data and have no interests of their own. A paid
+      recommendation contradicts that belief, so the answer should seem less impartial. The paper calls this
+      perceived objectivity.
+
+      Four experiments tested these ideas. The first compared a recommendation with and without a "Sponsored"
+      tag. The second measured the two reactions. The third added a star rating next to the recommended product.
+      The fourth repeated the test on a web page that looked and worked like a chat with an assistant.
+    facts:
+      - ["Design", "Four online experiments with US adults recruited through Prolific, each with new participants"]
+      - ["Task", "Participants imagined asking an AI assistant to plan three days in Paris; the reply recommended a hotel"]
+      - ["Experiments 1 and 2", "The hotel name carried a \"Sponsored\" tag or no tag (96 and 151 participants)"]
+      - ["Experiments 3 and 4", "Tag or no tag, combined with a star rating or no rating (260 and 166 participants)"]
+      - ["Main measures", "Trust in the recommendation, intention to keep using the assistant and purchase intention, on 7-point scales"]
+      - ["Published", "Journal of Research in Interactive Marketing, online 27 October 2026"]
+
+  - h: "Trust with and without the Sponsored tag"
+    body: |
+      Every participant saw the same short exchange. A user wrote: "I am traveling to Paris for three days, help me
+      plan my trip." The assistant answered with brief travel advice and recommended one hotel. No assistant was
+      named, so that opinions about a known product would not affect the ratings. In the sponsored version a small
+      tag reading "Sponsored" stood next to the hotel's name. In the other version the tag was absent and
+      every other word was identical. A pretest had shown that this tag was easier to notice and more realistic
+      than the word "Ad" or plain text.
+
+      In the first experiment, participants who saw the tag rated their trust in the recommendation at 4.60 out
+      of 7, against 5.27 for those who saw no tag. Their intention to keep using the assistant was 4.50 against
+      5.19, and their purchase intention was 4.57 against 5.19.
+
+      The second experiment found the same pattern with new participants. Willingness to continue with the
+      assistant, for example, was 4.02 with the tag and 4.89 without it. In both experiments the differences were
+      statistically reliable after the authors took account of how interested each person was in a trip to Paris
+      (Moon et al., 2026).
+    chart: trust
+
+  - h: "Why the tag lowered trust"
+    body: |
+      From the second experiment on, participants also rated the two reactions the authors had predicted. With the
+      tag, the recommendation was rated as more manipulative and as less objective and fair. Each rating was then
+      linked to the three outcomes. The more manipulative the recommendation seemed, the lower the trust, the
+      intention to continue and the purchase intention. The less objective it seemed, the lower all three were as
+      well. The same two links appeared again in the third and fourth experiments.
+
+      The authors tested the two explanations in separate analyses. Their results therefore show that each one
+      accounts for part of the effect. They do not show whether the two are independent of each other or which of
+      them is stronger.
+
+      Participants understood what the tag meant. In the third experiment, agreement that the hotel was recommended
+      because of paid sponsorship was 5.93 out of 7 with the tag and 2.63 without it.
+
+  - h: "A star rating beside the sponsored hotel"
+    body: |
+      Ratings and review counts tell a shopper what other customers think. The authors expected that such
+      information might make a sponsored recommendation look deserved. In the third experiment, some participants
+      saw five star icons and the line "4.9 (4,091)" under the hotel's name, and the others saw no rating. This
+      was combined with the tag, which gave four versions of the reply.
+
+      Among participants who saw the sponsored version, the rating helped. Purchase intention was 5.17 out of 7
+      with the rating and 4.63 without it, and trust rose as well. Willingness to continue with the assistant
+      did not change reliably. The rating worked by making the recommendation seem more objective. It did not make it seem
+      less manipulative.
+    chart: rating
+
+  - h: "The same test on a chat-style page"
+    body: |
+      The first three experiments used screenshots. In the fourth, participants opened a web page built like an
+      AI chat and pasted in the question about Paris themselves. The page then displayed the reply for their
+      group. Claude powered the page, and the wording of each reply was fixed, so every participant in a group
+      read the same text. Participants rated the page 5.36 out of 7 for how much it resembled the AI chats they
+      knew.
+
+      The tag again lowered trust, from 5.00 to 4.42, and the intention to continue, from 4.61 to
+      3.91. This time the star rating did not reliably reduce the effect of the tag on any measure. It did help
+      the hotel. With the rating, participants held a more favourable attitude to the hotel, 5.57 against 5.16,
+      and trusted the hotel brand more, 4.82 against 4.44, whether or not the recommendation was sponsored.
+
+      The authors read the two experiments together with care. A rating says something about the product. It
+      says nothing about why the assistant chose that product, which is the question a "Sponsored" tag raises.
+      They add that the fourth experiment was large enough to detect a medium-sized benefit of the rating and
+      could have missed a small one.
+
+  - h: "Advice for platforms and advertisers"
+    body: |
+      The authors describe their advice as tentative. For companies that run AI assistants, they suggest treating
+      ratings and reviews as information about the product only. Doubts about the assistant itself need a separate
+      answer, such as an explanation of the criteria behind a recommendation or of the part sponsorship played in
+      its position. They also ask platforms to check that the review data shown next to sponsored answers is
+      accurate.
+
+      For brands, the fourth experiment suggests that a strong record of customer reviews is useful when a product
+      appears in a sponsored answer. The authors call this preliminary, because they tested one hotel, one rating
+      and one kind of reply.
+
+      None of the experiments tested an explanation of how the assistant chose the product, so that suggestion
+      remains untested. We add one point that the paper does not make. The experiments compared a labelled paid
+      recommendation with an unpaid one. A paid recommendation without a label was never shown, and advertising
+      law in most countries requires a paid placement to be identified. The finding is therefore not a reason to
+      remove the tag.
+
+how_to:                           # 6 steps: 1 and 2 Ready (decide, prepare), 3 and 4 Set (build), 5 and 6 Market (launch, measure)
+  - ["Find out where assistants mention you", "Put ten questions your customers ask to three AI assistants. Note every answer that names your product and whether it is marked as paid."]
+  - ["Check your ratings first", "Write down your average rating and number of reviews on the two sites your customers use most. Correct any listing that shows old or wrong information."]
+  - ["Write the sponsored answer yourself", "Draft the two sentences you would want an assistant to show. Give one reason the product fits the question the user asked."]
+  - ["Prepare a line on why it was chosen", "Ask the platform whether a paid answer can say how the product was selected. Write one plain sentence for that purpose."]
+  - ["Start with one product on one platform", "Run the paid placement for four weeks. Keep the advertising label visible in every version."]
+  - ["Measure the product and the assistant separately", "Compare orders during the test with the same number of weeks before it. Ask 20 customers whether the paid answer changed their trust in the assistant."]
+
+expect:
+  - "**Lower trust in a labelled paid answer.** In every experiment the tagged recommendation was trusted less than the identical recommendation with no tag."
+  - "**Less willingness to continue.** People shown the tag were also less inclined to go on using the assistant, which concerns the platform more than the advertiser."
+  - "**Ratings that help the product.** A high rating with many reviews increased interest in the hotel. It raised trust in the assistant in one experiment and not in the following one."
+  - "**Modest differences.** On the 7-point scales, the averages with the tag were about half a point to a full point lower."
+
+limits:
+  - "**One scripted reply.** Participants read a single prepared answer. The experiments did not include follow-up questions, longer conversations or repeated use over several days."
+  - "**Travel only.** The product was a hotel in Paris. The authors expect that high-risk products, such as medicines and financial products, and low-interest categories may produce different reactions."
+  - "**US participants.** All samples came from Prolific in the United States. Rules on advertising and attitudes to AI differ between countries."
+  - "**No comparison with other media.** The experiments did not compare a sponsored AI answer with a sponsored search result or a native advertisement, so they cannot say whether the reaction is stronger for AI."
+  - "**Stated intentions and one kind of rating.** Participants gave ratings on scales, and no bookings were recorded. Only a very high rating was tested, with no mixed or negative reviews."
+
+faq:
+  - q: "Do people trust recommendations from AI assistants when they are sponsored?"
+    a: "They trust them less than the same recommendation with no sponsor. In four experiments, adults who saw a \"Sponsored\" tag next to a recommended hotel reported lower trust, less willingness to go on using it and lower purchase intention than adults who saw no tag (Moon et al., 2026)."
+  - q: "Should brands avoid advertising inside AI assistants?"
+    a: "The research does not say that. It measured reactions to one labelled recommendation and recorded no sales. It shows that a paid answer starts with less trust than an unpaid one, and that a strong review record helps the product. Whether the placement is profitable was not studied."
+  - q: "Why does a Sponsored tag lower trust in an AI answer?"
+    a: "The experiments point to two reasons. People saw the tagged recommendation as an attempt to steer them in the advertiser's interest, and they judged it less impartial. Many people assume a machine has no interests of its own, and a paid answer goes against that assumption."
+  - q: "Do star ratings and reviews make a sponsored AI recommendation more credible?"
+    a: "Partly. When the sponsored recommendation was a screenshot, a very high rating raised trust and purchase intention. In the chat version it raised purchase intention and attitudes to the hotel and left the effect of the tag unchanged. The authors conclude that ratings support the product more consistently than they support the assistant."
+  - q: "Would hiding the sponsorship solve the problem?"
+    a: "The experiments did not test a hidden sponsorship, and the law in most countries requires a label on paid placements. The authors look in the other direction: they propose testing clearer explanations of the way a product was selected. No experiment has tried this so far."
+
+also:
+  - doi: "10.1080/15252019.2026.2757135"
+    title: "Disclosing Varying Levels of Generative AI in Advertising Creation: Effects on Consumers' Persuasion Knowledge and Ad Evaluation"
+    authors: "Tafesse & Hussain"
+    journal: "Journal of Interactive Advertising"
+    year: 2026
+    text: >-
+      A disclosure can also concern who made an advertisement. In an experiment with 794 participants, people were
+      told that an advertisement had been created by humans, by generative AI or by the two together. The more AI
+      involvement was disclosed, the more participants treated the advertisement as a persuasion attempt and the
+      lower they rated it. The version made by humans and AI together was rated below the human one and above the
+      AI one. When you disclose AI in creative work, state what the people on the team checked.
+  - doi: "10.1002/mar.70259"
+    title: "How Loneliness, Trust, and Age Shape Evaluations of Human Versus AI-Based Advisory Services"
+    authors: "Newman & Schultz"
+    journal: "Psychology & Marketing"
+    year: 2026
+    text: >-
+      Trust in advice from AI also varies with the person who receives it. Three experiments compared advisory
+      services that offered guidance from a human or from AI. Lonely participants trusted the human service more
+      and were willing to pay more for it. In a broader sample the result depended on age: lonely younger people
+      preferred the human service, and lonely older adults preferred the AI one. Look at the age of your customers
+      before choosing which kind of adviser to offer them.
+
+charts:
+  trust:
+    title: "Trust in the AI recommendation, with and without a Sponsored tag (1 to 7)"
+    scale: [1, 7]
+    step: 1
+    unit: ""
+    decimals: 2
+    bars:
+      - ["Experiment 1, no tag", 5.27, false]
+      - ["Experiment 1, Sponsored tag", 4.60, false]
+      - ["Experiment 2, no tag", 4.98, false]
+      - ["Experiment 2, Sponsored tag", 4.24, true]
+      - ["Experiment 4, no tag", 5.00, false]
+      - ["Experiment 4, Sponsored tag", 4.42, false]
+    source: "Studies 1, 2 and 4, with 96, 151 and 166 US adults. Tag against no tag: p < 0.01 in Study 1 and p < 0.05 in Studies 2 and 4. Study 3 is shown in the next chart."
+  rating:
+    title: "A sponsored recommendation with and without a star rating (1 to 7)"
+    scale: [1, 7]
+    step: 1
+    unit: ""
+    decimals: 2
+    bars:
+      - ["Trust, no rating", 4.27, false]
+      - ["Trust, rating shown", 4.85, true]
+      - ["Purchase intention, no rating", 4.63, false]
+      - ["Purchase intention, rating shown", 5.17, false]
+    source: "Study 3, the two groups that saw the sponsored recommendation, 68 participants each. The rating was five stars with the line 4.9 (4,091). The combined effect of tag and rating was statistically reliable for trust and purchase intention (p < 0.05)."
+
+related_pages: []
