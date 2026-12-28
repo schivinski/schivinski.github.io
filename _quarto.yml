@@ -25,6 +25,8 @@ project:
     - "assets/share/**"
     - "assets/support/*"
     - "assets/email/*"
+    - "assets/bruno-tall.jpg"
+    - "assets/bruno-m3.jpg"
     - "316433b063da86628eea6ac290ebe7f0.txt"
     - llms.txt
     - "papers/manuscripts/*.pdf"
