@@ -489,15 +489,15 @@ def render_credentials(pubs: list[dict]) -> str:
     arts = sum(1 for p in visible(pubs) if p["type"] == "journal-article")
     month = datetime.date.fromisoformat(str(snap["as_of"])).strftime("%B %Y") if snap.get("as_of") else ""
     topsci = "https://topscinet.com/scientist_profile/Schivinski,%20Bruno/2015/?stype=single_year"
-    si_profile = "https://scholarlyindex.com/scholars/SI-4b99ffc14b3555d2aa0e17d40374d0a5"
-    # Scholarly Index "Top1000 Scholar" rankings (marketing topics only), lowest top-percent first.
+    si_profile = "https://scholarlyindex.com/scholar/SI-ae1125df8408aa01"
+    # Scholarly Index "Top1000 Scholar" topic rankings, as listed on the profile page (checked 1 Jan 2027), lowest top-percent first.
     si_rows = [
-        ("1.8", "Digital Marketing and Social Media", "Lifetime", 744, 42164),
-        ("2.8", "Consumer Behavior in Brand Consumption and Identification", "Lifetime", 740, 26469),
-        ("16.5", "Marketing and Advertising Strategies", "Lifetime", 580, 3530),
+        ("0.33", "Digital Marketing and Social Media", "Lifetime", 168, 51283),
+        ("1.9", "Impact of Technology on Adolescents", "Lifetime", 536, 29434),
+        ("6.2", "Consumer Behavior in Brand Consumption and Identification", "2021\u20132025", 650, 14029),
     ]
     rows = "".join(
-        f'<li><span class="si-p"><small>Top</small>{p}%</span><span class="si-t">{esc(t)}</span></li>'
+        f'<li><span class="si-p"><small>Top</small>{p}%</span><span class="si-t">{esc(t)}<small class="si-w">{w}</small></span></li>'
         for p, t, w, r, n in si_rows)
     return (
         "```{=html}\n<ul class=\"cred-tiles\">"
@@ -507,7 +507,7 @@ def render_credentials(pubs: list[dict]) -> str:
         '<li class="si"><div class="si-head">'
         '<img src="assets/logos/scholarly-index-top1000.svg" alt="Scholarly Index Top1000 Scholar" height="38">'
         f'<a href="{si_profile}">View profile ↗</a></div>'
-        '<p class="si-lede">World top 1,000 in three marketing research rankings</p>'
+        '<p class="si-lede">World top 1,000 in three research topics</p>'
         f'<ul class="si-rows">{rows}</ul>'
         '<p class="si-foot">World rank and percentile among scholars in each research topic. '
         "Scholarly Index, 2026 edition.</p></li></ul>\n```\n")
